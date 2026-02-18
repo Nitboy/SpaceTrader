@@ -1,0 +1,244 @@
+{
+  "routes": {
+    "RawOreRoute": {
+      "name": "Raw Ore Route",
+      "description": "The primary route connecting mining planets with Station Theta for export",
+      "startLocation": "OrbusMarket",
+      "endLocation": "StationThetaMarket",
+      "waypoints": [],
+      "controllingFaction": "StratironHeavy",
+      "presentFactions": ["StratironHeavy", "SpacerBrotherhood", "TradersGuild", "MinersGuild"],
+      "securityLevel": "Medium",
+      "distance": 3.5,
+      "pirateRiskFactor": 0.2,
+      "resourceTradeVolume": {
+        "IronOre": 300,
+        "CopperOre": 250,
+        "TitaniumOre": 150
+      },
+      "hazards": [
+        {
+          "type": "RadiationBelt",
+          "name": "Orbus Transit Radiation Belt",
+          "riskFactor": 0.15,
+          "speedPenalty": 0.1
+        }
+      ],
+      "travelTime": 12.0,
+      "type": "Primary",
+      "isConvoyRoute": true
+    },
+    "KeltrenRareMaterialsLine": {
+      "name": "Keltren Rare Materials Line",
+      "description": "High-security route transporting valuable rare earth minerals from volcanic Keltren",
+      "startLocation": "KeltrenOutpost",
+      "endLocation": "StationThetaMarket",
+      "waypoints": [],
+      "controllingFaction": "RedspireVentures",
+      "presentFactions": ["RedspireVentures", "BountyHuntersGuild", "StratironHeavy"],
+      "securityLevel": "High",
+      "distance": 6.3,
+      "pirateRiskFactor": 0.15,
+      "resourceTradeVolume": {
+        "RareEarthMinerals": 80,
+        "TitaniumOre": 100
+      },
+      "hazards": [
+        {
+          "type": "SeismicActivity",
+          "name": "Keltren Orbital Disturbance",
+          "riskFactor": 0.25,
+          "speedPenalty": 0.15
+        }
+      ],
+      "travelTime": 14.0,
+      "type": "Primary",
+      "isConvoyRoute": true
+    },
+    "BeltResourcesChannel": {
+      "name": "Belt Resources Channel",
+      "description": "Low-security route connecting the asteroid belt mining operations to Station Theta",
+      "startLocation": "DurensBeltOutpost",
+      "endLocation": "StationThetaMarket",
+      "waypoints": [],
+      "controllingFaction": "MinersGuild",
+      "presentFactions": ["MinersGuild", "SpacerBrotherhood", "RedspireVentures", "BountyHuntersGuild"],
+      "securityLevel": "Low",
+      "distance": 5.2,
+      "pirateRiskFactor": 0.4,
+      "resourceTradeVolume": {
+        "IronOre": 200,
+        "CopperOre": 150,
+        "TitaniumOre": 120,
+        "PlatinumOre": 60,
+        "QuantumCrystals": 20
+      },
+      "hazards": [
+        {
+          "type": "AsteroidField",
+          "name": "Duren's Belt Debris Field",
+          "riskFactor": 0.3,
+          "speedPenalty": 0.25
+        },
+        {
+          "type": "PirateThreat",
+          "name": "Unregistered Claim Jumpers",
+          "riskFactor": 0.4,
+          "speedPenalty": 0.1
+        }
+      ],
+      "travelTime": 16.0,
+      "type": "Primary",
+      "isConvoyRoute": true
+    },
+    "ProcessedMaterialsRoute": {
+      "name": "Processed Materials Route",
+      "description": "Route transporting processed materials from mining colonies to Varae's manufacturing centers",
+      "startLocation": "OrbusMarket",
+      "endLocation": "VaraeMarket",
+      "waypoints": [],
+      "controllingFaction": "HelixTerra",
+      "presentFactions": ["HelixTerra", "VoxacoreSystems", "SpacerBrotherhood"],
+      "securityLevel": "Medium",
+      "distance": 4.8,
+      "pirateRiskFactor": 0.2,
+      "resourceTradeVolume": {
+        "IronIngot": 150,
+        "CopperIngot": 100,
+        "TitaniumAlloy": 60
+      },
+      "hazards": [
+        {
+          "type": "ShippingCongestion",
+          "name": "Varae Approach Traffic",
+          "riskFactor": 0.1,
+          "speedPenalty": 0.2
+        }
+      ],
+      "travelTime": 10.0,
+      "type": "Secondary",
+      "isConvoyRoute": false
+    },
+    "ConsumerDistributionNetwork": {
+      "name": "Consumer Distribution Network",
+      "description": "High-security route distributing consumer goods and imports from Station Theta to Varae",
+      "startLocation": "StationThetaMarket",
+      "endLocation": "VaraeMarket",
+      "waypoints": [],
+      "controllingFaction": "TradersGuild",
+      "presentFactions": ["TradersGuild", "VoxacoreSystems", "HelixTerra"],
+      "securityLevel": "High",
+      "distance": 2.0,
+      "pirateRiskFactor": 0.05,
+      "resourceTradeVolume": {
+        "MedicalSupplies": 80,
+        "FoodConcentrate": 100,
+        "SyntheticTextiles": 60
+      },
+      "hazards": [],
+      "travelTime": 6.0,
+      "type": "Secondary",
+      "isConvoyRoute": false
+    },
+    "FuelSupplyNetwork": {
+      "name": "Fuel Supply Network",
+      "description": "Route focused on fuel transport between gas harvesting facilities and distribution centers",
+      "startLocation": "OrbitalRelay3Market",
+      "endLocation": "StationThetaMarket",
+      "waypoints": [],
+      "controllingFaction": "SpacerBrotherhood",
+      "presentFactions": ["SpacerBrotherhood", "HelixTerra", "VoxacoreSystems"],
+      "securityLevel": "Medium",
+      "distance": 4.8,
+      "pirateRiskFactor": 0.25,
+      "resourceTradeVolume": {
+        "Hydrogen": 200,
+        "Helium3": 50
+      },
+      "hazards": [
+        {
+          "type": "GasCloud",
+          "name": "Hydrogen-rich gas pockets",
+          "riskFactor": 0.2,
+          "speedPenalty": 0.15
+        }
+      ],
+      "travelTime": 9.0,
+      "type": "Secondary",
+      "isConvoyRoute": false
+    },
+    "DeepBeltConvoyConnection": {
+      "name": "Deep Belt Convoy Connection",
+      "description": "Temporary route established during convoy visits to directly load asteroid resources",
+      "startLocation": "DeepFieldStation",
+      "endLocation": "DeepBeltTransferPoint",
+      "waypoints": [],
+      "controllingFaction": "StratironHeavy",
+      "presentFactions": ["StratironHeavy", "MinersGuild", "TradersGuild"],
+      "securityLevel": "Medium",
+      "distance": 3.0,
+      "pirateRiskFactor": 0.3,
+      "resourceTradeVolume": {
+        "PlatinumOre": 100,
+        "QuantumCrystals": 40,
+        "RareEarthMinerals": 60
+      },
+      "hazards": [
+        {
+          "type": "DenseAsteroidField",
+          "name": "Deep Belt Navigation Hazard",
+          "riskFactor": 0.35,
+          "speedPenalty": 0.3
+        }
+      ],
+      "travelTime": 8.0,
+      "type": "Temporary",
+      "isConvoyRoute": true
+    }
+  },
+  "convoyDockingPoints": [
+    {
+      "id": "StationThetaPrimary",
+      "name": "Station Theta Convoy Terminal",
+      "description": "The primary docking point for the monthly convoy, handling the flagship and largest freighters",
+      "location": "StationThetaMarket",
+      "capacity": "High",
+      "securityLevel": "Very High",
+      "resourceTypes": ["All"],
+      "controllingFaction": "TradersGuild",
+      "storageFacilities": true
+    },
+    {
+      "id": "VaraeOrbitalExchange",
+      "name": "Varae Orbital Exchange",
+      "description": "Secondary docking point handling overflow from Station Theta, specializing in agricultural and manufactured goods",
+      "location": "VaraeMarket",
+      "capacity": "Medium",
+      "securityLevel": "High",
+      "resourceTypes": ["FoodConcentrate", "MedicalSupplies", "SyntheticTextiles", "OrganicCompounds"],
+      "controllingFaction": "HelixTerra",
+      "storageFacilities": true
+    },
+    {
+      "id": "DeepBeltTransferPoint",
+      "name": "Deep Belt Transfer Station",
+      "description": "Temporary docking point established in the asteroid belt for direct loading of mining output",
+      "location": "DurensBeltOutpost",
+      "capacity": "Low",
+      "securityLevel": "Medium",
+      "resourceTypes": ["IronOre", "CopperOre", "TitaniumOre", "PlatinumOre", "QuantumCrystals", "RareEarthMinerals"],
+      "controllingFaction": "StratironHeavy",
+      "storageFacilities": false
+    }
+  ],
+  "convoySchedule": {
+    "arrivalDay": 1,
+    "departureDay": 6,
+    "cycleLength": 30,
+    "purchaseDiscountFactor": 0.75,
+    "sellPremiumFactor": 1.5,
+    "forwardContractDiscount": 0.15,
+    "priorityResources": ["RareEarthMinerals", "PlatinumOre", "QuantumCrystals", "Helium3", "TitaniumAlloy"],
+    "economicResetFactor": 0.8
+  }
+} 

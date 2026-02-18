@@ -1,0 +1,4 @@
+2025-06-13 11:52:29.264 +02:00 [INF] [ECONOMIC_AUDIT] Transaction tx-001 | Type: commodity_purchase | Location: Duren Station | Amount: ¤1,500.75 credits | Agent: agent-001 | Details: {
+  "commodity": "water",
+  "quantity": 100
+}

@@ -1,0 +1,25 @@
+@* Placeholder for time control UI *@
+<div class="time-controls">
+    <button class="btn btn-control" @onclick="OnPause" disabled="@IsPaused">⏸️ Pause</button>
+    <button class="btn btn-control" @onclick="OnResume" disabled="@(!IsPaused)">▶️ Resume</button>
+    <div class="speed-control">
+        <label>Speed: @CurrentSpeed.ToString("0.0")x</label>
+        <input type="range" min="0.1" max="10.0" step="0.1" value="@CurrentSpeed" @oninput="OnSpeedSliderChanged" />
+    </div>
+</div>
+
+@code {
+    [Parameter] public bool IsPaused { get; set; }
+    [Parameter] public double CurrentSpeed { get; set; }
+    [Parameter] public EventCallback OnPause { get; set; }
+    [Parameter] public EventCallback OnResume { get; set; }
+    [Parameter] public EventCallback<double> OnSpeedChanged { get; set; }
+
+    private async Task OnSpeedSliderChanged(ChangeEventArgs e)
+    {
+        if (double.TryParse(e.Value?.ToString(), out var newSpeed))
+        {
+            await OnSpeedChanged.InvokeAsync(newSpeed);
+        }
+    }
+} 

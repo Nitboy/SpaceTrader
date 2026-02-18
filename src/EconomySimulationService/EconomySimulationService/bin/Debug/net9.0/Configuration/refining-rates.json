@@ -1,0 +1,74 @@
+{
+  "refiningRates": {
+    "CommonMinerals": {
+      "baseRate": 2.0,
+      "description": "Iron, copper, aluminum"
+    },
+    "UncommonMinerals": {
+      "baseRate": 5.0,
+      "description": "Titanium, silver, nickel"
+    },
+    "RareMinerals": {
+      "baseRate": 12.0,
+      "description": "Gold, platinum, palladium"
+    },
+    "ExoticMaterials": {
+      "baseRate": 25.0,
+      "description": "Rare earth elements, quantum materials"
+    },
+    "Gases": {
+      "baseRate": 3.0,
+      "description": "Hydrogen, helium, nitrogen"
+    },
+    "Organics": {
+      "baseRate": 4.0,
+      "description": "Carbon compounds, biomatter"
+    }
+  },
+  "efficiencyMultipliers": {
+    "Basic": {
+      "multiplier": 0.8,
+      "yield": 0.75,
+      "description": "Low-grade refining, significant waste"
+    },
+    "Standard": {
+      "multiplier": 1.0,
+      "yield": 0.85,
+      "description": "Industry-standard processing"
+    },
+    "Premium": {
+      "multiplier": 1.3,
+      "yield": 0.92,
+      "description": "High-grade refining, minimal waste"
+    },
+    "Ultra": {
+      "multiplier": 1.8,
+      "yield": 0.98,
+      "description": "Almost perfect refining, negligible waste"
+    }
+  },
+  "techLevelDiscounts": {
+    "1": 0.0,
+    "2": 0.05,
+    "3": 0.10,
+    "4": 0.15
+  },
+  "factionSpecializations": {
+    "HelixTerra": {
+      "resources": ["Organics", "Gases"],
+      "discount": 0.2
+    },
+    "StratironHeavy": {
+      "resources": ["CommonMinerals"],
+      "discount": 0.15
+    },
+    "RedspireVentures": {
+      "resources": ["RareMinerals", "ExoticMaterials"],
+      "discount": 0.1
+    },
+    "VoxacoreSystems": {
+      "resources": ["*"],
+      "discount": 0.05
+    }
+  }
+} 

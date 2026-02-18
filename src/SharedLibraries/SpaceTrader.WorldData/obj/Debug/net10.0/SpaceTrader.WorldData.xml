@@ -1,0 +1,302 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SpaceTrader.WorldData</name>
+    </assembly>
+    <members>
+        <member name="T:SpaceTrader.WorldData.Configuration.WorldDataLoader">
+            <summary>
+            Loads canonical Duren System world data from embedded JSON resources
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadCompleteWorldDataAsync">
+            <summary>
+            Loads the complete Duren System data from embedded resources
+            </summary>
+            <returns>Complete world data including system, resources, factions, agents, and ships</returns>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadEmbeddedJsonAsync``1(System.String)">
+            <summary>
+            Loads individual data files from embedded resources
+            </summary>
+            <typeparam name="T">Type to deserialize to</typeparam>
+            <param name="fileName">Name of the JSON file</param>
+            <returns>Deserialized data object</returns>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadSystemDataAsync">
+            <summary>
+            Loads the Duren System configuration only
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadResourceProductionDataAsync">
+            <summary>
+            Loads the resource production data only
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadFactionsDataAsync">
+            <summary>
+            Loads the factions and guilds data only
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadAgentAssetsDataAsync">
+            <summary>
+            Loads the agent assets data only
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Configuration.WorldDataLoader.LoadShipStatsDataAsync">
+            <summary>
+            Loads the ship statistics data only
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.AgentAssetsData">
+            <summary>
+            Agent assets data containing all player characters and their possessions
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.AgentAssetsData.#ctor(System.Collections.Generic.List{SpaceTrader.WorldData.Models.AgentAsset})">
+            <summary>
+            Agent assets data containing all player characters and their possessions
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.AgentAsset">
+            <summary>
+            Individual agent with their assets and affiliations
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.AgentAsset.#ctor(System.String,System.String,System.String,System.Collections.Generic.List{SpaceTrader.WorldData.Models.Asset})">
+            <summary>
+            Individual agent with their assets and affiliations
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.Asset">
+            <summary>
+            Asset owned by an agent (ships, equipment, etc.)
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.Asset.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.List{System.String})">
+            <summary>
+            Asset owned by an agent (ships, equipment, etc.)
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.CompleteDurenSystemData">
+            <summary>
+            Complete Duren System data containing all canonical world information
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.CompleteDurenSystemData.#ctor(SpaceTrader.WorldData.Models.DurenSystemData,SpaceTrader.WorldData.Models.DurenResourceProductionData,SpaceTrader.WorldData.Models.FactionsAndGuildsData,SpaceTrader.WorldData.Models.AgentAssetsData,SpaceTrader.WorldData.Models.ShipStatsData)">
+            <summary>
+            Complete Duren System data containing all canonical world information
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.DurenSystemData">
+            <summary>
+            Root structure for the Duren System configuration
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.DurenSystemData.#ctor(System.String,System.Collections.Generic.List{SpaceTrader.WorldData.Models.SystemNode},System.Collections.Generic.List{SpaceTrader.WorldData.Models.SystemResource},System.Collections.Generic.List{SpaceTrader.WorldData.Models.SystemFaction},System.Collections.Generic.List{SpaceTrader.WorldData.Models.SystemCorporation},System.Collections.Generic.List{SpaceTrader.WorldData.Models.SystemGuild})">
+            <summary>
+            Root structure for the Duren System configuration
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SystemNode">
+            <summary>
+            Represents a celestial body or location in the Duren System
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SystemNode.#ctor(System.String,System.String,System.String,System.String,SpaceTrader.WorldData.Models.NodeCoordinates,System.String,System.Object,System.Collections.Generic.List{SpaceTrader.WorldData.Models.SubNode})">
+            <summary>
+            Represents a celestial body or location in the Duren System
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.NodeCoordinates">
+            <summary>
+            3D coordinates and positioning information for system nodes
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.NodeCoordinates.#ctor(System.Single,System.Single,System.Nullable{System.Single},System.Nullable{System.Single},System.Nullable{System.Single},System.Nullable{System.Single},System.Nullable{System.Single},System.Nullable{System.Single})">
+            <summary>
+            3D coordinates and positioning information for system nodes
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SubNode">
+            <summary>
+            Sub-locations within a system node (stations, facilities, etc.)
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SubNode.#ctor(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            Sub-locations within a system node (stations, facilities, etc.)
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SystemResource">
+            <summary>
+            Resources available in the system
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SystemResource.#ctor(System.String,System.String,System.String,System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String},System.String,System.String,System.String)">
+            <summary>
+            Resources available in the system
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SystemFaction">
+            <summary>
+            Political factions in the system
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SystemFaction.#ctor(System.String,System.String,System.String,System.String)">
+            <summary>
+            Political factions in the system
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SystemCorporation">
+            <summary>
+            Commercial corporations in the system
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SystemCorporation.#ctor(System.String,System.String,System.String,System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            Commercial corporations in the system
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.SystemGuild">
+            <summary>
+            Trade guilds and professional organizations
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.SystemGuild.#ctor(System.String,System.String,System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            Trade guilds and professional organizations
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.FactionsAndGuildsData">
+            <summary>
+            Factions and guilds data for the Duren System
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.FactionsAndGuildsData.#ctor(System.Collections.Generic.List{SpaceTrader.WorldData.Models.FactionData},System.Collections.Generic.List{SpaceTrader.WorldData.Models.CorporationData},System.Collections.Generic.List{SpaceTrader.WorldData.Models.GuildData})">
+            <summary>
+            Factions and guilds data for the Duren System
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.FactionData">
+            <summary>
+            Political faction with fleet assets
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.FactionData.#ctor(System.String,System.String,System.String,System.String,SpaceTrader.WorldData.Models.FleetData)">
+            <summary>
+            Political faction with fleet assets
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.CorporationData">
+            <summary>
+            Commercial corporation with business interests
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.CorporationData.#ctor(System.String,System.String,System.String,System.String,SpaceTrader.WorldData.Models.FleetData)">
+            <summary>
+            Commercial corporation with business interests
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.GuildData">
+            <summary>
+            Professional guild or organization
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.GuildData.#ctor(System.String,System.String,System.String,SpaceTrader.WorldData.Models.FleetData)">
+            <summary>
+            Professional guild or organization
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.FleetData">
+            <summary>
+            Fleet composition data categorized by function
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.FleetData.#ctor(System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},System.Collections.Generic.Dictionary{System.String,System.Int32},SpaceTrader.WorldData.Models.FlagshipData)">
+            <summary>
+            Fleet composition data categorized by function
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.FlagshipData">
+            <summary>
+            Flagship vessel data with special features
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.FlagshipData.#ctor(System.String,System.String,System.String,System.Collections.Generic.List{System.String})">
+            <summary>
+            Flagship vessel data with special features
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.DurenResourceProductionData">
+            <summary>
+            Resource production data for the Duren System
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.DurenResourceProductionData.#ctor(SpaceTrader.WorldData.Models.MaterialCategories,System.Collections.Generic.Dictionary{System.String,SpaceTrader.WorldData.Models.ProductionSite})">
+            <summary>
+            Resource production data for the Duren System
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.MaterialCategories">
+            <summary>
+            Materials organized by rarity category
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.MaterialCategories.#ctor(System.Collections.Generic.List{SpaceTrader.WorldData.Models.Material},System.Collections.Generic.List{SpaceTrader.WorldData.Models.Material},System.Collections.Generic.List{SpaceTrader.WorldData.Models.Material},System.Collections.Generic.List{SpaceTrader.WorldData.Models.Material})">
+            <summary>
+            Materials organized by rarity category
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.Material">
+            <summary>
+            Material resource with economic properties
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.Material.#ctor(System.String,System.String,System.String,System.Int32,System.Single,System.Single,System.String)">
+            <summary>
+            Material resource with economic properties
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.ProductionSite">
+            <summary>
+            Production facility generating materials
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.ProductionSite.#ctor(System.String,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32})">
+            <summary>
+            Production facility generating materials
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.ShipStatsData">
+            <summary>
+            Ship statistics data containing all vessel types and their specifications
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.ShipStatsData.#ctor(System.Collections.Generic.List{SpaceTrader.WorldData.Models.ShipType})">
+            <summary>
+            Ship statistics data containing all vessel types and their specifications
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.ShipType">
+            <summary>
+            Ship type with complete specifications
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.ShipType.#ctor(System.String,System.String,System.String,System.String,SpaceTrader.WorldData.Models.ShipStats,System.Object,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)">
+            <summary>
+            Ship type with complete specifications
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.WorldData.Models.ShipStats">
+            <summary>
+            Complete ship statistics including performance and capacity metrics
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.WorldData.Models.ShipStats.#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Complete ship statistics including performance and capacity metrics
+            </summary>
+        </member>
+    </members>
+</doc>

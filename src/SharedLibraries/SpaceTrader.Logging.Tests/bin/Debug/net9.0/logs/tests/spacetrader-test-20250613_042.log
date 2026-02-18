@@ -1,0 +1,4 @@
+2025-06-13 11:52:29.370 +02:00 [INF] [AGENT] agent-001 decided: buy_water | Confidence: 85.0 % | Context: {
+  "location": "Duren",
+  "price": 100.50
+}

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "yHfriOEfgSY=",
+  "success": true,
+  "projectFilePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Messaging\\SpaceTrader.Messaging.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marti\\.nuget\\packages\\confluent.kafka\\2.10.1\\confluent.kafka.2.10.1.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\librdkafka.redist\\2.10.1\\librdkafka.redist.2.10.1.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\system.text.json\\10.0.0\\system.text.json.10.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Text.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Messaging\\SpaceTrader.Messaging.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Messaging\\SpaceTrader.Messaging.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

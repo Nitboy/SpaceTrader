@@ -1,0 +1,673 @@
+{
+  "materials": {
+    "common": [
+      {
+        "id": "IronOre",
+        "name": "Iron Ore",
+        "category": "CommonMinerals",
+        "value_per_unit": 50,
+        "weight_per_unit": 1.0,
+        "volume_per_unit": 1.0,
+        "description": "Common iron-bearing rock extracted from asteroids and planetary surfaces"
+      },
+      {
+        "id": "CopperOre",
+        "name": "Copper Ore",
+        "category": "CommonMinerals",
+        "value_per_unit": 65,
+        "weight_per_unit": 1.1,
+        "volume_per_unit": 1.0,
+        "description": "Common copper-bearing minerals used in electrical components"
+      },
+      {
+        "id": "Hydrogen",
+        "name": "Hydrogen",
+        "category": "Gases",
+        "value_per_unit": 30,
+        "weight_per_unit": 0.2,
+        "volume_per_unit": 2.0,
+        "description": "Common gas used for fuel and chemical processes"
+      },
+      {
+        "id": "OrganicCompounds",
+        "name": "Organic Compounds",
+        "category": "Organics",
+        "value_per_unit": 85,
+        "weight_per_unit": 0.9,
+        "volume_per_unit": 1.1,
+        "description": "Carbon-based compounds for various industrial applications"
+      }
+    ],
+    "uncommon": [
+      {
+        "id": "TitaniumOre",
+        "name": "Titanium Ore",
+        "category": "UncommonMinerals",
+        "value_per_unit": 120,
+        "weight_per_unit": 0.8,
+        "volume_per_unit": 0.9,
+        "description": "Durable titanium-bearing minerals used in structural components"
+      },
+      {
+        "id": "IronIngot",
+        "name": "Iron Ingot",
+        "category": "RefinedMetals",
+        "value_per_unit": 100,
+        "weight_per_unit": 1.1,
+        "volume_per_unit": 0.8,
+        "description": "Processed iron ready for manufacturing use"
+      },
+      {
+        "id": "CopperIngot",
+        "name": "Copper Ingot",
+        "category": "RefinedMetals",
+        "value_per_unit": 130,
+        "weight_per_unit": 1.0,
+        "volume_per_unit": 0.8,
+        "description": "Processed copper ready for manufacturing use"
+      },
+      {
+        "id": "FoodConcentrate",
+        "name": "Food Concentrate",
+        "category": "ConsumerGoods",
+        "value_per_unit": 90,
+        "weight_per_unit": 0.6,
+        "volume_per_unit": 0.7,
+        "description": "Processed, shelf-stable food products for space habitation"
+      }
+    ],
+    "rare": [
+      {
+        "id": "PlatinumOre",
+        "name": "Platinum Ore",
+        "category": "RareMinerals",
+        "value_per_unit": 350,
+        "weight_per_unit": 1.2,
+        "volume_per_unit": 0.7,
+        "description": "Rare platinum-bearing minerals used in specialized electronics"
+      },
+      {
+        "id": "RareEarthMinerals",
+        "name": "Rare Earth Minerals",
+        "category": "RareMinerals",
+        "value_per_unit": 380,
+        "weight_per_unit": 1.1,
+        "volume_per_unit": 0.6,
+        "description": "Specialized minerals essential for high-tech applications"
+      },
+      {
+        "id": "TitaniumAlloy",
+        "name": "Titanium Alloy",
+        "category": "RefinedMetals",
+        "value_per_unit": 260,
+        "weight_per_unit": 0.6,
+        "volume_per_unit": 0.7,
+        "description": "Lightweight, high-strength alloy for aerospace applications"
+      },
+      {
+        "id": "Helium3",
+        "name": "Helium-3",
+        "category": "FuelMaterials",
+        "value_per_unit": 420,
+        "weight_per_unit": 0.3,
+        "volume_per_unit": 1.8,
+        "description": "Rare isotope used in fusion reactors and advanced propulsion"
+      }
+    ],
+    "exotic": [
+      {
+        "id": "QuantumCrystals",
+        "name": "Quantum Crystals",
+        "category": "ExoticMaterials",
+        "value_per_unit": 750,
+        "weight_per_unit": 0.6,
+        "volume_per_unit": 0.5,
+        "description": "Rare crystals with quantum properties used in advanced computing"
+      },
+      {
+        "id": "QuantumProcessor",
+        "name": "Quantum Processor",
+        "category": "AdvancedComponents",
+        "value_per_unit": 1200,
+        "weight_per_unit": 0.2,
+        "volume_per_unit": 0.3,
+        "description": "Cutting-edge computing component using quantum principles"
+      },
+      {
+        "id": "FusionCell",
+        "name": "Fusion Cell",
+        "category": "AdvancedComponents",
+        "value_per_unit": 480,
+        "weight_per_unit": 0.9,
+        "volume_per_unit": 0.5,
+        "description": "Compact power storage device using fusion technology"
+      },
+      {
+        "id": "NaniteGel",
+        "name": "Nanite Gel",
+        "category": "ExoticMaterials",
+        "value_per_unit": 850,
+        "weight_per_unit": 0.8,
+        "volume_per_unit": 0.6,
+        "description": "Advanced repair medium containing programmable nanomachines"
+      }
+    ]
+  },
+  "production_sites": {
+    "orbus": {
+      "site_name": "Epsilon Mine Complex",
+      "controlling_entity": "HelixTerra",
+      "production_rate": {
+        "IronOre": 150,
+        "CopperOre": 120,
+        "TitaniumOre": 40
+      },
+      "storage_capacity": {
+        "total_capacity": 1200,
+        "current_stored": {
+          "IronOre": 80,
+          "CopperOre": 60,
+          "TitaniumOre": 20
+        },
+        "warning_threshold": 0.8,
+        "critical_threshold": 0.95,
+        "overflow_behavior": "halt_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 75,
+      "power_consumption": 120,
+      "notes": "Stable, consistent production with focus on basic metals"
+    },
+    "keltren": {
+      "site_name": "Magma Tap Facility",
+      "controlling_entity": "RedspireVentures",
+      "production_rate": {
+        "IronOre": 60,
+        "RareEarthMinerals": 90,
+        "TitaniumOre": 70
+      },
+      "storage_capacity": {
+        "total_capacity": 800,
+        "current_stored": {
+          "IronOre": 30,
+          "RareEarthMinerals": 45,
+          "TitaniumOre": 35
+        },
+        "warning_threshold": 0.75,
+        "critical_threshold": 0.9,
+        "overflow_behavior": "halt_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 60,
+      "power_consumption": 200,
+      "notes": "High energy consumption due to extreme conditions, but exceptional yield of rare materials"
+    },
+    "durens_belt_corporate": {
+      "site_name": "Deep Belt Mining Colony",
+      "controlling_entity": "StratironHeavy",
+      "production_rate": {
+        "IronOre": 100,
+        "CopperOre": 80,
+        "TitaniumOre": 80,
+        "PlatinumOre": 25,
+        "QuantumCrystals": 5
+      },
+      "storage_capacity": {
+        "total_capacity": 1500,
+        "current_stored": {
+          "IronOre": 50,
+          "CopperOre": 40,
+          "TitaniumOre": 40,
+          "PlatinumOre": 10,
+          "QuantumCrystals": 2
+        },
+        "warning_threshold": 0.8,
+        "critical_threshold": 0.95,
+        "overflow_behavior": "halt_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 90,
+      "power_consumption": 150,
+      "notes": "Large-scale corporate operation with diverse resource extraction"
+    },
+    "durens_belt_automated": {
+      "site_name": "Automated Extractor Array",
+      "controlling_entity": "StratironHeavy",
+      "production_rate": {
+        "IronOre": 100,
+        "CopperOre": 80,
+        "TitaniumOre": 40,
+        "RareEarthMinerals": 20,
+        "PlatinumOre": 10,
+        "QuantumCrystals": 2
+      },
+      "storage_capacity": {
+        "total_capacity": 1000,
+        "current_stored": {
+          "IronOre": 50,
+          "CopperOre": 40,
+          "TitaniumOre": 20,
+          "RareEarthMinerals": 10,
+          "PlatinumOre": 5,
+          "QuantumCrystals": 1
+        },
+        "warning_threshold": 0.75,
+        "critical_threshold": 0.9,
+        "overflow_behavior": "reduced_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 10,
+      "power_consumption": 180,
+      "notes": "Fully automated operation with minimal human oversight, producing a wide spectrum of materials"
+    },
+    "independent_mining": {
+      "site_name": "Independent Prospector Zone",
+      "controlling_entity": "Independent/MinersGuild",
+      "production_rate": {
+        "IronOre": 30,
+        "CopperOre": 25,
+        "TitaniumOre": 15,
+        "PlatinumOre": 8,
+        "QuantumCrystals": 1
+      },
+      "storage_capacity": {
+        "total_capacity": 400,
+        "current_stored": {
+          "IronOre": 15,
+          "CopperOre": 12,
+          "TitaniumOre": 7,
+          "PlatinumOre": 4,
+          "QuantumCrystals": 0
+        },
+        "warning_threshold": 0.7,
+        "critical_threshold": 0.9,
+        "overflow_behavior": "halt_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 30,
+      "power_consumption": 50,
+      "notes": "Collective output of independent miners, highly variable based on active miners"
+    },
+    "mobile_refinery": {
+      "site_name": "Mobile Refinery Station",
+      "controlling_entity": "SpacerBrotherhood",
+      "processing_capacity": {
+        "ore_processing": 200,
+        "refining_efficiency": 0.85
+      },
+      "input_materials": {
+        "IronOre": 100,
+        "CopperOre": 80,
+        "TitaniumOre": 50
+      },
+      "output_materials": {
+        "IronIngot": 85,
+        "CopperIngot": 68,
+        "TitaniumAlloy": 40
+      },
+      "cycle_time": "12 hours",
+      "workforce_required": 25,
+      "power_consumption": 100,
+      "notes": "Mobile operation that changes location to serve independent miners"
+    },
+    "varae_manufacturing": {
+      "site_name": "Manufacturing District",
+      "controlling_entity": "VoxacoreSystems",
+      "processing_capacity": {
+        "component_assembly": 300,
+        "manufacturing_efficiency": 0.9
+      },
+      "input_materials": {
+        "IronIngot": 150,
+        "CopperIngot": 120,
+        "TitaniumAlloy": 60
+      },
+      "output_materials": {
+        "StructuralPanel": 135,
+        "MedicalSupplies": 90,
+        "SyntheticTextiles": 110
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 120,
+      "power_consumption": 160,
+      "notes": "Primary manufacturing center for the Duren system"
+    },
+    "station_theta_hightech": {
+      "site_name": "High-Tech Quarter",
+      "controlling_entity": "VoxacoreSystems",
+      "processing_capacity": {
+        "advanced_assembly": 150,
+        "manufacturing_efficiency": 0.95
+      },
+      "input_materials": {
+        "QuantumCrystals": 20,
+        "RareEarthMinerals": 40,
+        "CopperIngot": 60,
+        "TitaniumAlloy": 30
+      },
+      "output_materials": {
+        "QuantumProcessor": 15,
+        "FusionCell": 25,
+        "NaniteGel": 10
+      },
+      "cycle_time": "48 hours",
+      "workforce_required": 80,
+      "power_consumption": 250,
+      "notes": "Cutting-edge facility producing the most advanced components in the system"
+    },
+    "varae_agri_zone": {
+      "site_name": "Agricultural Zone",
+      "controlling_entity": "HelixTerra",
+      "production_rate": {
+        "FoodConcentrate": 200,
+        "OrganicCompounds": 80
+      },
+      "storage_capacity": {
+        "total_capacity": 1000,
+        "current_stored": {
+          "FoodConcentrate": 100,
+          "OrganicCompounds": 40
+        },
+        "warning_threshold": 0.8,
+        "critical_threshold": 0.95,
+        "overflow_behavior": "reduced_production"
+      },
+      "cycle_time": "24 hours",
+      "workforce_required": 100,
+      "power_consumption": 90,
+      "notes": "Main food production facility for the entire system"
+    },
+    "orbital_relay3": {
+      "site_name": "Small-Scale Refinery",
+      "controlling_entity": "MinersGuild",
+      "production_rate": {
+        "Hydrogen": 150,
+        "Helium3": 30
+      },
+      "storage_capacity": {
+        "total_capacity": 800,
+        "current_stored": {
+          "Hydrogen": 75,
+          "Helium3": 15
+        },
+        "warning_threshold": 0.8,
+        "critical_threshold": 0.9,
+        "overflow_behavior": "halt_production"
+      },
+      "cycle_time": "12 hours",
+      "workforce_required": 30,
+      "power_consumption": 120,
+      "notes": "Specialized facility harvesting gases from nearby nebula"
+    }
+  },
+  "production_chains": {
+    "basic_metal_refining": {
+      "id": "BasicMetalRefinement",
+      "input_materials": {
+        "IronOre": 100
+      },
+      "process_steps": [
+        {
+          "name": "Crushing",
+          "facility_type": "BasicRefinery",
+          "duration_hours": 0.5,
+          "output_ratio": 0.95
+        },
+        {
+          "name": "Smelting",
+          "facility_type": "BasicRefinery",
+          "duration_hours": 1.0,
+          "output_ratio": 0.8
+        }
+      ],
+      "output_materials": {
+        "IronIngot": 80
+      },
+      "byproducts": {
+        "IronSlag": 15
+      }
+    },
+    "titanium_processing": {
+      "id": "TitaniumProcessing",
+      "input_materials": {
+        "TitaniumOre": 100
+      },
+      "process_steps": [
+        {
+          "name": "Advanced Crushing",
+          "facility_type": "AdvancedRefinery",
+          "duration_hours": 0.75,
+          "output_ratio": 0.9
+        },
+        {
+          "name": "Titanium Smelting",
+          "facility_type": "AdvancedRefinery",
+          "duration_hours": 2.0,
+          "output_ratio": 0.65
+        },
+        {
+          "name": "Alloying",
+          "facility_type": "AlloyLab",
+          "duration_hours": 1.5,
+          "output_ratio": 0.9
+        }
+      ],
+      "output_materials": {
+        "TitaniumAlloy": 65
+      },
+      "byproducts": {
+        "TitaniumSlag": 20,
+        "RareMetalTraces": 5
+      }
+    }
+  },
+  "consumption_sites": {
+    "varae_manufacturing": {
+      "site_name": "Manufacturing District",
+      "controlling_entity": "Voxacore Systems",
+      "consumption_rate": {
+        "iron_ore": 120,
+        "copper_ore": 100,
+        "aluminum_ore": 70,
+        "titanium": 50,
+        "rare_earth_minerals": 30,
+        "silicon": 90
+      },
+      "storage_capacity": {
+        "input_capacity": 1800,
+        "current_stored": {
+          "iron_ore": 240,
+          "copper_ore": 200,
+          "aluminum_ore": 140,
+          "titanium": 100,
+          "rare_earth_minerals": 60,
+          "silicon": 180
+        },
+        "minimum_threshold": 0.2,
+        "critical_threshold": 0.1,
+        "shortage_behavior": "reduced_production"
+      },
+      "output_products": ["Equipment Parts", "Consumer Goods", "Construction Materials"],
+      "cycle_time": "24 hours",
+      "workforce_required": 150,
+      "power_consumption": 180
+    },
+    "station_theta_market": {
+      "site_name": "Theta Central Market",
+      "controlling_entity": "Traders Guild",
+      "daily_trade_volume": {
+        "common_materials": 400,
+        "rare_materials": 200,
+        "exotic_materials": 50
+      },
+      "storage_capacity": {
+        "total_capacity": 3000,
+        "current_stored": {
+          "common_materials": 800,
+          "rare_materials": 400,
+          "exotic_materials": 100
+        },
+        "warning_threshold": 0.85,
+        "critical_threshold": 0.95,
+        "overflow_behavior": "price_reduction"
+      },
+      "price_multiplier": {
+        "common_materials": 1.2,
+        "rare_materials": 1.5,
+        "exotic_materials": 2.0
+      },
+      "export_percentage": 0.7,
+      "cycle_time": "24 hours",
+      "notes": "Primary trade hub that determines system-wide prices"
+    },
+    "thermal_processing": {
+      "site_name": "Thermal Processing Plant",
+      "controlling_entity": "Stratiron Heavy",
+      "consumption_rate": {
+        "iron_ore": 80,
+        "copper_ore": 60,
+        "rare_earth_minerals": 20,
+        "volcanic_crystals": 30
+      },
+      "storage_capacity": {
+        "input_capacity": 800,
+        "current_stored": {
+          "iron_ore": 160,
+          "copper_ore": 120,
+          "rare_earth_minerals": 40,
+          "volcanic_crystals": 60
+        },
+        "minimum_threshold": 0.25,
+        "critical_threshold": 0.1,
+        "shortage_behavior": "reduced_production"
+      },
+      "output_products": ["Processed Metals", "Industrial Components"],
+      "cycle_time": "24 hours",
+      "workforce_required": 45,
+      "power_consumption": 140
+    }
+  },
+  "hauler_mechanics": {
+    "hauler_types": [
+      {
+        "type": "Courier",
+        "cargo_capacity": 150,
+        "speed": "very fast",
+        "fuel_consumption": "medium",
+        "crew_required": 2,
+        "typical_route_length": "short",
+        "operating_cost_per_trip": 80,
+        "primary_use": "Fast delivery of small, high-value cargo"
+      },
+      {
+        "type": "Freighter",
+        "cargo_capacity": 800,
+        "speed": "medium",
+        "fuel_consumption": "medium",
+        "crew_required": 6,
+        "typical_route_length": "medium",
+        "operating_cost_per_trip": 180,
+        "primary_use": "Medium cargo transport with decent defensive capabilities"
+      },
+      {
+        "type": "Hauler",
+        "cargo_capacity": 1200,
+        "speed": "slow",
+        "fuel_consumption": "high",
+        "crew_required": 8,
+        "typical_route_length": "long",
+        "operating_cost_per_trip": 250,
+        "primary_use": "Bulk cargo transport between established routes"
+      },
+      {
+        "type": "Transport",
+        "cargo_capacity": 600,
+        "speed": "medium",
+        "fuel_consumption": "medium",
+        "crew_required": 8,
+        "typical_route_length": "any",
+        "operating_cost_per_trip": 200,
+        "primary_use": "Passenger transportation with moderate cargo capacity",
+        "notes": "Required for passenger transport and specialized cargo"
+      }
+    ],
+    "hauler_availability": {
+      "Voxacore Systems": {
+        "Courier": 20,
+        "Freighter": 15,
+        "Hauler": 25,
+        "Transport": 8
+      },
+      "Stratiron Heavy": {
+        "Courier": 6,
+        "Freighter": 8,
+        "Hauler": 18,
+        "Transport": 2
+      },
+      "Independent": {
+        "Courier": 15,
+        "Freighter": 12,
+        "Hauler": 10,
+        "Transport": 5
+      },
+      "Spacer Brotherhood": {
+        "Courier": 10,
+        "Freighter": 15,
+        "Hauler": 10,
+        "Transport": 8
+      }
+    },
+    "route_priorities": {
+      "critical_shortage": 10,
+      "corporate_contract": 8,
+      "high_value_cargo": 7,
+      "standard_route": 5,
+      "speculative_trade": 3
+    }
+  },
+  "economic_balance": {
+    "total_daily_production": {
+      "common_materials": 765,
+      "rare_materials": 315,
+      "exotic_materials": 76
+    },
+    "total_daily_consumption": {
+      "common_materials": 520,
+      "rare_materials": 130,
+      "exotic_materials": 0
+    },
+    "export_surplus": {
+      "common_materials": 245,
+      "rare_materials": 185,
+      "exotic_materials": 76
+    },
+    "transport_capacity": {
+      "available_daily": 9500,
+      "required_daily": 6500,
+      "bottleneck_risk": "medium"
+    }
+  },
+  "simulation_parameters": {
+    "production_variability": 0.15,
+    "price_fluctuation_range": 0.2,
+    "disaster_chance_per_cycle": 0.05,
+    "production_bonus_chance": 0.08,
+    "workforce_efficiency_multiplier": 1.0,
+    "default_cycle_time_hours": 24,
+    "logistics_parameters": {
+      "hauler_request_delay": 6,
+      "loading_time_hours": 3,
+      "transport_time_multiplier": 1.0,
+      "unloading_time_hours": 2,
+      "maintenance_downtime_chance": 0.03,
+      "route_disruption_chance": 0.02,
+      "price_per_distance_unit": 0.5
+    }
+  },
+  "metadata": {
+    "version": "1.2",
+    "created": "2025-06-15",
+    "updated": "2025-06-22",
+    "notes": "Aligned hauler types with official ship classification system"
+  }
+} 

@@ -1,0 +1,5 @@
+2025-06-13 11:50:20.553 +02:00 [WRN] [SECURITY_AUDIT] unauthorized_access | User: user-001 | Resource: admin_panel | Action: view | Authorized: false | Reason: insufficient_permissions
+2025-06-13 11:52:29.234 +02:00 [DBG] [MONITORING] kafka_message_received from ConsoleMonitorService | Data: {
+  "topic": "position-updates",
+  "message_count": 150
+}

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "3TK4zmqaav8=",
+  "success": true,
+  "projectFilePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.WorldData\\SpaceTrader.WorldData.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marti\\.nuget\\packages\\system.text.json\\10.0.0\\system.text.json.10.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Text.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.WorldData\\SpaceTrader.WorldData.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.WorldData\\SpaceTrader.WorldData.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

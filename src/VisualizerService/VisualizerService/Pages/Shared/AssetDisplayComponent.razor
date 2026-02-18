@@ -1,0 +1,17 @@
+@using VisualizerService.Models
+
+@* Asset rendering is now handled by the JS canvas. This component is a placeholder for future interop (e.g., click selection from canvas). *@
+@if (Assets != null)
+{
+    <ul>
+        @foreach (var asset in Assets)
+        {
+            <li @onclick="() => OnAssetSelected.InvokeAsync(asset)">@asset.Name (@asset.Type)</li>
+        }
+    </ul>
+}
+
+@code {
+    [Parameter] public new IEnumerable<DurenSystemAsset>? Assets { get; set; }
+    [Parameter] public EventCallback<DurenSystemAsset?> OnAssetSelected { get; set; }
+} 

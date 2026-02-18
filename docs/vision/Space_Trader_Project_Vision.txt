@@ -1,0 +1,51 @@
+Space Trader
+
+Loop 1: Ore and other mined minerals
+mining ore
+break down at refinery on an outpost. (ore is very large/heavy before being refined) Huge ships can have an onboard refinery, but it takes a huge power source also.
+transport refined materials to factory making parts for ship or construction
+transport (ship) construction parts  to shipyard or construction site.
+
+Loop 2: food supply
+farm outposts constantly need their goods delivered to high pop worlds.
+Much of this logistics network is on the planet. Ending up at 1 or 2 central hubs that can or pack the food to ship to other worlds.
+Merchants can buy into the farms, food packing plants or shipping hubs. 
+
+Merchants can own refinery, facotry, shipyards, mining rights and construction sites.
+Players, NPC and Firms/goverment can issue contracts:
+	to allow mining 
+	to build an outpost or factories (shipyard/refinery).
+	to deliver materials to a factory or construction site.
+	to deliver ships to a system.
+	to build factories and ships in a system (for a steady supply or ships for the war efford)
+
+Merchants can accept delivery contracts: shipyards.
+
+Players can take on one or multiple roles 
+miner, mining ore
+
+transporter, buy/rent a freighter and haul goods, materials to supply where the need is.
+
+merchant, The boss of transporters. Pull the strings of the supply chain. Hire transporters. Accept supply contracts.
+
+freelancer, mix between transporter and merchant. travels between systems to fill demands. Buy low, sell high.
+
+entrepeneur, hire construction crews. accept construction contracts. hire merchants to supply materials.
+
+Businessman, Manage factories, mining contracts, 
+
+Bodyguard, get hired to protect miners and transporters.
+
+pirate, rob miners and transporters, Can build/take over space station or outposts to use as a pirate base.
+
+Claim jumper, mine asteroids without a permit, or mine another corps claimed mining zones.
+
+Goverment official, handle the development of a system. sell mining rights, develop outposts and system economi, attract merchants to invest in your system. Collect tax.
+
+bounty hunter, track and locate pirates and pirate bases.
+
+smuggler, haul illegal or stolen goods. haul goods from pirate bases.
+
+Pirate warlord. Same as a firm but focus on illegal activity. can build an entire chain of supply, refinery, factory, shipyard off the grid and do their own thing. Can essentially set up a pirate goverment in an unclaimed system.
+
+Military man. rise through the ranks of goverment military

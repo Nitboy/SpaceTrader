@@ -1,0 +1,74 @@
+{
+  "processingRates": {
+    "BasicComponents": {
+      "baseRate": 10.0,
+      "description": "Simple parts, minimal processing"
+    },
+    "StandardComponents": {
+      "baseRate": 25.0,
+      "description": "Average complexity parts"
+    },
+    "AdvancedComponents": {
+      "baseRate": 50.0,
+      "description": "Complex mechanisms, precision required"
+    },
+    "HighTechComponents": {
+      "baseRate": 100.0,
+      "description": "Cutting-edge technology, specialized equipment"
+    }
+  },
+  "complexityMultipliers": {
+    "Simple": {
+      "multiplier": 1.0,
+      "description": "Single-step processes"
+    },
+    "Moderate": {
+      "multiplier": 1.2,
+      "description": "2-3 step processes"
+    },
+    "Complex": {
+      "multiplier": 1.5,
+      "description": "4-5 step processes, precision required"
+    },
+    "VeryComplex": {
+      "multiplier": 2.0,
+      "description": "Multi-stage processes, specialized equipment"
+    },
+    "Experimental": {
+      "multiplier": 3.0,
+      "description": "Cutting-edge technology, highly specialized"
+    }
+  },
+  "specializationDiscounts": {
+    "PerfectMatch": {
+      "discount": 0.2,
+      "description": "Facility specialized for exact component"
+    },
+    "GoodMatch": {
+      "discount": 0.1,
+      "description": "Facility suited for component category"
+    },
+    "AdequateMatch": {
+      "discount": 0.05,
+      "description": "General facility with some specialization"
+    },
+    "NoMatch": {
+      "discount": 0.0,
+      "description": "Generic facility, no specialization benefit"
+    }
+  },
+  "bulkOrderDiscounts": [
+    {
+      "minQuantity": 100,
+      "discount": 0.05
+    },
+    {
+      "minQuantity": 500,
+      "discount": 0.1
+    },
+    {
+      "minQuantity": 1000,
+      "discount": 0.15
+    }
+  ]
+} 

@@ -1,0 +1,298 @@
+{
+  "markets": {
+    "OrbusMarket": {
+      "name": "Orbus Colony Market",
+      "description": "The central marketplace of the Orbus mining colony, specializing in raw materials and basic supplies",
+      "parentCelestialBody": "Orbus",
+      "marketType": "ColonyMarket",
+      "securityLevel": "Medium",
+      "controllingFaction": "StratironHeavy",
+      "presentFactions": ["StratironHeavy", "MinersGuild", "SpacerBrotherhood"],
+      "resourcePriceModifiers": {
+        "IronOre": -0.1,
+        "CopperOre": -0.15,
+        "RefinedFuel": 0.2
+      },
+      "connectedMarkets": ["DurensBeltOutpost", "VaraeMarket"],
+      "economicSites": ["EpsilonMineComplex", "OrbusGeneratorGrid", "OrbusLandingFields"],
+      "tradeVolume": 5000,
+      "taxRate": 0.05,
+      "hasStorageFacilities": true,
+      "isDockingPoint": true,
+      "isConvoyStop": false
+    },
+    "VaraeMarket": {
+      "name": "Varae Central Market",
+      "description": "The largest marketplace in the Duren system, serving as the primary trading hub",
+      "parentCelestialBody": "Varae",
+      "marketType": "PlanetaryHub",
+      "securityLevel": "High",
+      "controllingFaction": "VoxacoreSystems",
+      "presentFactions": ["VoxacoreSystems", "StratironHeavy", "RedspireVentures", "HelixTerra", "TradersGuild", "MinersGuild", "SpacerBrotherhood", "BountyHuntersGuild"],
+      "resourcePriceModifiers": {
+        "BasicCircuit": -0.05,
+        "IronIngot": -0.05,
+        "QuantumCrystals": 0.1
+      },
+      "connectedMarkets": ["OrbusMarket", "KeltrenOutpost", "StationThetaMarket", "OrbitalRelay3Market"],
+      "economicSites": ["VaraeManufacturingDistrict", "VaraeCentralExchange", "VaraeAgriZone", "VaraeTechCenter"],
+      "tradeVolume": 25000,
+      "taxRate": 0.07,
+      "hasStorageFacilities": true,
+      "isDockingPoint": true,
+      "isConvoyStop": true
+    },
+    "DurensBeltOutpost": {
+      "name": "Duren's Belt Outpost",
+      "description": "A rugged mining outpost serving the asteroid belt miners with essential supplies and ore trading",
+      "parentCelestialBody": "DurensBelt",
+      "marketType": "MiningOutpost",
+      "securityLevel": "Low",
+      "controllingFaction": "MinersGuild",
+      "presentFactions": ["MinersGuild", "StratironHeavy", "RedspireVentures", "SpacerBrotherhood"],
+      "resourcePriceModifiers": {
+        "IronOre": -0.2,
+        "CopperOre": -0.25,
+        "TitaniumOre": -0.15,
+        "PlatinumOre": -0.1,
+        "RefinedFuel": 0.3
+      },
+      "connectedMarkets": ["OrbusMarket", "DeepFieldStation"],
+      "economicSites": ["ClaimFields", "MobileRefinery", "BeltRelayNetwork", "ProspectorZone"],
+      "tradeVolume": 8000,
+      "taxRate": 0.03,
+      "hasStorageFacilities": true,
+      "isDockingPoint": true,
+      "isConvoyStop": false
+    },
+    "StationThetaMarket": {
+      "name": "Station Theta Trading Hub",
+      "description": "The primary orbital market in the Duren system, specializing in high-tech goods and interstellar trade",
+      "parentCelestialBody": "StationTheta",
+      "marketType": "SpaceStation",
+      "securityLevel": "High",
+      "controllingFaction": "VoxacoreSystems",
+      "presentFactions": ["VoxacoreSystems", "RedspireVentures", "TradersGuild", "BountyHuntersGuild"],
+      "resourcePriceModifiers": {
+        "QuantumCrystals": -0.05,
+        "BasicCircuit": -0.1,
+        "IronOre": 0.2
+      },
+      "connectedMarkets": ["VaraeMarket", "OrbitalRelay3Market"],
+      "economicSites": ["ThetaCentralMarket", "ThetaCustomsAuthority", "ThetaEmbassyRow", "ThetaHighTechQuarter"],
+      "tradeVolume": 20000,
+      "taxRate": 0.08,
+      "hasStorageFacilities": true,
+      "isDockingPoint": true,
+      "isConvoyStop": true
+    },
+    "KeltrenOutpost": {
+      "name": "Keltren Mining Outpost",
+      "description": "A harsh volcanic mining operation focused on rare metals extraction",
+      "parentCelestialBody": "Keltren",
+      "marketType": "MiningOutpost",
+      "securityLevel": "Low",
+      "controllingFaction": "StratironHeavy",
+      "presentFactions": ["StratironHeavy", "MinersGuild"],
+      "resourcePriceModifiers": {
+        "IronOre": -0.1,
+        "TitaniumOre": -0.2,
+        "RefinedFuel": 0.25
+      },
+      "connectedMarkets": ["VaraeMarket"],
+      "economicSites": ["MagmaTapFacility", "HardenedGenerators", "EmergencyShuttleNetwork"],
+      "tradeVolume": 3000,
+      "taxRate": 0.04,
+      "hasStorageFacilities": true,
+      "isDockingPoint": false,
+      "isConvoyStop": false
+    },
+    "OrbitalRelay3Market": {
+      "name": "Orbital Relay-3 Trading Post",
+      "description": "A remote communications relay that also serves as a fueling station and trading post",
+      "parentCelestialBody": "OrbitalRelay3",
+      "marketType": "RemoteOutpost",
+      "securityLevel": "Medium",
+      "controllingFaction": "SpacerBrotherhood",
+      "presentFactions": ["SpacerBrotherhood", "HelixTerra"],
+      "resourcePriceModifiers": {
+        "RawFuel": -0.2,
+        "RefinedFuel": -0.15,
+        "Hydrogen": -0.25,
+        "BasicCircuit": 0.15
+      },
+      "connectedMarkets": ["VaraeMarket", "StationThetaMarket"],
+      "economicSites": ["SignalArray", "MonitoringCenter", "FuelRefinery"],
+      "tradeVolume": 2000,
+      "taxRate": 0.02,
+      "hasStorageFacilities": true,
+      "isDockingPoint": true,
+      "isConvoyStop": false
+    },
+    "DeepFieldStation": {
+      "name": "Deep Field Station",
+      "description": "A highly specialized outpost in the distant reaches of the asteroid field, focusing on exotic materials",
+      "parentCelestialBody": "DeepAsteroidField",
+      "marketType": "SpecializedOutpost",
+      "securityLevel": "Dangerous",
+      "controllingFaction": "RedspireVentures",
+      "presentFactions": ["RedspireVentures", "BountyHuntersGuild"],
+      "resourcePriceModifiers": {
+        "PlatinumOre": -0.3,
+        "QuantumCrystals": -0.25,
+        "RefinedFuel": 0.5
+      },
+      "connectedMarkets": ["DurensBeltOutpost"],
+      "economicSites": ["DeepProspectingBase", "SecureStorageBunker", "ExperimentalLab"],
+      "tradeVolume": 1500,
+      "taxRate": 0.1,
+      "hasStorageFacilities": true,
+      "isDockingPoint": false,
+      "isConvoyStop": false
+    }
+  },
+  "economicSites": [
+    {
+      "id": "EpsilonMineComplex",
+      "name": "Epsilon Mine Complex",
+      "description": "A large-scale mining operation extracting common minerals from Orbus",
+      "type": "Mine",
+      "parentMarket": "OrbusMarket",
+      "controllingEntity": "StratironHeavy",
+      "economicValue": 4,
+      "producedResources": ["IronOre", "CopperOre"],
+      "consumedResources": ["RefinedFuel"],
+      "productionCapacity": 1000,
+      "resourceQualityModifier": 1.0,
+      "productionEfficiency": 0.9,
+      "resourcePriceModifiers": {
+        "IronOre": -0.15,
+        "CopperOre": -0.2
+      }
+    },
+    {
+      "id": "OrbusGeneratorGrid",
+      "name": "Generator Grid Alpha",
+      "description": "Power generation facility providing energy to the Orbus colony",
+      "type": "PowerPlant",
+      "parentMarket": "OrbusMarket",
+      "controllingEntity": "HelixTerra",
+      "economicValue": 3,
+      "producedResources": [],
+      "consumedResources": ["RawFuel", "RefinedFuel"],
+      "productionCapacity": 500,
+      "resourceQualityModifier": 1.0,
+      "productionEfficiency": 0.8,
+      "resourcePriceModifiers": {}
+    },
+    {
+      "id": "MagmaTapFacility",
+      "name": "Magma Tap Facility",
+      "description": "A specialized mining operation that extracts minerals directly from Keltren's magma flows",
+      "type": "SpecializedMine",
+      "parentMarket": "KeltrenOutpost",
+      "controllingEntity": "StratironHeavy",
+      "economicValue": 5,
+      "producedResources": ["IronOre", "TitaniumOre"],
+      "consumedResources": ["RefinedFuel"],
+      "productionCapacity": 800,
+      "resourceQualityModifier": 1.2,
+      "productionEfficiency": 0.75,
+      "resourcePriceModifiers": {
+        "TitaniumOre": -0.25
+      }
+    },
+    {
+      "id": "VaraeManufacturingDistrict",
+      "name": "Manufacturing District",
+      "description": "Varae's industrial zone with numerous factories producing various components",
+      "type": "IndustrialZone",
+      "parentMarket": "VaraeMarket",
+      "controllingEntity": "VoxacoreSystems",
+      "economicValue": 7,
+      "producedResources": ["BasicCircuit", "IronIngot"],
+      "consumedResources": ["IronOre", "CopperOre", "TitaniumOre"],
+      "productionCapacity": 2000,
+      "resourceQualityModifier": 1.1,
+      "productionEfficiency": 0.95,
+      "resourcePriceModifiers": {
+        "BasicCircuit": -0.1,
+        "IronIngot": -0.1
+      }
+    },
+    {
+      "id": "ProspectorZone",
+      "name": "Prospector Zone",
+      "description": "A chaotic frontier area where independent miners stake claims and extract resources",
+      "type": "MiningRegion",
+      "parentMarket": "DurensBeltOutpost",
+      "controllingEntity": "MinersGuild",
+      "economicValue": 6,
+      "producedResources": ["IronOre", "CopperOre", "TitaniumOre", "PlatinumOre"],
+      "consumedResources": ["RefinedFuel"],
+      "productionCapacity": 1500,
+      "resourceQualityModifier": 0.9,
+      "productionEfficiency": 0.7,
+      "resourcePriceModifiers": {
+        "IronOre": -0.3,
+        "CopperOre": -0.3,
+        "TitaniumOre": -0.2,
+        "PlatinumOre": -0.15
+      }
+    },
+    {
+      "id": "ThetaHighTechQuarter",
+      "name": "High-Tech Quarter",
+      "description": "The advanced technology district of Station Theta, specializing in cutting-edge electronics",
+      "type": "TechnologyHub",
+      "parentMarket": "StationThetaMarket",
+      "controllingEntity": "VoxacoreSystems",
+      "economicValue": 8,
+      "producedResources": ["BasicCircuit"],
+      "consumedResources": ["CopperOre", "IronIngot"],
+      "productionCapacity": 1200,
+      "resourceQualityModifier": 1.3,
+      "productionEfficiency": 0.9,
+      "resourcePriceModifiers": {
+        "BasicCircuit": -0.2
+      }
+    },
+    {
+      "id": "FuelRefinery",
+      "name": "Small-Scale Refinery",
+      "description": "A fuel processing facility that collects and refines local gas deposits",
+      "type": "Refinery",
+      "parentMarket": "OrbitalRelay3Market",
+      "controllingEntity": "HelixTerra",
+      "economicValue": 5,
+      "producedResources": ["RefinedFuel"],
+      "consumedResources": ["RawFuel", "Hydrogen"],
+      "productionCapacity": 800,
+      "resourceQualityModifier": 1.0,
+      "productionEfficiency": 0.85,
+      "resourcePriceModifiers": {
+        "RawFuel": -0.25,
+        "RefinedFuel": -0.2,
+        "Hydrogen": -0.3
+      }
+    },
+    {
+      "id": "DeepProspectingBase",
+      "name": "Deep Prospecting Base",
+      "description": "A high-risk mining operation extracting extremely valuable exotic materials",
+      "type": "ExtractionFacility",
+      "parentMarket": "DeepFieldStation",
+      "controllingEntity": "RedspireVentures",
+      "economicValue": 9,
+      "producedResources": ["PlatinumOre", "QuantumCrystals"],
+      "consumedResources": ["RefinedFuel"],
+      "productionCapacity": 400,
+      "resourceQualityModifier": 1.4,
+      "productionEfficiency": 0.6,
+      "resourcePriceModifiers": {
+        "PlatinumOre": -0.35,
+        "QuantumCrystals": -0.3
+      }
+    }
+  ]
+} 

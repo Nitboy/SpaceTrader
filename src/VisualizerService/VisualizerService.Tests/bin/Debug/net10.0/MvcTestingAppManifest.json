@@ -1,0 +1,5 @@
+{
+  "SpaceTrader.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Common",
+  "SpaceTrader.Messaging, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Messaging",
+  "VisualizerService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\ws\\SpaceTrader\\src\\VisualizerService\\VisualizerService"
+}

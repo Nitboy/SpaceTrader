@@ -1,0 +1,51 @@
+{
+  "haulingRates": {
+    "Standard": {
+      "baseRate": 25.0,
+      "volumeMultiplier": 0.1,
+      "description": "Regular shipping, 3-5 day delivery"
+    },
+    "Express": {
+      "baseRate": 50.0,
+      "volumeMultiplier": 0.15,
+      "description": "Prioritized shipping, 1-2 day delivery"
+    },
+    "Bulk": {
+      "baseRate": 15.0,
+      "volumeMultiplier": 0.05,
+      "description": "Large cargo volumes, 5-7 day delivery"
+    },
+    "Secure": {
+      "baseRate": 40.0,
+      "volumeMultiplier": 0.2,
+      "description": "Armed escort, secure shipping lanes"
+    }
+  },
+  "securityMultipliers": {
+    "High": 1.0,
+    "Medium": 1.2,
+    "Low": 1.5,
+    "Dangerous": 2.0
+  },
+  "factionModifiers": {
+    "StratironHeavy": -0.1,
+    "VoxacoreSystems": -0.15,
+    "SpacerBrotherhood": -0.05,
+    "MinersGuild": 0.05,
+    "BountyHuntersGuild": 0.1
+  },
+  "bulkDiscounts": [
+    {
+      "minQuantity": 1000,
+      "discount": 0.05
+    },
+    {
+      "minQuantity": 5000,
+      "discount": 0.1
+    },
+    {
+      "minQuantity": 10000,
+      "discount": 0.15
+    }
+  ]
+} 

@@ -1,0 +1,13 @@
+Space Station vs Orbital Facility
+
+| Feature                        | Space Station                              | Orbital Facility                          |
+|-------------------------------|--------------------------------------------|-------------------------------------------|
+| Purpose                       | Multi-functional hub for trade, living, travel | Single-purpose industrial or strategic module |
+| Size & Complexity             | Large, modular, often inhabited            | Small to medium-sized, often uncrewed     |
+| Common Roles                  | Trade hub, living quarters, contract center| Refinery, relay, prison, radar, shipyard  |
+| Player Interaction            | Frequent: dock, trade, take missions, repair | Specialized: deliver cargo, hack, defend, extract |
+| Ownership Type                | Factions, corps, or independent operators  | Usually corp/military/private sector      |
+| Examples                      | Freeport Trade Hub, Civilian Orbital City  | Mining Refinery Station, Sensor Relay     |
+| May Contain Sub-Nodes        | Yes: markets, hangars, barracks, etc.      | Rarely: only function-specific modules    |
+| Gameplay Role                 | Central hub for activity and player agency | Puzzle/contract target, node in a supply loop |
+| Lore Use                      | Civilization markers, strategic points     | Infrastructure elements, system backbone  |

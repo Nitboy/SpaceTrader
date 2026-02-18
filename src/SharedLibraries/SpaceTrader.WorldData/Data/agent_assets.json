@@ -1,0 +1,259 @@
+{
+  "agents": [
+    {
+      "id": "milo_grant",
+      "name": "Milo Grant",
+      "affiliation": "Stratiron Heavy",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Opulent Venture",
+          "ship_type_id": "guild_pathfinder",
+          "description": "A heavily modified luxury vessel with reinforced hull and advanced security systems. Features an opulent entertainment deck for hosting business partners.",
+          "location": "Orbits between Duren Prime and the asteroid belt",
+          "custom_features": ["Luxury entertainment suite", "Private negotiation chambers", "Enhanced security systems", "Gold-plated interior fixtures"]
+        },
+        {
+          "type": "residence",
+          "name": "Grant Estate",
+          "location": "Duren Prime, Northern Hemisphere",
+          "description": "Sprawling compound with private landing pad and security perimeter",
+          "security_level": "Maximum"
+        }
+      ]
+    },
+    {
+      "id": "tena_vale",
+      "name": "Tena Vale",
+      "affiliation": "Voxacore Systems",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Logical Conclusion",
+          "ship_type_id": "science_vessel",
+          "description": "A cutting-edge command vessel equipped with advanced data processing centers and communication arrays.",
+          "location": "Primarily stationed at Voxacore Logistics Hub",
+          "custom_features": ["Advanced data processing center", "Holographic command interface", "Quantum encryption suite", "Automated defense systems"]
+        },
+        {
+          "type": "residence",
+          "name": "Voxacore Executive Suite",
+          "location": "Orbital Relay-3",
+          "description": "Minimalist living quarters with state-of-the-art data access and security",
+          "security_level": "High"
+        }
+      ]
+    },
+    {
+      "id": "maren_lusk",
+      "name": "Dr. Maren Lusk",
+      "affiliation": "Helix Terra",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Verdant Explorer",
+          "ship_type_id": "explorer",
+          "description": "Research vessel with extensive laboratory facilities and specialized bio-containment units.",
+          "location": "Frequently orbits Orbus",
+          "custom_features": ["Hydroponics lab", "Specimen containment facility", "Atmospheric sampling equipment", "Sustainable life support systems"]
+        },
+        {
+          "type": "residence",
+          "name": "Helix Research Station Alpha",
+          "location": "Orbus Orbit",
+          "description": "Combined research facility and living quarters with extensive botanical gardens",
+          "security_level": "Moderate"
+        }
+      ]
+    },
+    {
+      "id": "jon_irel",
+      "name": "Jon \"Jugg\" Irel",
+      "affiliation": "Redspire Ventures",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Iron Resolve",
+          "ship_type_id": "gunship",
+          "description": "Former military vessel retrofitted with luxury accommodations while maintaining combat capabilities.",
+          "location": "Mobile throughout the system",
+          "custom_features": ["Military-grade weapons systems", "Tactical command center", "Reinforced combat bridge", "Executive quarters"]
+        },
+        {
+          "type": "residence",
+          "name": "Redspire Compound",
+          "location": "Asteroid Belt, Hidden Location",
+          "description": "Fortified base built into a large asteroid, serves as both home and company headquarters",
+          "security_level": "Maximum"
+        }
+      ]
+    },
+    {
+      "id": "issar_brek",
+      "name": "Issar Brek",
+      "affiliation": "Miners Guild",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Honest Labor",
+          "ship_type_id": "excavator",
+          "description": "Modified mining vessel that serves as both transportation and mobile inspection platform.",
+          "location": "Frequently in the asteroid belt",
+          "custom_features": ["Mining equipment testing lab", "Safety inspection tools", "Reinforced hull", "Emergency rescue equipment"]
+        },
+        {
+          "type": "residence",
+          "name": "Miners Guild Headquarters",
+          "location": "Asteroid Belt, Mining Outpost Alpha",
+          "description": "Modest quarters attached to the guild's main office",
+          "security_level": "Low"
+        }
+      ]
+    },
+    {
+      "id": "valen_rho",
+      "name": "Valen Rho",
+      "affiliation": "Traders Guild",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Fair Exchange",
+          "ship_type_id": "freighter",
+          "description": "Elegant trading vessel with secure cargo holds and comfortable meeting spaces.",
+          "location": "Travels between major trading hubs",
+          "custom_features": ["Secure negotiation room", "Artifact display cases", "Advanced market analysis systems", "Luxury guest quarters"]
+        },
+        {
+          "type": "residence",
+          "name": "The Gilded Spire",
+          "location": "Duren Prime, Trade District",
+          "description": "Penthouse suite in the most prestigious building in the trade district",
+          "security_level": "High"
+        }
+      ]
+    },
+    {
+      "id": "kara_sedge",
+      "name": "Kara Sedge",
+      "affiliation": "Bounty Hunters Guild",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Silent Justice",
+          "ship_type_id": "interceptor",
+          "description": "Stealth-capable pursuit vessel with advanced tracking systems and prisoner containment.",
+          "location": "Constantly mobile",
+          "custom_features": ["Stealth systems", "Advanced targeting array", "Prisoner containment cells", "Trophy collection room"]
+        },
+        {
+          "type": "residence",
+          "name": "Unknown",
+          "location": "Location frequently changes",
+          "description": "Kara maintains multiple safe houses throughout the system",
+          "security_level": "Maximum"
+        }
+      ]
+    },
+    {
+      "id": "olin_derex",
+      "name": "Olin Derex",
+      "affiliation": "Spacer Brotherhood",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Helping Hand",
+          "ship_type_id": "courier",
+          "description": "Retrofitted rescue vessel with enhanced medical facilities and repair equipment.",
+          "location": "Patrols common space lanes",
+          "custom_features": ["Medical bay", "Repair workshop", "Extended range fuel tanks", "Salvage equipment"]
+        },
+        {
+          "type": "residence",
+          "name": "Brotherhood Haven",
+          "location": "Converted space station near jump point",
+          "description": "Communal living space that doubles as headquarters for the Spacer Brotherhood",
+          "security_level": "Moderate"
+        }
+      ]
+    },
+    {
+      "id": "lyra_voss",
+      "name": "Lyra Voss",
+      "affiliation": "Independent",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Reclaimer",
+          "ship_type_id": "prospector",
+          "description": "Heavily modified salvage vessel with custom drone control systems.",
+          "location": "Outer reaches of the system",
+          "custom_features": ["Drone control center", "Salvage processing equipment", "Component fabricator", "Makeshift living quarters"]
+        }
+      ]
+    },
+    {
+      "id": "dario_kess",
+      "name": "Captain Dario Kess",
+      "affiliation": "Independent",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Lucky Break",
+          "ship_type_id": "freighter",
+          "description": "Well-maintained trading vessel with numerous hidden compartments.",
+          "location": "Travels between all inhabited areas",
+          "custom_features": ["Hidden cargo compartments", "Disguised weapon systems", "Enhanced sensor jamming", "Luxury captain's quarters"]
+        }
+      ]
+    },
+    {
+      "id": "eliza_noor",
+      "name": "Eliza Noor",
+      "affiliation": "Independent",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Ghost Protocol",
+          "ship_type_id": "courier",
+          "description": "Stealth courier with advanced electronic countermeasures and data storage.",
+          "location": "Constantly changing",
+          "custom_features": ["Signal jamming suite", "Data encryption vault", "Identity masking transponder", "Emergency escape pod"]
+        }
+      ]
+    },
+    {
+      "id": "hector_gann",
+      "name": "Hector Gann",
+      "affiliation": "Independent",
+      "assets": [
+        {
+          "type": "vehicle",
+          "category": "ship",
+          "name": "Family Legacy",
+          "ship_type_id": "excavator",
+          "description": "Old but well-maintained mining vessel passed down through generations.",
+          "location": "Gann family claim in the asteroid belt",
+          "custom_features": ["Vintage mining equipment", "Family heirloom collection", "Reinforced hull plating", "Custom ore processing unit"]
+        },
+        {
+          "type": "residence",
+          "name": "Gann Homestead",
+          "location": "Hollowed asteroid in the Gann family claim",
+          "description": "Multi-generational home built inside a large asteroid",
+          "security_level": "Moderate"
+        }
+      ]
+    }
+  ]
+} 

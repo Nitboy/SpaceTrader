@@ -1,0 +1,12 @@
+@* Placeholder for zoom control UI *@
+<div class="zoom-controls">
+    <button class="btn btn-control" @onclick="OnZoomIn">🔍 Zoom In</button>
+    <button class="btn btn-control" @onclick="OnZoomOut">🔍 Zoom Out</button>
+    <button class="btn btn-control" @onclick="OnResetView">🎯 Reset View</button>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnZoomIn { get; set; }
+    [Parameter] public EventCallback OnZoomOut { get; set; }
+    [Parameter] public EventCallback OnResetView { get; set; }
+} 

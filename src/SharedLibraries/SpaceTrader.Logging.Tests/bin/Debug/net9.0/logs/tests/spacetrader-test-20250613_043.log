@@ -1,0 +1,5 @@
+2025-06-13 11:52:29.392 +02:00 [ERR] [HEALTH] EconomySimulationService status: "Critical" | Metrics: {
+  "cpu_usage": 95.5,
+  "memory_usage": 0.9,
+  "error_rate": 0.15
+}

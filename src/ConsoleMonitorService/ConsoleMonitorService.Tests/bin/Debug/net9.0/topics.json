@@ -1,0 +1,86 @@
+{
+  "Topics": {
+    "Description": "SpaceTrader Kafka Topics Configuration for Console Monitor",
+    "LastUpdated": "2024-12-19",
+    "Categories": {
+      "Universe": {
+        "space-trader-position-updates": {
+          "description": "Real-time position updates for all universe assets",
+          "frequency": "High (per simulation tick)",
+          "dataStructure": "AssetPosition with coordinates and velocity",
+          "sampleRate": 1.0
+        }
+      },
+      "Simulation": {
+        "simulation-ticks": {
+          "description": "Master simulation clock ticks",
+          "frequency": "Medium (configurable time scale)",
+          "dataStructure": "TickMessage with timing and performance data",
+          "sampleRate": 1.0
+        },
+        "time-control-events": {
+          "description": "Time scale changes and simulation control",
+          "frequency": "Low (manual control)",
+          "dataStructure": "TimeControlMessage with action and reason",
+          "sampleRate": 1.0
+        }
+      },
+      "Economy": {
+        "market-updates": {
+          "description": "Market price and supply/demand changes",
+          "frequency": "Medium (per economic cycle)",
+          "dataStructure": "MarketUpdate with commodity and pricing data",
+          "sampleRate": 1.0
+        },
+        "price-changes": {
+          "description": "Specific commodity price movements",
+          "frequency": "Medium (when prices change)",
+          "dataStructure": "PriceChange with before/after values",
+          "sampleRate": 0.5
+        },
+        "trade-opportunities": {
+          "description": "Profitable trade route discoveries",
+          "frequency": "Low (when opportunities arise)",
+          "dataStructure": "TradeOpportunity with route and profit data",
+          "sampleRate": 1.0
+        }
+      },
+      "Agents": {
+        "agent-decisions": {
+          "description": "AI agent decision-making processes",
+          "frequency": "Medium (per agent thinking cycle)",
+          "dataStructure": "AgentDecision with reasoning and confidence",
+          "sampleRate": 0.3
+        },
+        "agent-actions": {
+          "description": "Actions taken by AI agents",
+          "frequency": "Medium (when agents act)",
+          "dataStructure": "AgentAction with action type and parameters",
+          "sampleRate": 1.0
+        }
+      }
+    },
+    "TestingProfiles": {
+      "development": {
+        "description": "Full message display for development",
+        "enabledTopics": "all",
+        "sampleRates": "default"
+      },
+      "performance": {
+        "description": "High-frequency performance testing",
+        "enabledTopics": ["simulation-ticks", "space-trader-position-updates"],
+        "messageRateLimit": 1000
+      },
+      "economy": {
+        "description": "Economy-focused debugging",
+        "enabledTopics": ["market-updates", "price-changes", "trade-opportunities"],
+        "showDetailedData": true
+      },
+      "agents": {
+        "description": "Agent behavior analysis",
+        "enabledTopics": ["agent-decisions", "agent-actions"],
+        "showDetailedReasons": true
+      }
+    }
+  }
+} 

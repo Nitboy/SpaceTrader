@@ -1,0 +1,18 @@
+@* Controls for time, zoom, and filtering *@
+<div class="duren-controls-panel">
+    <TimeControlComponent IsPaused="IsPaused" CurrentSpeed="CurrentSpeed" OnPause="OnPause" OnResume="OnResume" OnSpeedChanged="OnSpeedChanged" />
+    <ZoomControlComponent OnZoomIn="OnZoomIn" OnZoomOut="OnZoomOut" OnResetView="OnResetView" />
+    <FilterControlsComponent OnFilterChanged="OnFilterChanged" />
+</div>
+
+@code {
+    [Parameter] public bool IsPaused { get; set; }
+    [Parameter] public double CurrentSpeed { get; set; }
+    [Parameter] public EventCallback OnPause { get; set; }
+    [Parameter] public EventCallback OnResume { get; set; }
+    [Parameter] public EventCallback<double> OnSpeedChanged { get; set; }
+    [Parameter] public EventCallback OnZoomIn { get; set; }
+    [Parameter] public EventCallback OnZoomOut { get; set; }
+    [Parameter] public EventCallback OnResetView { get; set; }
+    [Parameter] public EventCallback<HashSet<string>> OnFilterChanged { get; set; }
+} 

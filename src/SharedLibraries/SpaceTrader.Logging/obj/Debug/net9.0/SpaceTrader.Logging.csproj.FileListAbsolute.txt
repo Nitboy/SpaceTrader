@@ -1,0 +1,12 @@
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\bin\Debug\net9.0\SpaceTrader.Logging.deps.json
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\bin\Debug\net9.0\SpaceTrader.Logging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\bin\Debug\net9.0\SpaceTrader.Logging.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.csproj.AssemblyReference.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.GeneratedMSBuildEditorConfig.editorconfig
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.AssemblyInfoInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.AssemblyInfo.cs
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.csproj.CoreCompileInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\refint\SpaceTrader.Logging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\SpaceTrader.Logging.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\obj\Debug\net9.0\ref\SpaceTrader.Logging.dll

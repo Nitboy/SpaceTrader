@@ -1,0 +1,36 @@
+@using VisualizerService.Models
+
+@* Info panel for selected asset/ship *@
+<div class="duren-info-panel">
+    @if (SelectedAsset != null)
+    {
+        <div>
+            <h4>Asset Info</h4>
+            <div><b>Name:</b> @SelectedAsset.Name</div>
+            <div><b>Type:</b> @SelectedAsset.Type</div>
+            <div><b>Position:</b> (@SelectedAsset.Position.X, @SelectedAsset.Position.Y)</div>
+        </div>
+    }
+    else if (SelectedShip != null)
+    {
+        <div>
+            <h4>Ship Info</h4>
+            <div><b>Name:</b> @SelectedShip.Name</div>
+            <div><b>Type:</b> @SelectedShip.ShipType</div>
+            <div><b>Position:</b> (@SelectedShip.Position.X, @SelectedShip.Position.Y)</div>
+            @if (!string.IsNullOrEmpty(SelectedShip.OwnerId))
+            {
+                <div><b>Owner:</b> @SelectedShip.OwnerId</div>
+            }
+        </div>
+    }
+    else
+    {
+        <div><i>Select an asset or ship to see details.</i></div>
+    }
+</div>
+
+@code {
+    [Parameter] public DurenSystemAsset? SelectedAsset { get; set; }
+    [Parameter] public Ship? SelectedShip { get; set; }
+} 

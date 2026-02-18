@@ -1,0 +1,20 @@
+@using VisualizerService.Models
+
+@* Ship rendering is now handled by the JS canvas. This component is a placeholder for future interop (e.g., click selection from canvas). *@
+@if (Ships != null)
+{
+    <ul>
+        @foreach (var ship in Ships)
+        {
+            <li @onclick="() => OnShipSelected.InvokeAsync(ship)">@ship.Name (@ship.ShipType)</li>
+        }
+    </ul>
+}
+
+@code {
+    [Parameter] public IEnumerable<Ship>? Ships { get; set; }
+    [Parameter] public EventCallback<Ship?> OnShipSelected { get; set; }
+}
+
+@* Placeholder for ship rendering *@
+<!-- Ship rendering logic will go here --> 

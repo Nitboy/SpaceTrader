@@ -1,0 +1,4 @@
+2025-06-13 11:52:29.359 +02:00 [WRN] [TEST_SCENARIO] GridMovementTests.FuelEfficiencyTest | Phase: execution | Success: false | Duration: 1200ms | Data: {
+  "expected_fuel": 10,
+  "actual_fuel": 15
+}

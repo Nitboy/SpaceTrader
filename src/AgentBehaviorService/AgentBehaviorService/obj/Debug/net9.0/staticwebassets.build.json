@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MHRK6JGN0xkj3OkLTXCChS1nR1hT19JDMUFvnEhFPGQ=",
+  "Source": "AgentBehaviorService",
+  "BasePath": "_content/AgentBehaviorService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

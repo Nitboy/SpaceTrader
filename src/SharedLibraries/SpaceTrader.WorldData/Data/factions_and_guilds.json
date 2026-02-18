@@ -1,0 +1,389 @@
+{
+  "factions": [
+    {
+      "name": "The Duren Authority",
+      "type": "Governing Body",
+      "headquarters": "Station Theta",
+      "description": "Claims ownership of the sector, issues contracts and mining rights",
+      "leader": "Governor Selan Vrax",
+      "influence": "Medium",
+      "primary_focus": "Regulation and taxation",
+      "notes": "Weak enforcement; depends on guild-certified bounty hunters",
+      "economic_control": {
+        "tax_rate": 0.15,
+        "controlled_nodes": ["Duren Authority Command Center", "Customs Authority", "Varae Barracks"],
+        "economic_influence": "regulatory"
+      },
+      "fleet": {
+        "military": {
+          "Interceptor": 12,
+          "Gunship": 4,
+          "Destroyer": 2
+        },
+        "transport": {
+          "Hauler": 3,
+          "Freighter": 2
+        },
+        "special": {
+          "Duren Authority Enforcer": 8,
+          "Explorer": 2
+        },
+        "flagship": {
+          "name": "DAS Enforcer",
+          "type": "Destroyer",
+          "captain": "Captain Elara Thorn",
+          "special_features": ["Enhanced Sensors", "Diplomatic Suite", "Advanced Weapons Platform"]
+        }
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "name": "Stratiron Heavy",
+      "type": "Mining Corporation",
+      "headquarters": "Deep Belt Mining Colony",
+      "leader": "CEO Damarus Krell",
+      "influence": "High",
+      "primary_focus": "Large-scale asteroid mining and heavy equipment",
+      "key_holdings": [
+        "Deep Belt Mining Colony", 
+        "Automated Extractor Array", 
+        "Thermal Processing Plant", 
+        "Hardened Generators"
+      ],
+      "market_strategy": "Volume-based extraction with minimal processing, export of raw materials",
+      "fleet": {
+        "industrial": {
+          "Excavator": 15,
+          "Prospector": 10,
+          "Harvester": 5
+        },
+        "transport": {
+          "Hauler": 18,
+          "Freighter": 8
+        },
+        "security": {
+          "Interceptor": 6,
+          "Gunship": 3
+        },
+        "flagship": {
+          "name": "SH Mountainbreaker",
+          "type": "Excavator",
+          "captain": "Mining Director Vorn Steelsong",
+          "special_features": ["Massive Cargo Capacity", "Reinforced Hull", "Advanced Mining Arrays"]
+        }
+      }
+    },
+    {
+      "name": "Voxacore Systems",
+      "type": "Logistics Corporation",
+      "headquarters": "Station Theta",
+      "leader": "Director Elysia Vox",
+      "influence": "Very High",
+      "primary_focus": "Logistics, transportation, and refining",
+      "key_holdings": [
+        "Central Hangar", 
+        "Orbus Landing Fields", 
+        "Signal Uplink Array", 
+        "Generator Grid Alpha", 
+        "Manufacturing District", 
+        "Scanner Relay Network"
+      ],
+      "market_strategy": "Control of shipping lanes and refinery output creates bottleneck advantage",
+      "fleet": {
+        "transport": {
+          "Courier": 20,
+          "Freighter": 15,
+          "Hauler": 25,
+          "Transport": 8
+        },
+        "security": {
+          "Interceptor": 10,
+          "Gunship": 5
+        },
+        "special": {
+          "Science Vessel": 4,
+          "Megacorp Executive Vessel": 3
+        },
+        "flagship": {
+          "name": "VS Nexus",
+          "type": "Megacorp Executive Vessel",
+          "captain": "Fleet Commander Niran Vox",
+          "special_features": ["Advanced Navigation Systems", "Fleet Coordination Hub", "Extended Range"]
+        }
+      }
+    },
+    {
+      "name": "Helix Terra",
+      "type": "Sustainable Development Corporation",
+      "headquarters": "Varae",
+      "leader": "Chairperson Nira Solus",
+      "influence": "Medium",
+      "primary_focus": "Sustainable resource extraction and biotech",
+      "key_holdings": [
+        "Epsilon Mine Complex", 
+        "Modular Colony Sigma", 
+        "Agricultural Zone"
+      ],
+      "market_strategy": "Investment in long-term operations with stable returns",
+      "fleet": {
+        "transport": {
+          "Hauler": 8,
+          "Freighter": 5,
+          "Transport": 6
+        },
+        "scientific": {
+          "Science Vessel": 7,
+          "Explorer": 4,
+          "Harvester": 6
+        },
+        "security": {
+          "Interceptor": 4
+        },
+        "flagship": {
+          "name": "HT Gaia's Promise",
+          "type": "Science Vessel",
+          "captain": "Science Director Pella Green",
+          "special_features": ["Biotech Labs", "Greenhouse Modules", "Water Purification Systems"]
+        }
+      }
+    },
+    {
+      "name": "Redspire Ventures",
+      "type": "Risk Investment Corporation",
+      "headquarters": "Keltren",
+      "leader": "Venture Captain Mako Renn",
+      "influence": "High",
+      "primary_focus": "High-risk mining, security services, claim trading",
+      "key_holdings": [
+        "Magma Tap Facility", 
+        "Emergency Shuttle Network"
+      ],
+      "market_strategy": "Rapid exploitation of high-value resources with quick profit-taking",
+      "fleet": {
+        "industrial": {
+          "Excavator": 8,
+          "Prospector": 12
+        },
+        "security": {
+          "Gunship": 7,
+          "Interceptor": 15,
+          "Destroyer": 1
+        },
+        "transport": {
+          "Courier": 10,
+          "Freighter": 5
+        },
+        "flagship": {
+          "name": "RV Risk Taker",
+          "type": "Gunship",
+          "captain": "Commander Karsa Blade",
+          "special_features": ["Heavy Weapons", "Reinforced Mining Equipment", "Quick-Launch Craft"]
+        }
+      }
+    }
+  ],
+  "guilds": [
+    {
+      "name": "Miners Guild",
+      "type": "Professional Association",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Guildmaster Rhona Deeps",
+      "influence": "High among miners",
+      "primary_focus": "Mining standards and claim legitimacy",
+      "key_holdings": [
+        "Surveyed Claim Fields", 
+        "Small-Scale Refinery"
+      ],
+      "economic_role": "Certifies mining claims and equipment, mediates labor disputes, sets safety standards",
+      "membership_requirements": "Must have completed at least one year of mining work and pass safety exams",
+      "fleet": {
+        "industrial": {
+          "Prospector": 15,
+          "Excavator": 8,
+          "Hauler": 7
+        },
+        "support": {
+          "Guild Pathfinder": 6,
+          "Science Vessel": 2
+        },
+        "flagship": {
+          "name": "MG Claim Staker",
+          "type": "Guild Pathfinder",
+          "captain": "Survey Master Dorn Rockfist",
+          "special_features": ["Claim Registration Office", "Safety Testing Facilities", "Dispute Resolution Chambers"]
+        }
+      }
+    },
+    {
+      "name": "Traders Guild",
+      "type": "Commercial Organization",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Market Overseer Jin Mercanto",
+      "influence": "High in commercial sectors",
+      "primary_focus": "Regulating trade and markets",
+      "key_holdings": [
+        "Theta Central Market", 
+        "Varae Central Market"
+      ],
+      "economic_role": "Establishes standard weights and measures, provides price information, certifies fair trading practices",
+      "membership_requirements": "Must complete apprenticeship and demonstrate knowledge of trade regulations",
+      "fleet": {
+        "transport": {
+          "Freighter": 12,
+          "Hauler": 8,
+          "Courier": 15
+        },
+        "security": {
+          "Interceptor": 6
+        },
+        "special": {
+          "Guild Pathfinder": 6,
+          "Transport": 4
+        },
+        "flagship": {
+          "name": "TG Fair Exchange",
+          "type": "Guild Pathfinder",
+          "captain": "Trade Master Eliza Vex",
+          "special_features": ["Trading Floor", "Secure Vaults", "Inspection Facilities"]
+        }
+      }
+    },
+    {
+      "name": "Bounty Hunters Guild",
+      "type": "Security Contractors",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Hunt Marshal Vex Stormborn",
+      "influence": "Medium",
+      "primary_focus": "Contract enforcement and security",
+      "key_holdings": [
+        "Guild Observer Post"
+      ],
+      "economic_role": "Enforces contracts, provides security for shipments, regulates mercenary activities",
+      "membership_requirements": "Must pass combat trials and ethics examination",
+      "fleet": {
+        "combat": {
+          "Interceptor": 20,
+          "Gunship": 12,
+          "Destroyer": 1
+        },
+        "support": {
+          "Transport": 4,
+          "Guild Pathfinder": 4
+        },
+        "flagship": {
+          "name": "BHG Relentless",
+          "type": "Gunship",
+          "captain": "Hunter Captain Jax Thorn",
+          "special_features": ["Detention Cells", "Advanced Weapons", "Tracking Systems"]
+        }
+      }
+    },
+    {
+      "name": "Spacer Brotherhood",
+      "type": "Worker Collective",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Elder Navigator Seren Vale",
+      "influence": "Low but widespread",
+      "primary_focus": "Support services and independence",
+      "key_holdings": [
+        "Mobile Refinery Station", 
+        "Emergency Response Bay"
+      ],
+      "economic_role": "Maintains emergency services, provides independent shipping alternatives, supports small operators",
+      "membership_requirements": "Open to all independent ship operators who agree to mutual aid pact",
+      "fleet": {
+        "transport": {
+          "Hauler": 10,
+          "Freighter": 15,
+          "Explorer": 8
+        },
+        "support": {
+          "Guild Pathfinder": 12,
+          "Science Vessel": 5,
+          "Courier": 10
+        },
+        "special": {
+          "Transport": 8
+        },
+        "flagship": {
+          "name": "SB Open Hand",
+          "type": "Guild Pathfinder",
+          "captain": "Brotherhood Elder Malik Freeborn",
+          "special_features": ["Medical Bay", "Repair Docks", "Community Hall"]
+        }
+      }
+    },
+    {
+      "name": "Independent",
+      "type": "Freelance Operators",
+      "headquarters": "No fixed base",
+      "leader": "No central authority",
+      "influence": "Variable",
+      "primary_focus": "Individual entrepreneurship and autonomy",
+      "key_holdings": [],
+      "economic_role": "Provides flexibility and innovation in the economy, fills gaps left by larger organizations",
+      "membership_requirements": "Self-determination to operate independently",
+      "fleet": {
+        "transport": {
+          "Courier": 25,
+          "Freighter": 15,
+          "Hauler": 10
+        },
+        "industrial": {
+          "Prospector": 20,
+          "Excavator": 8
+        },
+        "security": {
+          "Interceptor": 12
+        },
+        "support": {
+          "Explorer": 15,
+          "Science Vessel": 6
+        }
+      }
+    }
+  ],
+  "relationships": {
+    "alliances": [
+      {
+        "parties": ["Miners Guild", "Spacer Brotherhood"],
+        "strength": "Strong",
+        "description": "Mutual support for independent operations"
+      },
+      {
+        "parties": ["Voxacore Systems", "Traders Guild"],
+        "strength": "Strong",
+        "description": "Coordination of shipping and market activities"
+      },
+      {
+        "parties": ["The Duren Authority", "Bounty Hunters Guild"],
+        "strength": "Medium",
+        "description": "Enforcement delegation agreement"
+      }
+    ],
+    "rivalries": [
+      {
+        "parties": ["Stratiron Heavy", "Helix Terra"],
+        "strength": "Strong",
+        "description": "Competing resource extraction philosophies"
+      },
+      {
+        "parties": ["Redspire Ventures", "Miners Guild"],
+        "strength": "Medium",
+        "description": "Disputes over safety standards and claim rights"
+      },
+      {
+        "parties": ["Voxacore Systems", "Spacer Brotherhood"],
+        "strength": "Medium",
+        "description": "Competition for shipping contracts and routes"
+      }
+    ]
+  },
+  "metadata": {
+    "version": "1.2",
+    "created": "2025-06-12",
+    "updated": "2025-06-22",
+    "notes": "Aligned ship types with official ship classification system"
+  }
+} 

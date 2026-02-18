@@ -1,0 +1,144 @@
+{
+  "processes": {
+    "OreCrushing": {
+      "name": "Ore Crushing",
+      "category": "Extraction",
+      "minTechLevel": 1,
+      "inputResources": {
+        "RawOre": 100
+      },
+      "outputResources": {
+        "CrushedOre": 95
+      },
+      "possibleByproducts": {
+        "StoneDust": 0.05
+      },
+      "baseProcessingTimeMinutes": 5,
+      "baseEfficiency": 0.95,
+      "requiredFacilityFeatures": ["CrushingEquipment"]
+    },
+    "OreSeparation": {
+      "name": "Ore Separation",
+      "category": "Refining",
+      "minTechLevel": 1,
+      "inputResources": {
+        "CrushedOre": 100
+      },
+      "outputResources": {
+        "ConcentratedOre": 75
+      },
+      "possibleByproducts": {
+        "MixedMinerals": 0.15
+      },
+      "baseProcessingTimeMinutes": 10,
+      "baseEfficiency": 0.75,
+      "requiredFacilityFeatures": ["SeparationEquipment"]
+    },
+    "Smelting": {
+      "name": "Smelting",
+      "category": "Refining",
+      "minTechLevel": 2,
+      "inputResources": {
+        "ConcentratedOre": 100
+      },
+      "outputResources": {
+        "MetalIngot": 85
+      },
+      "possibleByproducts": {
+        "Slag": 0.10
+      },
+      "baseProcessingTimeMinutes": 30,
+      "baseEfficiency": 0.85,
+      "requiredFacilityFeatures": ["Furnace"]
+    },
+    "Alloying": {
+      "name": "Alloying",
+      "category": "Processing",
+      "minTechLevel": 2,
+      "inputResources": {
+        "MetalIngot": 80,
+        "AlloyingElement": 20
+      },
+      "outputResources": {
+        "AlloyIngot": 90
+      },
+      "possibleByproducts": {
+        "MetalDust": 0.05
+      },
+      "baseProcessingTimeMinutes": 20,
+      "baseEfficiency": 0.90,
+      "requiredFacilityFeatures": ["AlloyingFurnace"]
+    },
+    "ComponentForging": {
+      "name": "Component Forging",
+      "category": "Manufacturing",
+      "minTechLevel": 2,
+      "inputResources": {
+        "AlloyIngot": 100
+      },
+      "outputResources": {
+        "BasicComponent": 90
+      },
+      "possibleByproducts": {
+        "ScrapMetal": 0.08
+      },
+      "baseProcessingTimeMinutes": 15,
+      "baseEfficiency": 0.90,
+      "requiredFacilityFeatures": ["ForgePress"]
+    },
+    "CircuitFabrication": {
+      "name": "Circuit Fabrication",
+      "category": "Manufacturing",
+      "minTechLevel": 3,
+      "inputResources": {
+        "ConductiveMaterial": 50,
+        "SemiconductorMaterial": 30,
+        "InsulatingMaterial": 20
+      },
+      "outputResources": {
+        "BasicCircuit": 80
+      },
+      "possibleByproducts": {
+        "ElectronicWaste": 0.10
+      },
+      "baseProcessingTimeMinutes": 25,
+      "baseEfficiency": 0.80,
+      "requiredFacilityFeatures": ["CircuitFabricator", "CleanRoom"]
+    },
+    "FuelRefinement": {
+      "name": "Fuel Refinement",
+      "category": "Processing",
+      "minTechLevel": 2,
+      "inputResources": {
+        "RawFuel": 100
+      },
+      "outputResources": {
+        "RefinedFuel": 90
+      },
+      "possibleByproducts": {
+        "FuelByproduct": 0.05
+      },
+      "baseProcessingTimeMinutes": 40,
+      "baseEfficiency": 0.90,
+      "requiredFacilityFeatures": ["FuelProcessor"]
+    },
+    "ComponentAssembly": {
+      "name": "Component Assembly",
+      "category": "Manufacturing",
+      "minTechLevel": 2,
+      "inputResources": {
+        "BasicComponent": 70,
+        "ConnectingElements": 30
+      },
+      "outputResources": {
+        "AssembledComponent": 95
+      },
+      "possibleByproducts": {
+        "ComponentScrap": 0.03
+      },
+      "baseProcessingTimeMinutes": 35,
+      "baseEfficiency": 0.95,
+      "requiredFacilityFeatures": ["AssemblyLine"]
+    }
+  }
+} 

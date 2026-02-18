@@ -1,0 +1,11 @@
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\bin\Release\net9.0\SpaceTrader.Common.deps.json
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\bin\Release\net9.0\SpaceTrader.Common.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\bin\Release\net9.0\SpaceTrader.Common.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.GeneratedMSBuildEditorConfig.editorconfig
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.AssemblyInfoInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.AssemblyInfo.cs
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.csproj.CoreCompileInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\refint\SpaceTrader.Common.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\SpaceTrader.Common.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Common\obj\Release\net9.0\ref\SpaceTrader.Common.dll

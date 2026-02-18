@@ -1,0 +1,13 @@
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\bin\Debug\net10.0\SpaceTrader.WorldData.deps.json
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\bin\Debug\net10.0\SpaceTrader.WorldData.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\bin\Debug\net10.0\SpaceTrader.WorldData.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\bin\Debug\net10.0\SpaceTrader.WorldData.xml
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.GeneratedMSBuildEditorConfig.editorconfig
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.AssemblyInfoInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.AssemblyInfo.cs
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.csproj.CoreCompileInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\refint\SpaceTrader.WorldData.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.xml
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\SpaceTrader.WorldData.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.WorldData\obj\Debug\net10.0\ref\SpaceTrader.WorldData.dll

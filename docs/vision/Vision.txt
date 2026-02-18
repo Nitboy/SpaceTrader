@@ -1,0 +1,152 @@
+Given that you're building a persistent world for Space Trader using Kafka and microservices, and you're running on a single server (at least for now), here’s a tailored architectural plan that reflects your goals, including agent autonomy, subsystem separation, and event-driven communication.
+
+🌌 Space Trader – Microservice Architecture with Kafka
+✅ Design Principles:
+Decoupled services communicate via Kafka.
+
+Agent logic (e.g., NPC traders, pirates, police) runs in its own service.
+
+The world state persists via events and snapshots.
+
+Services should be restartable and stateless where possible — state lives in Kafka, DB, or is reconstructed from events.
+
+🧱 Core Services Breakdown
+1. Universe Service
+Manages the static or semi-static structure of the world:
+
+Star systems
+
+Trade routes
+
+Planet metadata
+
+Publishes changes to system conditions (SOLAR_FLARE, ECONOMIC_BOOM).
+
+Reads from a static DB or config.
+
+2. Agent Service
+Manages all autonomous actors:
+
+NPC Traders
+
+Pirates
+
+Police patrols
+
+Subscribes to TICK, EVENT_WORLD, and PLAYER_ACTION.
+
+Emits AGENT_MOVED, AGENT_ATTACKED, AGENT_TRADE, etc.
+
+3. Player Service
+Manages player state (location, cargo, fuel, reputation).
+
+Accepts input via API or socket and publishes PLAYER_ACTION.
+
+Stores persistent player state (e.g., in PostgreSQL or a document DB).
+
+Subscribes to AGENT_EVENT, WORLD_EVENT, TICK.
+
+4. World Simulation Service
+Owns tick scheduling (can use 1s or 100ms ticks).
+
+Broadcasts TICK to Kafka.
+
+Optionally tracks global events (wars, embargoes).
+
+5. Economy Service
+Handles:
+
+Dynamic pricing
+
+Resource production/consumption
+
+Trade route balance
+
+Subscribes to TRADE_EVENT, TICK.
+
+Publishes PRICE_UPDATE, RESOURCE_UPDATE.
+
+6. Event Store / Persistence
+Stores all world events, trades, movements in Kafka + long-term DB.
+
+Could support rewind, audit, and replay.
+
+Implements snapshotting every N ticks.
+
+7. Combat Service
+Optionally extracted for complexity:
+
+Resolves battles
+
+Handles targeting, fleeing
+
+Subscribes to ENGAGE_COMBAT and publishes COMBAT_RESULT.
+
+📡 Kafka Topics
+Topic	Event Type	Producers	Consumers
+tick	{ tick: number }	World Simulation	All services
+player.actions	Jump, Trade, Attack	Player Service	Agent, Combat, Economy
+agent.events	Moved, Trade, Fight	Agent Service	Player, Combat, Economy
+world.events	SolarFlare, WarDeclared	Universe, Sim Services	Agent, Player, Economy
+economy.updates	PriceChange, DemandShift	Economy Service	Agent, Player
+combat.outcome	Win, Flee, Destroyed	Combat Service	Player, Agent
+persistence.snapshots	StateSnapshot	World/Player Services	Backup system
+
+🖥 Single Server Setup (Local Dev or Production)
+Use Docker Compose to orchestrate:
+
+zookeeper
+
+kafka
+
+agent-service
+
+player-service
+
+universe-service
+
+world-sim-service
+
+economy-service
+
+combat-service (optional)
+
+event-store (e.g., Kafka consumer to PostgreSQL)
+
+redis (optional for caching)
+
+Each service runs independently and scales easily later.
+
+🔄 Persistence Model
+Kafka topics = event source.
+
+Periodic snapshots (e.g., every 100 ticks) for fast recovery.
+
+Use Postgres, SQLite, or RocksDB to store:
+
+Player states
+
+Economy state
+
+World metadata
+
+🧠 Agent Autonomy
+Agents subscribe to:
+
+TICK: move, plan, or act
+
+World events: react to threats or opportunities
+
+Economy updates: plan trade routes
+
+Player actions: respond or ignore
+
+Each agent can have a basic behavior tree or state machine for now.
+
+Would you like me to generate:
+
+A sample docker-compose.yml for these services?
+
+An example of one microservice (e.g., agent-service) using Kafka in C# or Python?
+
+A lightweight tick scheduler?

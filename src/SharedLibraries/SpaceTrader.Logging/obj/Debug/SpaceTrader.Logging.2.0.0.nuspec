@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SpaceTrader.Logging</id>
+    <version>2.0.0</version>
+    <authors>SpaceTrader.Logging</authors>
+    <description>Enhanced shared logging utilities for SpaceTrader services with structured logging, audit trails, and performance metrics</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="Microsoft.Extensions.Configuration" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Binder" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Console" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog" version="4.0.1" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Enrichers.Environment" version="3.0.1" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Enrichers.Process" version="3.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Enrichers.Thread" version="4.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Extensions.Logging" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Formatting.Compact" version="3.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Settings.Configuration" version="8.0.2" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Sinks.Async" version="2.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Sinks.Console" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Sinks.File" version="6.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Logging\bin\Debug\net10.0\SpaceTrader.Logging.dll" target="lib\net10.0\SpaceTrader.Logging.dll" />
+  </files>
+</package>

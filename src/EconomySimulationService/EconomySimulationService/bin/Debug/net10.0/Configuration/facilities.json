@@ -1,0 +1,153 @@
+{
+  "facilities": {
+    "BasicRefinery": {
+      "name": "Basic Refinery",
+      "techLevel": 1,
+      "locationId": "DurensBelt",
+      "features": [
+        "CrushingEquipment",
+        "SeparationEquipment",
+        "Furnace"
+      ],
+      "supportedProcessCategories": [
+        "Extraction",
+        "Refining"
+      ],
+      "specializations": [
+        "CommonMinerals"
+      ],
+      "processingCapacity": 1000,
+      "byproductRecoveryRate": 0.5,
+      "description": "A simple refinery capable of basic ore processing"
+    },
+    "AdvancedRefinery": {
+      "name": "Advanced Refinery",
+      "techLevel": 3,
+      "locationId": "StationTheta",
+      "features": [
+        "CrushingEquipment",
+        "SeparationEquipment",
+        "Furnace",
+        "AlloyingFurnace",
+        "PrecisionEquipment"
+      ],
+      "supportedProcessCategories": [
+        "Extraction",
+        "Refining",
+        "Processing"
+      ],
+      "specializations": [
+        "UncommonMinerals",
+        "RareMinerals"
+      ],
+      "processingCapacity": 5000,
+      "byproductRecoveryRate": 0.8,
+      "description": "A modern refinery with advanced processing capabilities"
+    },
+    "ComponentFactory": {
+      "name": "Component Factory",
+      "techLevel": 2,
+      "locationId": "Varae",
+      "features": [
+        "ForgePress",
+        "AlloyingFurnace",
+        "AssemblyLine"
+      ],
+      "supportedProcessCategories": [
+        "Processing",
+        "Manufacturing"
+      ],
+      "specializations": [
+        "BasicComponents",
+        "StandardComponents"
+      ],
+      "processingCapacity": 2000,
+      "byproductRecoveryRate": 0.6,
+      "description": "A factory focused on component manufacturing"
+    },
+    "ElectronicsWorkshop": {
+      "name": "Electronics Workshop",
+      "techLevel": 3,
+      "locationId": "StationTheta",
+      "features": [
+        "CircuitFabricator",
+        "CleanRoom",
+        "PrecisionInstruments",
+        "AssemblyLine"
+      ],
+      "supportedProcessCategories": [
+        "Manufacturing"
+      ],
+      "specializations": [
+        "BasicCircuit",
+        "AdvancedComponents"
+      ],
+      "processingCapacity": 1500,
+      "byproductRecoveryRate": 0.7,
+      "description": "A specialized workshop for electronic components"
+    },
+    "FuelProcessor": {
+      "name": "Fuel Processor",
+      "techLevel": 2,
+      "locationId": "OrbitalRelay3",
+      "features": [
+        "FuelProcessor",
+        "ChemicalReactor",
+        "StorageTanks"
+      ],
+      "supportedProcessCategories": [
+        "Processing"
+      ],
+      "specializations": [
+        "RefinedFuel",
+        "Gases"
+      ],
+      "processingCapacity": 3000,
+      "byproductRecoveryRate": 0.6,
+      "description": "A facility dedicated to refining raw fuels"
+    },
+    "AsteroidMiner": {
+      "name": "Asteroid Mining Operation",
+      "techLevel": 2,
+      "locationId": "DurensBelt",
+      "features": [
+        "MiningDrills",
+        "CrushingEquipment",
+        "BasicSeparator"
+      ],
+      "supportedProcessCategories": [
+        "Extraction"
+      ],
+      "specializations": [
+        "RawOre",
+        "CommonMinerals"
+      ],
+      "processingCapacity": 2500,
+      "byproductRecoveryRate": 0.4,
+      "description": "A mining operation extracting resources from asteroids"
+    },
+    "HighTechFacility": {
+      "name": "High Tech Manufacturing Facility",
+      "techLevel": 4,
+      "locationId": "StationTheta",
+      "features": [
+        "CircuitFabricator",
+        "CleanRoom",
+        "PrecisionInstruments",
+        "AssemblyLine",
+        "AutomatedSystems",
+        "QualityControl"
+      ],
+      "supportedProcessCategories": [
+        "Manufacturing"
+      ],
+      "specializations": [
+        "HighTechComponents",
+        "AdvancedComponents"
+      ],
+      "processingCapacity": 1000,
+      "byproductRecoveryRate": 0.9,
+      "description": "A cutting-edge facility for high-tech components"
+    }
+  }
+} 

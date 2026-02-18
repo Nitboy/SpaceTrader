@@ -1,0 +1,61 @@
+@using VisualizerService.Models
+@inject IJSRuntime JSRuntime
+@implements IDisposable
+
+@* Canvas and visualization area *@
+<div class="duren-canvas-area">
+    <canvas id="duren-canvas" width="1200" height="800"></canvas>
+    <AssetDisplayComponent Assets="FilteredAssets" OnAssetSelected="OnAssetSelected" />
+    <ShipDisplayComponent Ships="FilteredShips" OnShipSelected="OnShipSelected" />
+</div>
+
+@code {
+    [Parameter] public DurenSystemState DurenSystemState { get; set; } = new();
+    [Parameter] public IEnumerable<DurenSystemAsset>? FilteredAssets { get; set; }
+    [Parameter] public IEnumerable<Ship>? FilteredShips { get; set; }
+    [Parameter] public EventCallback<DurenSystemAsset?> OnAssetSelected { get; set; }
+    [Parameter] public EventCallback<Ship?> OnShipSelected { get; set; }
+
+    private DotNetObjectReference<DurenSystemCanvasComponent>? dotNetRef;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await JSRuntime.InvokeVoidAsync("initializeDurenSystem", new {
+                staticAssets = FilteredAssets ?? Enumerable.Empty<DurenSystemAsset>(),
+                ships = FilteredShips ?? Enumerable.Empty<Ship>()
+            });
+        }
+
+        if (FilteredAssets != null && FilteredShips != null)
+        {
+            await JSRuntime.InvokeVoidAsync("updateDurenSystem", new {
+                staticAssets = FilteredAssets,
+                ships = FilteredShips
+            });
+        }
+        if (firstRender)
+        {
+            dotNetRef = DotNetObjectReference.Create(this);
+            await JSRuntime.InvokeVoidAsync("setBlazorSelectionInterop", dotNetRef);
+        }
+    }
+
+    [JSInvokable]
+    public async Task OnCanvasAssetSelected(DurenSystemAsset asset)
+    {
+        await OnAssetSelected.InvokeAsync(asset);
+    }
+
+    [JSInvokable]
+    public async Task OnCanvasShipSelected(Ship ship)
+    {
+        await OnShipSelected.InvokeAsync(ship);
+    }
+
+    public void Dispose()
+    {
+        dotNetRef?.Dispose();
+    }
+} 

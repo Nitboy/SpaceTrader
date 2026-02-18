@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "grEXEGShW7Jed6kzp84BkyXaxy8eg4Ln3O98i9rc1iQ=",
+  "Source": "EconomySimulationService",
+  "BasePath": "_content/EconomySimulationService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,6 @@
+@EconomySimulationService_HostAddress = http://localhost:5027
+
+GET {{EconomySimulationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

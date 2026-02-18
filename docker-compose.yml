@@ -1,0 +1,117 @@
+version: '3'
+
+services:
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.3.0
+    hostname: zookeeper
+    container_name: spacetrader-zookeeper
+    ports:
+      - "2181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+
+  kafka:
+    image: confluentinc/cp-kafka:7.3.0
+    hostname: kafka
+    container_name: spacetrader-kafka-1
+    depends_on:
+      - zookeeper
+    ports:
+      - "9092:9092"
+      - "29092:29092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: 'zookeeper:2181'
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:29092,PLAINTEXT_HOST://localhost:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+
+  kowl:
+    image: quay.io/cloudhut/kowl:v1.5.0
+    hostname: kowl
+    container_name: spacetrader-kowl
+    depends_on:
+      - kafka
+    ports:
+      - "8080:8080"
+    environment:
+      KAFKA_BROKERS: "kafka:29092"
+
+  # Services are commented out until Dockerfiles are created
+  # Uncomment and modify as needed when Dockerfiles are available
+  
+  # visualizer-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/VisualizerService/Dockerfile
+  #   container_name: spacetrader-visualizer-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+
+  # universe-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/UniverseService/Dockerfile
+  #   container_name: spacetrader-universe-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+
+  # console-monitor-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/ConsoleMonitorService/Dockerfile
+  #   container_name: spacetrader-console-monitor-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+
+  # agent-behavior-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/AgentBehaviorService/Dockerfile
+  #   container_name: spacetrader-agent-behavior-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+
+  # economy-simulation-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/EconomySimulationService/Dockerfile
+  #   container_name: spacetrader-economy-simulation-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+
+  # data-generator-service:
+  #   build:
+  #     context: .
+  #     dockerfile: src/DataGeneratorService/Dockerfile
+  #   container_name: spacetrader-data-generator-service
+  #   depends_on:
+  #     - kafka
+  #   volumes:
+  #     - ./:/app
+  #   environment:
+  #     - KAFKA_BOOTSTRAP_SERVERS=kafka:29092

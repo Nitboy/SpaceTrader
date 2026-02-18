@@ -1,0 +1,124 @@
+@using Microsoft.AspNetCore.SignalR.Client
+@using VisualizerService.Models
+@using VisualizerService.Services
+@inject DurenSystemDataService DurenSystemService
+@inject IJSRuntime JSRuntime
+@inject NavigationManager Navigation
+@implements IAsyncDisposable
+
+@* Main visualizer root component with state management and SignalR subscription *@
+<div class="duren-visualizer-root">
+    <DurenSystemCanvasComponent 
+        DurenSystemState="durenSystemState" 
+        OnAssetSelected="OnAssetSelected" 
+        OnShipSelected="OnShipSelected" 
+        FilteredAssets="filteredAssets" 
+        FilteredShips="filteredShips" />
+    <SystemInfoPanelComponent 
+        SelectedAsset="selectedAsset" 
+        SelectedShip="selectedShip" />
+    <SystemControlsComponent 
+        IsPaused="isPaused" 
+        CurrentSpeed="currentSpeed" 
+        OnPause="PauseSimulation" 
+        OnResume="ResumeSimulation" 
+        OnSpeedChanged="UpdateSimulationSpeed"
+        OnZoomIn="ZoomIn"
+        OnZoomOut="ZoomOut"
+        OnResetView="ResetView"
+        OnFilterChanged="OnFilterChanged" />
+</div>
+
+@code {
+    private HubConnection? hubConnection;
+    private DurenSystemState durenSystemState = new();
+    private DurenSystemAsset? selectedAsset;
+    private Ship? selectedShip;
+    private double currentSpeed = 1.0;
+    private bool isPaused = false;
+    private HashSet<string> filterTypes = new() { "Planet", "Ship", "Station", "Asteroid" };
+    private IEnumerable<DurenSystemAsset> filteredAssets => durenSystemState.StaticAssets.Where(a => filterTypes.Contains(a.Type));
+    private IEnumerable<Ship> filteredShips => filterTypes.Contains("Ship") ? durenSystemState.Ships : Enumerable.Empty<Ship>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Get initial state
+        durenSystemState = DurenSystemService.GetCurrentState();
+
+        // Setup SignalR connection with absolute URL
+        var baseUri = Navigation.BaseUri.TrimEnd('/');
+        hubConnection = new HubConnectionBuilder()
+            .WithUrl($"{baseUri}/durensystemhub")
+            .Build();
+
+        hubConnection.On<DurenSystemState>("SystemUpdated", (updatedState) =>
+        {
+            durenSystemState = updatedState;
+            InvokeAsync(StateHasChanged);
+            InvokeAsync(() => JSRuntime.InvokeVoidAsync("updateDurenSystem", durenSystemState));
+        });
+
+        hubConnection.On<Ship>("ShipMoved", (ship) =>
+        {
+            // Optionally update only the ship in state
+            InvokeAsync(() => JSRuntime.InvokeVoidAsync("updateShipPosition", ship));
+        });
+
+        hubConnection.On<BatchUpdate>("BatchUpdate", (batchUpdate) =>
+        {
+            InvokeAsync(() => JSRuntime.InvokeVoidAsync("processBatchUpdate", batchUpdate));
+        });
+
+        hubConnection.On<string>("Error", (errorMessage) =>
+        {
+            InvokeAsync(() => JSRuntime.InvokeVoidAsync("console.error", $"SignalR Error: {errorMessage}"));
+        });
+
+        await hubConnection.StartAsync();
+    }
+
+    public void OnAssetSelected(DurenSystemAsset? asset)
+    {
+        selectedAsset = asset;
+        selectedShip = null;
+    }
+
+    public void OnShipSelected(Ship? ship)
+    {
+        selectedShip = ship;
+        selectedAsset = null;
+    }
+
+    public void PauseSimulation()
+    {
+        // TODO: Send pause event to backend if needed
+    }
+
+    public void ResumeSimulation()
+    {
+        // TODO: Send resume event to backend if needed
+    }
+
+    public void UpdateSimulationSpeed(double speed)
+    {
+        currentSpeed = speed;
+        // TODO: Send speed update to backend if needed
+    }
+
+    public void ZoomIn() => JSRuntime.InvokeVoidAsync("zoomIn");
+    public void ZoomOut() => JSRuntime.InvokeVoidAsync("zoomOut");
+    public void ResetView() => JSRuntime.InvokeVoidAsync("resetView");
+    public void OnFilterChanged(HashSet<string> types)
+    {
+        filterTypes = types;
+        StateHasChanged();
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        if (hubConnection is not null)
+        {
+            await hubConnection.DisposeAsync();
+        }
+    }
+} 

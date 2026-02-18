@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "dgSpecHash": "zJaPkF0IFnU=",
+  "success": true,
+  "projectFilePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marti\\.nuget\\packages\\confluent.kafka\\2.10.1\\confluent.kafka.2.10.1.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\librdkafka.redist\\2.10.1\\librdkafka.redist.2.10.1.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.configuration.commandline\\10.0.0\\microsoft.extensions.configuration.commandline.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\10.0.0\\microsoft.extensions.configuration.environmentvariables.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.0\\microsoft.extensions.configuration.json.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.hosting\\10.0.0\\microsoft.extensions.hosting.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.logging\\10.0.0\\microsoft.extensions.logging.10.0.0.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\microsoft.extensions.logging.console\\10.0.0\\microsoft.extensions.logging.console.10.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration.CommandLine will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration.CommandLine",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration.EnvironmentVariables will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Configuration.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.DependencyInjection will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.DependencyInjection",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Hosting will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Hosting",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Logging will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Logging",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Logging.Console will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\UniverseService\\UniverseService\\UniverseService.csproj",
+      "libraryId": "Microsoft.Extensions.Logging.Console",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

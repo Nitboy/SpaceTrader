@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Trader Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Space Trader Dashboard</h1>
+    </header>
+    
+    <div class="dashboard">
+        <div class="universe-map">
+            <canvas id="universe" width="800" height="600"></canvas>
+        </div>
+        
+        <div class="controls">
+            <div class="zoom-controls">
+                <button id="zoom-in">+</button>
+                <button id="zoom-out">-</button>
+                <button id="reset-view">Reset View</button>
+            </div>
+            
+            <div class="legend">
+                <h3>Legend</h3>
+                <div class="legend-item"><span class="legend-icon ship"></span> Ship</div>
+                <div class="legend-item"><span class="legend-icon planet"></span> Planet</div>
+                <div class="legend-item"><span class="legend-icon star"></span> Star</div>
+                <div class="legend-item"><span class="legend-icon asteroid"></span> Asteroid</div>
+                <div class="legend-item"><span class="legend-icon station"></span> Space Station</div>
+            </div>
+        </div>
+        
+        <div class="info-panel">
+            <h3>System Information</h3>
+            <div id="asset-info">
+                <p>Total Assets: <span id="total-assets">0</span></p>
+                <p>Ships: <span id="ship-count">0</span></p>
+            </div>
+            
+            <h3>Selected Asset</h3>
+            <div id="selected-asset-info">
+                <p>No asset selected</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Space Trader Visualization System</p>
+    </footer>
+    
+    <script src="js/dashboard.js"></script>
+</body>
+</html> 

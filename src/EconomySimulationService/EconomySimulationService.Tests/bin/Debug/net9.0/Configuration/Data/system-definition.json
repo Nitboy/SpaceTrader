@@ -1,0 +1,1188 @@
+{
+  "system_name": "Duren's System",
+  "coordinate_system": {
+    "type": "Static Grid",
+    "description": "Simplified X,Y coordinate system with static positions for all major points of interest",
+    "movement_system": "Vector Rally",
+    "fuel_costs_vary_by_ship_type": true,
+    "notes": "Aligned with simplified ship movement mechanics"
+  },
+  "nodes": [
+    {
+      "name": "Duren Star",
+      "type": "Star",
+      "coordinates": {
+        "x": 0,
+        "y": 0
+      },
+      "description": "The central star of the Duren system - fixed origin point for all coordinates"
+    },
+    {
+      "name": "Orbus",
+      "type": "Planet",
+      "tier": "T2",
+      "node_type": "Mining Outpost",
+      "coordinates": {
+        "x": 15,
+        "y": 8
+      },
+      "description": "Rocky planet with early mining colonies and modular settlements",
+      "distance_from_star": 17.0,
+      "production_data": {
+        "primary_site": "Epsilon Mine Complex",
+        "daily_production": {
+          "IronOre": 150,
+          "CopperOre": 120,
+          "TitaniumOre": 40
+        },
+        "workforce": 75,
+        "power_consumption": 120
+      },
+      "sub_nodes": [
+        {
+          "name": "Epsilon Mine Complex",
+          "type": "Mine",
+          "description": "The largest operational mine on Orbus, producing iron, copper, and titanium",
+          "economic_value": "high",
+          "controlling_entity": "Helix Terra",
+          "production_rate": {
+            "IronOre": 150,
+            "CopperOre": 120,
+            "TitaniumOre": 40
+          },
+          "storage_capacity": 1200,
+          "workforce_required": 75
+        },
+        {
+          "name": "Generator Grid Alpha",
+          "type": "Generator",
+          "description": "Power production facility that supplies the mining operations",
+          "economic_value": "medium",
+          "controlling_entity": "Voxacore Systems",
+          "power_output": 120
+        },
+        {
+          "name": "Orbus Landing Fields",
+          "type": "Shuttle Pad",
+          "description": "Multiple shuttle pads serving as transport hubs for ore shipments",
+          "economic_value": "medium",
+          "controlling_entity": "Voxacore Systems",
+          "capacity": "medium transport hub"
+        },
+        {
+          "name": "Modular Colony Sigma",
+          "type": "Residential",
+          "description": "Residential and support services for the mining workforce",
+          "economic_value": "low",
+          "controlling_entity": "Helix Terra",
+          "population": 200
+        }
+      ]
+    },
+    {
+      "name": "Keltren",
+      "type": "Planet",
+      "tier": "T2-T3",
+      "node_type": "Mining Outpost with Colonial Elements",
+      "coordinates": {
+        "x": -22,
+        "y": -12
+      },
+      "description": "Volcanic, resource-rich but unstable. Dangerous, high-yield sites",
+      "distance_from_star": 25.0,
+      "production_data": {
+        "primary_site": "Magma Tap Facility",
+        "daily_production": {
+          "IronOre": 60,
+          "RareEarthMinerals": 90,
+          "TitaniumOre": 70
+        },
+        "workforce": 60,
+        "power_consumption": 200
+      },
+      "sub_nodes": [
+        {
+          "name": "Magma Tap Facility",
+          "type": "Mine",
+          "description": "Specialized mining operation extracting rare earth elements from active volcanic vents",
+          "economic_value": "very high",
+          "controlling_entity": "Redspire Ventures",
+          "production_rate": {
+            "IronOre": 60,
+            "RareEarthMinerals": 90,
+            "TitaniumOre": 70
+          },
+          "storage_capacity": 800,
+          "workforce_required": 60
+        },
+        {
+          "name": "Hardened Generators",
+          "type": "Generator",
+          "description": "Reinforced power generation facilities designed to withstand seismic activity",
+          "economic_value": "medium",
+          "controlling_entity": "Stratiron Heavy",
+          "power_output": 200
+        },
+        {
+          "name": "Emergency Shuttle Network",
+          "type": "Shuttle Pad",
+          "description": "Expanded evacuation and transport system with reinforced landing pads",
+          "economic_value": "medium",
+          "controlling_entity": "Redspire Ventures",
+          "capacity": "emergency transport hub"
+        },
+        {
+          "name": "Thermal Processing Plant",
+          "type": "Workshop",
+          "description": "Uses the planet's heat for preliminary ore processing",
+          "economic_value": "high",
+          "controlling_entity": "Stratiron Heavy",
+          "consumption_rate": {
+            "iron_ore": 80,
+            "copper_ore": 60,
+            "rare_earth_minerals": 20,
+            "volcanic_crystals": 30
+          }
+        },
+        {
+          "name": "Corporate Field Offices",
+          "type": "Barracks",
+          "description": "On-site management facilities for the four competing megacorps",
+          "economic_value": "low",
+          "controlling_entity": "Mixed"
+        }
+      ]
+    },
+    {
+      "name": "Varae",
+      "type": "Planet",
+      "tier": "T3",
+      "node_type": "Colonial Settlement",
+      "coordinates": {
+        "x": 5,
+        "y": -30
+      },
+      "description": "Habitable planet with the only real city. Houses factories & markets",
+      "distance_from_star": 30.4,
+      "production_data": {
+        "manufacturing_output": {
+          "StructuralPanel": 135,
+          "MedicalSupplies": 90,
+          "SyntheticTextiles": 110
+        },
+        "agricultural_output": {
+          "FoodConcentrate": 200,
+          "OrganicCompounds": 80
+        },
+        "workforce": 370
+      },
+      "sub_nodes": [
+        {
+          "name": "Varae Central Market",
+          "type": "Market",
+          "description": "The planet's main commercial hub, handling both imports and locally produced goods",
+          "economic_value": "high",
+          "controlling_entity": "Traders Guild",
+          "daily_trade_volume": "medium"
+        },
+        {
+          "name": "Manufacturing District",
+          "type": "Workshop",
+          "description": "Collection of facilities producing essential equipment and consumer goods",
+          "economic_value": "high",
+          "controlling_entity": "Voxacore Systems",
+          "production_rate": {
+            "StructuralPanel": 135,
+            "MedicalSupplies": 90,
+            "SyntheticTextiles": 110
+          },
+          "workforce_required": 120
+        },
+        {
+          "name": "Agricultural Zone",
+          "type": "Farm Plot",
+          "description": "Food production areas supporting the system's population",
+          "economic_value": "medium",
+          "controlling_entity": "Helix Terra",
+          "production_rate": {
+            "FoodConcentrate": 200,
+            "OrganicCompounds": 80
+          },
+          "workforce_required": 100
+        },
+        {
+          "name": "Corporate Headquarters",
+          "type": "Command Center",
+          "description": "Administrative centers for the megacorps' planetary operations",
+          "economic_value": "medium",
+          "controlling_entity": "Mixed"
+        },
+        {
+          "name": "Varae Barracks",
+          "type": "Barracks",
+          "description": "Military and security force housing, supporting both planetary defense and corporate security",
+          "economic_value": "low",
+          "controlling_entity": "The Duren Authority"
+        },
+        {
+          "name": "Workshop Quarter",
+          "type": "Workshop",
+          "description": "Small-scale fabrication and repair businesses serving the local population",
+          "economic_value": "medium",
+          "controlling_entity": "Independent"
+        }
+      ]
+    },
+    {
+      "name": "Duren's Belt",
+      "type": "Asteroid Belt",
+      "tier": "T2-T3",
+      "node_type": "Asteroid Mining Zone",
+      "coordinates": {
+        "x_min": -40,
+        "y_min": -40,
+        "x_max": 40,
+        "y_max": 40,
+        "radius_inner": 35,
+        "radius_outer": 45
+      },
+      "description": "Dense ore field with disputed claims and pirate activity - only dynamic region with variable positions within belt boundaries",
+      "distance_from_star": "35-45 (belt)",
+      "movement_notes": "Special region: Points of interest can be positioned anywhere within the ring zone",
+      "production_data": {
+        "corporate_mining": {
+          "daily_production": {
+            "IronOre": 200,
+            "CopperOre": 160,
+            "TitaniumOre": 120,
+            "PlatinumOre": 35,
+            "QuantumCrystals": 7
+          }
+        },
+        "independent_mining": {
+          "daily_production": {
+            "IronOre": 30,
+            "CopperOre": 25,
+            "TitaniumOre": 15,
+            "PlatinumOre": 8,
+            "QuantumCrystals": 1
+          }
+        }
+      },
+      "sub_nodes": [
+        {
+          "name": "Surveyed Claim Fields",
+          "type": "Scanner Relay",
+          "description": "Mapped and registered asteroid mining claims, primarily corporate-controlled",
+          "economic_value": "medium",
+          "controlling_entity": "Miners Guild"
+        },
+        {
+          "name": "Independent Prospector Zone",
+          "type": "Ore Vein",
+          "description": "Area where small operators search for new viable claims",
+          "economic_value": "variable",
+          "controlling_entity": "Independent",
+          "production_rate": {
+            "IronOre": 30,
+            "CopperOre": 25,
+            "TitaniumOre": 15,
+            "PlatinumOre": 8,
+            "QuantumCrystals": 1
+          }
+        },
+        {
+          "name": "Scanner Relay Network",
+          "type": "Beacon",
+          "description": "System of beacons and sensors marking claims and providing navigation",
+          "economic_value": "low",
+          "controlling_entity": "Voxacore Systems"
+        },
+        {
+          "name": "Mobile Refinery Station",
+          "type": "Refinery",
+          "description": "Traveling processing facility serving independent miners",
+          "economic_value": "medium",
+          "controlling_entity": "Spacer Brotherhood",
+          "processing_capacity": {
+            "ore_processing": 200,
+            "refining_efficiency": 0.85
+          }
+        },
+        {
+          "name": "Deep Belt Mining Colony",
+          "type": "Mining Colony Core",
+          "description": "Self-contained corporate mining operation focused on high-value materials",
+          "economic_value": "very high",
+          "controlling_entity": "Stratiron Heavy",
+          "production_rate": {
+            "IronOre": 100,
+            "CopperOre": 80,
+            "TitaniumOre": 80,
+            "PlatinumOre": 25,
+            "QuantumCrystals": 5
+          },
+          "workforce_required": 90
+        },
+        {
+          "name": "Automated Extractor Array",
+          "type": "Automated Extractors",
+          "description": "Corporate-run remote mining operation using drones and minimal human oversight",
+          "economic_value": "high",
+          "controlling_entity": "Stratiron Heavy",
+          "production_rate": {
+            "IronOre": 100,
+            "CopperOre": 80,
+            "TitaniumOre": 40,
+            "RareEarthMinerals": 20,
+            "PlatinumOre": 10,
+            "QuantumCrystals": 2
+          },
+          "workforce_required": 10
+        }
+      ]
+    },
+    {
+      "name": "Station Theta",
+      "type": "Space Station",
+      "tier": "T3",
+      "node_type": "Faction Citadel",
+      "coordinates": {
+        "x": 28,
+        "y": 25
+      },
+      "description": "Core hub: trade, contracts, and diplomacy. Faction HQ and corp embassies",
+      "distance_from_star": 37.6,
+      "notes": "Positioned near the inner edge of Duren's Belt",
+      "production_data": {
+        "high_tech_manufacturing": {
+          "QuantumProcessor": 15,
+          "FusionCell": 25,
+          "NaniteGel": 10
+        },
+        "workforce": 80
+      },
+      "sub_nodes": [
+        {
+          "name": "Theta Central Market",
+          "type": "Market",
+          "description": "The system's primary trading floor, handling most major commercial transactions",
+          "economic_value": "very high",
+          "controlling_entity": "Traders Guild",
+          "daily_trade_volume": {
+            "common_materials": 400,
+            "rare_materials": 200,
+            "exotic_materials": 50
+          }
+        },
+        {
+          "name": "Customs Authority",
+          "type": "Customs",
+          "description": "Regulates the flow of goods in and out of the station",
+          "economic_value": "medium",
+          "controlling_entity": "The Duren Authority"
+        },
+        {
+          "name": "Corporate Embassy Row",
+          "type": "Embassy",
+          "description": "Official presence of the four megacorps",
+          "economic_value": "medium",
+          "controlling_entity": "Mixed"
+        },
+        {
+          "name": "Duren Authority Command Center",
+          "type": "Command Center",
+          "description": "Administrative headquarters for the controlling faction",
+          "economic_value": "low",
+          "controlling_entity": "The Duren Authority"
+        },
+        {
+          "name": "Guild Hall Complex",
+          "type": "Embassy",
+          "description": "Offices for the Miners Guild, Traders Guild, Bounty Hunters Guild, and Spacer Brotherhood",
+          "economic_value": "medium",
+          "controlling_entity": "Guild Coalition"
+        },
+        {
+          "name": "Central Hangar",
+          "type": "Hangar",
+          "description": "Major transit hub for personnel and high-value goods",
+          "economic_value": "high",
+          "controlling_entity": "Voxacore Systems"
+        },
+        {
+          "name": "High-Tech Quarter",
+          "type": "Workshop",
+          "description": "Cutting-edge facility producing the most advanced components in the system",
+          "economic_value": "very high",
+          "controlling_entity": "Voxacore Systems",
+          "production_rate": {
+            "QuantumProcessor": 15,
+            "FusionCell": 25,
+            "NaniteGel": 10
+          },
+          "workforce_required": 80
+        }
+      ]
+    },
+    {
+      "name": "Orbital Relay-3",
+      "type": "Orbital Facility",
+      "tier": "T1-T2",
+      "node_type": "Comms Relay/Micro-Refinery",
+      "coordinates": {
+        "x": -15,
+        "y": 32
+      },
+      "description": "Tracks traffic and broadcasts trade data. Monitored by local guilds",
+      "distance_from_star": 35.3,
+      "notes": "Positioned to monitor traffic entering and leaving the belt",
+      "production_data": {
+        "gas_harvesting": {
+          "Hydrogen": 150,
+          "Helium3": 30
+        },
+        "workforce": 30
+      },
+      "sub_nodes": [
+        {
+          "name": "Signal Uplink Array",
+          "type": "Signal Uplink",
+          "description": "Communications infrastructure broadcasting market data and traffic information",
+          "economic_value": "medium",
+          "controlling_entity": "Voxacore Systems"
+        },
+        {
+          "name": "Monitoring Center",
+          "type": "Power Node",
+          "description": "Facility tracking ship movements throughout the system",
+          "economic_value": "low",
+          "controlling_entity": "Guild Coalition"
+        },
+        {
+          "name": "Small-Scale Refinery",
+          "type": "Resource Intake",
+          "description": "Processing facility for ore samples and small shipments",
+          "economic_value": "medium",
+          "controlling_entity": "Miners Guild",
+          "production_rate": {
+            "Hydrogen": 150,
+            "Helium3": 30
+          },
+          "workforce_required": 30
+        },
+        {
+          "name": "Guild Observer Post",
+          "type": "Signal Uplink",
+          "description": "Neutral monitoring station staffed by guild representatives",
+          "economic_value": "low",
+          "controlling_entity": "Guild Coalition"
+        },
+        {
+          "name": "Emergency Response Bay",
+          "type": "Output Tank",
+          "description": "Rescue and support services for operations in the belt",
+          "economic_value": "low",
+          "controlling_entity": "Spacer Brotherhood"
+        }
+      ]
+    }
+  ],
+  "trade_routes": [
+    {
+      "name": "Raw Ore Route",
+      "path": ["Orbus", "Station Theta"],
+      "goods": ["IronOre", "CopperOre", "TitaniumOre"],
+      "volume": "high",
+      "security": "medium",
+      "controlling_entity": "Voxacore Systems",
+      "fuel_cost_considerations": "Medium route requiring careful fuel planning"
+    },
+    {
+      "name": "Keltren Rare Materials Line",
+      "path": ["Keltren", "Station Theta"],
+      "goods": ["RareEarthMinerals", "TitaniumOre"],
+      "volume": "low",
+      "security": "high",
+      "controlling_entity": "Redspire Ventures",
+      "fuel_cost_considerations": "High-value cargo justifies fuel costs"
+    },
+    {
+      "name": "Belt Resources Channel",
+      "path": ["Duren's Belt", "Station Theta"],
+      "goods": ["PlatinumOre", "QuantumCrystals", "TitaniumOre"],
+      "volume": "medium",
+      "security": "low",
+      "controlling_entity": "Stratiron Heavy",
+      "fuel_cost_considerations": "Variable distances within belt require flexible fuel planning"
+    },
+    {
+      "name": "Processed Materials Route",
+      "path": ["Orbus", "Varae"],
+      "goods": ["IronIngot", "CopperIngot", "StructuralPanel"],
+      "volume": "medium",
+      "security": "medium",
+      "controlling_entity": "Helix Terra",
+      "fuel_cost_considerations": "Standard medium-distance route"
+    },
+    {
+      "name": "Consumer Distribution Network",
+      "path": ["Station Theta", "Varae"],
+      "goods": ["Consumer Goods", "Imported Products", "QuantumProcessor", "FusionCell"],
+      "volume": "medium",
+      "security": "high",
+      "controlling_entity": "Traders Guild",
+      "fuel_cost_considerations": "High-value manufactured goods"
+    },
+    {
+      "name": "Agricultural Supply Chain",
+      "path": ["Varae", "Station Theta", "Orbus", "Keltren"],
+      "goods": ["FoodConcentrate", "MedicalSupplies", "OrganicCompounds"],
+      "volume": "medium",
+      "security": "medium",
+      "controlling_entity": "Helix Terra",
+      "fuel_cost_considerations": "Multi-stop route requiring significant fuel reserves"
+    }
+  ],
+  "resources": [
+    {
+      "id": "IronOre",
+      "name": "Iron Ore",
+      "type": "CommonMinerals",
+      "value_per_unit": 50,
+      "weight_per_unit": 1.0,
+      "volume_per_unit": 1.0,
+      "primary_sources": ["Orbus", "Duren's Belt"],
+      "processing_locations": ["Varae", "Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "low",
+      "convoy_priority": "medium"
+    },
+    {
+      "id": "CopperOre",
+      "name": "Copper Ore",
+      "type": "CommonMinerals",
+      "value_per_unit": 65,
+      "weight_per_unit": 1.1,
+      "volume_per_unit": 1.0,
+      "primary_sources": ["Orbus", "Duren's Belt"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "high",
+      "price_volatility": "low",
+      "convoy_priority": "medium"
+    },
+    {
+      "id": "TitaniumOre",
+      "name": "Titanium Ore",
+      "type": "UncommonMinerals",
+      "value_per_unit": 120,
+      "weight_per_unit": 0.8,
+      "volume_per_unit": 0.9,
+      "primary_sources": ["Orbus", "Duren's Belt", "Keltren"],
+      "processing_locations": ["Varae", "Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "medium",
+      "convoy_priority": "high"
+    },
+    {
+      "id": "PlatinumOre",
+      "name": "Platinum Ore",
+      "type": "RareMinerals",
+      "value_per_unit": 350,
+      "weight_per_unit": 1.2,
+      "volume_per_unit": 0.7,
+      "primary_sources": ["Duren's Belt"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "very high",
+      "price_volatility": "high",
+      "convoy_priority": "very high"
+    },
+    {
+      "id": "RareEarthMinerals",
+      "name": "Rare Earth Minerals",
+      "type": "RareMinerals",
+      "value_per_unit": 380,
+      "weight_per_unit": 1.1,
+      "volume_per_unit": 0.6,
+      "primary_sources": ["Keltren", "Duren's Belt"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "very high",
+      "price_volatility": "high",
+      "convoy_priority": "very high"
+    },
+    {
+      "id": "QuantumCrystals",
+      "name": "Quantum Crystals",
+      "type": "ExoticMaterials",
+      "value_per_unit": 750,
+      "weight_per_unit": 0.6,
+      "volume_per_unit": 0.5,
+      "primary_sources": ["Duren's Belt"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "very high",
+      "price_volatility": "very high",
+      "convoy_priority": "very high"
+    },
+    {
+      "id": "Hydrogen",
+      "name": "Hydrogen",
+      "type": "Gases",
+      "value_per_unit": 30,
+      "weight_per_unit": 0.2,
+      "volume_per_unit": 2.0,
+      "primary_sources": ["Orbital Relay-3"],
+      "processing_locations": ["Orbital Relay-3", "Station Theta"],
+      "economic_importance": "medium",
+      "price_volatility": "medium",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "Helium3",
+      "name": "Helium-3",
+      "type": "FuelMaterials",
+      "value_per_unit": 420,
+      "weight_per_unit": 0.3,
+      "volume_per_unit": 1.8,
+      "primary_sources": ["Orbital Relay-3"],
+      "processing_locations": ["Orbital Relay-3", "Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "high",
+      "convoy_priority": "high"
+    },
+    {
+      "id": "OrganicCompounds",
+      "name": "Organic Compounds",
+      "type": "Organics",
+      "value_per_unit": 85,
+      "weight_per_unit": 0.9,
+      "volume_per_unit": 1.1,
+      "primary_sources": ["Varae"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "medium",
+      "price_volatility": "medium",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "IronIngot",
+      "name": "Iron Ingot",
+      "type": "RefinedMetals",
+      "value_per_unit": 100,
+      "weight_per_unit": 1.1,
+      "volume_per_unit": 0.8,
+      "primary_sources": ["Varae", "Station Theta"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "medium",
+      "price_volatility": "low",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "CopperIngot",
+      "name": "Copper Ingot",
+      "type": "RefinedMetals",
+      "value_per_unit": 130,
+      "weight_per_unit": 1.0,
+      "volume_per_unit": 0.8,
+      "primary_sources": ["Varae", "Station Theta"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "medium",
+      "price_volatility": "low",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "TitaniumAlloy",
+      "name": "Titanium Alloy",
+      "type": "RefinedMetals",
+      "value_per_unit": 260,
+      "weight_per_unit": 0.6,
+      "volume_per_unit": 0.7,
+      "primary_sources": ["Varae", "Station Theta"],
+      "processing_locations": ["Varae", "Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "medium",
+      "convoy_priority": "high"
+    },
+    {
+      "id": "StructuralPanel",
+      "name": "Structural Panel",
+      "type": "Components",
+      "value_per_unit": 180,
+      "weight_per_unit": 1.5,
+      "volume_per_unit": 2.0,
+      "primary_sources": ["Varae"],
+      "processing_locations": ["Varae", "Station Theta"],
+      "economic_importance": "medium",
+      "price_volatility": "low",
+      "convoy_priority": "medium"
+    },
+    {
+      "id": "MedicalSupplies",
+      "name": "Medical Supplies",
+      "type": "ConsumerGoods",
+      "value_per_unit": 200,
+      "weight_per_unit": 0.5,
+      "volume_per_unit": 1.2,
+      "primary_sources": ["Varae", "Import"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "medium",
+      "price_volatility": "medium",
+      "convoy_priority": "medium"
+    },
+    {
+      "id": "FoodConcentrate",
+      "name": "Food Concentrate",
+      "type": "ConsumerGoods",
+      "value_per_unit": 90,
+      "weight_per_unit": 0.6,
+      "volume_per_unit": 0.7,
+      "primary_sources": ["Varae"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "medium",
+      "price_volatility": "low",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "SyntheticTextiles",
+      "name": "Synthetic Textiles",
+      "type": "ProcessedMaterials",
+      "value_per_unit": 110,
+      "weight_per_unit": 0.3,
+      "volume_per_unit": 1.5,
+      "primary_sources": ["Varae", "Import"],
+      "processing_locations": ["Varae"],
+      "economic_importance": "low",
+      "price_volatility": "low",
+      "convoy_priority": "low"
+    },
+    {
+      "id": "QuantumProcessor",
+      "name": "Quantum Processor",
+      "type": "AdvancedComponents",
+      "value_per_unit": 1200,
+      "weight_per_unit": 0.2,
+      "volume_per_unit": 0.3,
+      "primary_sources": ["Import", "Station Theta"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "high",
+      "convoy_priority": "high"
+    },
+    {
+      "id": "FusionCell",
+      "name": "Fusion Cell",
+      "type": "AdvancedComponents",
+      "value_per_unit": 480,
+      "weight_per_unit": 0.9,
+      "volume_per_unit": 0.5,
+      "primary_sources": ["Import", "Station Theta"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "medium",
+      "convoy_priority": "high"
+    },
+    {
+      "id": "NaniteGel",
+      "name": "Nanite Gel",
+      "type": "ExoticMaterials",
+      "value_per_unit": 850,
+      "weight_per_unit": 0.8,
+      "volume_per_unit": 0.6,
+      "primary_sources": ["Import", "Station Theta"],
+      "processing_locations": ["Station Theta"],
+      "economic_importance": "high",
+      "price_volatility": "high",
+      "convoy_priority": "high"
+    }
+  ],
+  "factions": [
+    {
+      "name": "The Duren Authority",
+      "type": "Governing Body",
+      "headquarters": "Station Theta",
+      "description": "Claims ownership of the sector, issues contracts and mining rights",
+      "leader": "Governor Selan Vrax",
+      "influence": "Medium",
+      "primary_focus": "Regulation and taxation",
+      "notes": "Weak enforcement; depends on guild-certified bounty hunters",
+      "economic_control": {
+        "tax_rate": 0.15,
+        "controlled_nodes": ["Duren Authority Command Center", "Customs Authority", "Varae Barracks"],
+        "economic_influence": "regulatory"
+      },
+      "fleet": {
+        "military": {
+          "Interceptor": 12,
+          "Gunship": 4,
+          "Destroyer": 2
+        },
+        "transport": {
+          "Hauler": 3,
+          "Freighter": 2
+        },
+        "special": {
+          "Duren Authority Enforcer": 8,
+          "Explorer": 2
+        },
+        "flagship": {
+          "name": "DAS Enforcer",
+          "type": "Destroyer",
+          "captain": "Captain Elara Thorn",
+          "special_features": ["Enhanced Sensors", "Diplomatic Suite", "Advanced Weapons Platform"]
+        }
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "name": "Stratiron Heavy",
+      "type": "Mining Corporation",
+      "headquarters": "Deep Belt Mining Colony",
+      "leader": "CEO Damarus Krell",
+      "influence": "High",
+      "economic_focus": "Large-scale asteroid mining and heavy equipment",
+      "key_holdings": ["Deep Belt Mining Colony", "Automated Extractor Array", "Thermal Processing Plant", "Hardened Generators"],
+      "market_strategy": "Volume-based extraction with minimal processing, export of raw materials",
+      "fleet": {
+        "industrial": {
+          "Excavator": 15,
+          "Prospector": 10,
+          "Harvester": 5
+        },
+        "transport": {
+          "Hauler": 18,
+          "Freighter": 8
+        },
+        "security": {
+          "Interceptor": 6,
+          "Gunship": 3
+        },
+        "flagship": {
+          "name": "SH Mountainbreaker",
+          "type": "Excavator",
+          "captain": "Mining Director Vorn Steelsong",
+          "special_features": ["Massive Cargo Capacity", "Reinforced Hull", "Advanced Mining Arrays"]
+        }
+      }
+    },
+    {
+      "name": "Voxacore Systems",
+      "type": "Logistics Corporation",
+      "headquarters": "Station Theta",
+      "leader": "Director Elysia Vox",
+      "influence": "Very High",
+      "economic_focus": "Logistics, transportation, and refining",
+      "key_holdings": ["Central Hangar", "Orbus Landing Fields", "Signal Uplink Array", "Generator Grid Alpha", "Manufacturing District", "Scanner Relay Network"],
+      "market_strategy": "Control of shipping lanes and refinery output creates bottleneck advantage",
+      "fleet": {
+        "transport": {
+          "Courier": 20,
+          "Freighter": 15,
+          "Hauler": 25,
+          "Transport": 8
+        },
+        "security": {
+          "Interceptor": 10,
+          "Gunship": 5
+        },
+        "special": {
+          "Science Vessel": 4,
+          "Megacorp Executive Vessel": 3
+        },
+        "flagship": {
+          "name": "VS Nexus",
+          "type": "Megacorp Executive Vessel",
+          "captain": "Fleet Commander Niran Vox",
+          "special_features": ["Advanced Navigation Systems", "Fleet Coordination Hub", "Extended Range"]
+        }
+      }
+    },
+    {
+      "name": "Helix Terra",
+      "type": "Sustainable Development Corporation",
+      "headquarters": "Varae",
+      "leader": "Chairperson Nira Solus",
+      "influence": "Medium",
+      "economic_focus": "Sustainable resource extraction and biotech",
+      "key_holdings": ["Epsilon Mine Complex", "Modular Colony Sigma", "Agricultural Zone"],
+      "market_strategy": "Investment in long-term operations with stable returns",
+      "fleet": {
+        "transport": {
+          "Hauler": 8,
+          "Freighter": 5,
+          "Transport": 6
+        },
+        "scientific": {
+          "Science Vessel": 7,
+          "Explorer": 4,
+          "Harvester": 6
+        },
+        "security": {
+          "Interceptor": 4
+        },
+        "flagship": {
+          "name": "HT Gaia's Promise",
+          "type": "Science Vessel",
+          "captain": "Science Director Pella Green",
+          "special_features": ["Biotech Labs", "Greenhouse Modules", "Water Purification Systems"]
+        }
+      }
+    },
+    {
+      "name": "Redspire Ventures",
+      "type": "Risk Investment Corporation",
+      "headquarters": "Keltren",
+      "leader": "Venture Captain Mako Renn",
+      "influence": "High",
+      "economic_focus": "High-risk mining, security services, claim trading",
+      "key_holdings": ["Magma Tap Facility", "Emergency Shuttle Network"],
+      "market_strategy": "Rapid exploitation of high-value resources with quick profit-taking",
+      "fleet": {
+        "industrial": {
+          "Excavator": 8,
+          "Prospector": 12
+        },
+        "security": {
+          "Gunship": 7,
+          "Interceptor": 15,
+          "Destroyer": 1
+        },
+        "transport": {
+          "Courier": 10,
+          "Freighter": 5
+        },
+        "flagship": {
+          "name": "RV Risk Taker",
+          "type": "Gunship",
+          "captain": "Commander Karsa Blade",
+          "special_features": ["Heavy Weapons", "Reinforced Mining Equipment", "Quick-Launch Craft"]
+        }
+      }
+    }
+  ],
+  "guilds": [
+    {
+      "name": "Miners Guild",
+      "type": "Professional Association",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Guildmaster Rhona Deeps",
+      "influence": "High among miners",
+      "primary_focus": "Mining standards and claim legitimacy",
+      "key_holdings": ["Surveyed Claim Fields", "Small-Scale Refinery"],
+      "economic_role": "Certifies mining claims and equipment, mediates labor disputes, sets safety standards",
+      "membership_requirements": "Must have completed at least one year of mining work and pass safety exams",
+      "fleet": {
+        "industrial": {
+          "Prospector": 15,
+          "Excavator": 8,
+          "Hauler": 7
+        },
+        "support": {
+          "Guild Pathfinder": 6,
+          "Science Vessel": 2
+        },
+        "flagship": {
+          "name": "MG Claim Staker",
+          "type": "Guild Pathfinder",
+          "captain": "Survey Master Dorn Rockfist",
+          "special_features": ["Claim Registration Office", "Safety Testing Facilities", "Dispute Resolution Chambers"]
+        }
+      }
+    },
+    {
+      "name": "Traders Guild",
+      "type": "Commercial Organization",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Market Overseer Jin Mercanto",
+      "influence": "High in commercial sectors",
+      "primary_focus": "Regulating trade and markets",
+      "key_holdings": ["Theta Central Market", "Varae Central Market"],
+      "economic_role": "Establishes standard weights and measures, provides price information, certifies fair trading practices",
+      "membership_requirements": "Must complete apprenticeship and demonstrate knowledge of trade regulations",
+      "fleet": {
+        "transport": {
+          "Freighter": 12,
+          "Hauler": 8,
+          "Courier": 15
+        },
+        "security": {
+          "Interceptor": 6
+        },
+        "special": {
+          "Guild Pathfinder": 6,
+          "Transport": 4
+        },
+        "flagship": {
+          "name": "TG Fair Exchange",
+          "type": "Guild Pathfinder",
+          "captain": "Trade Master Eliza Vex",
+          "special_features": ["Trading Floor", "Secure Vaults", "Inspection Facilities"]
+        }
+      }
+    },
+    {
+      "name": "Bounty Hunters Guild",
+      "type": "Security Contractors",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Hunt Marshal Vex Stormborn",
+      "influence": "Medium",
+      "primary_focus": "Contract enforcement and security",
+      "key_holdings": ["Guild Observer Post"],
+      "economic_role": "Enforces contracts, provides security for shipments, regulates mercenary activities",
+      "membership_requirements": "Must pass combat trials and ethics examination",
+      "fleet": {
+        "combat": {
+          "Interceptor": 20,
+          "Gunship": 12,
+          "Destroyer": 1
+        },
+        "support": {
+          "Transport": 4,
+          "Guild Pathfinder": 4
+        },
+        "flagship": {
+          "name": "BHG Relentless",
+          "type": "Gunship",
+          "captain": "Hunter Captain Jax Thorn",
+          "special_features": ["Detention Cells", "Advanced Weapons", "Tracking Systems"]
+        }
+      }
+    },
+    {
+      "name": "Spacer Brotherhood",
+      "type": "Worker Collective",
+      "headquarters": "Guild Hall Complex, Station Theta",
+      "leader": "Elder Navigator Seren Vale",
+      "influence": "Low but widespread",
+      "primary_focus": "Support services and independence",
+      "key_holdings": ["Mobile Refinery Station", "Emergency Response Bay"],
+      "economic_role": "Maintains emergency services, provides independent shipping alternatives, supports small operators",
+      "membership_requirements": "Open to all independent ship operators who agree to mutual aid pact",
+      "fleet": {
+        "transport": {
+          "Hauler": 10,
+          "Freighter": 15,
+          "Explorer": 8
+        },
+        "support": {
+          "Guild Pathfinder": 12,
+          "Science Vessel": 5,
+          "Courier": 10
+        },
+        "special": {
+          "Transport": 8
+        },
+        "flagship": {
+          "name": "SB Open Hand",
+          "type": "Guild Pathfinder",
+          "captain": "Brotherhood Elder Malik Freeborn",
+          "special_features": ["Medical Bay", "Repair Docks", "Community Hall"]
+        }
+      }
+    }
+  ],
+  "relationships": {
+    "alliances": [
+      {
+        "parties": ["Miners Guild", "Spacer Brotherhood"],
+        "strength": "Strong",
+        "description": "Mutual support for independent operations"
+      },
+      {
+        "parties": ["Voxacore Systems", "Traders Guild"],
+        "strength": "Strong",
+        "description": "Coordination of shipping and market activities"
+      },
+      {
+        "parties": ["The Duren Authority", "Bounty Hunters Guild"],
+        "strength": "Medium",
+        "description": "Enforcement delegation agreement"
+      }
+    ],
+    "rivalries": [
+      {
+        "parties": ["Stratiron Heavy", "Helix Terra"],
+        "strength": "Strong",
+        "description": "Competing resource extraction philosophies"
+      },
+      {
+        "parties": ["Redspire Ventures", "Miners Guild"],
+        "strength": "Medium",
+        "description": "Disputes over safety standards and claim rights"
+      },
+      {
+        "parties": ["Voxacore Systems", "Spacer Brotherhood"],
+        "strength": "Medium",
+        "description": "Competition for shipping contracts and routes"
+      }
+    ]
+  },
+  "economic_balance": {
+    "total_daily_production": {
+      "common_materials": 765,
+      "rare_materials": 315,
+      "exotic_materials": 76
+    },
+    "total_daily_consumption": {
+      "common_materials": 520,
+      "rare_materials": 130,
+      "exotic_materials": 0
+    },
+    "export_surplus": {
+      "common_materials": 245,
+      "rare_materials": 185,
+      "exotic_materials": 76
+    },
+    "transport_capacity": {
+      "available_daily": 9500,
+      "required_daily": 6500,
+      "bottleneck_risk": "medium"
+    }
+  },
+  "fuel_economics": {
+    "ship_fuel_costs": {
+      "Fighter": {
+        "no_thrust": 0,
+        "single_axis": 1,
+        "dual_axis": 2
+      },
+      "Freighter": {
+        "no_thrust": 0,
+        "single_axis": 2,
+        "dual_axis": 3
+      },
+      "Hauler": {
+        "no_thrust": 0,
+        "single_axis": 3,
+        "dual_axis": 4
+      },
+      "Miner": {
+        "no_thrust": 0,
+        "single_axis": 2,
+        "dual_axis": 3
+      },
+      "Heavy": {
+        "no_thrust": 0,
+        "single_axis": 4,
+        "dual_axis": 6
+      }
+    },
+    "route_fuel_requirements": {
+      "Varae_to_Orbus": {
+        "distance": "38 grid units",
+        "estimated_fuel": "150-250 depending on ship type",
+        "notes": "Long route requiring significant fuel planning"
+      },
+      "Station_Theta_to_Belt": {
+        "distance": "Variable within belt",
+        "estimated_fuel": "50-150 depending on specific location",
+        "notes": "Short to medium routes within belt boundaries"
+      }
+    }
+  },
+  "scale": "Distance units in grid coordinates - simplified for gameplay",
+  "metadata": {
+    "created": "2025-06-04",
+    "version": "3.0",
+    "last_updated": "2025-06-22",
+    "alignment_notes": "Fully aligned with duren_resource_production.json, ship_movement.md, and factions_and_guilds.json"
+  }
+} 

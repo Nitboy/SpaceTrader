@@ -1,0 +1,249 @@
+{
+  "PlanetarySurfaceNode": {
+    "T1": {
+      "name": "Remote Farmstead",
+      "sub_nodes": [
+        "Farm Plot",
+        "Storage Hut"
+      ],
+      "notes": "Basic food production"
+    },
+    "T2": {
+      "name": "Mining Outpost",
+      "sub_nodes": [
+        "Mine",
+        "Generator",
+        "Shuttle Pad"
+      ],
+      "notes": "Produces raw ore, minimal defense"
+    },
+    "T3": {
+      "name": "Colonial Settlement",
+      "sub_nodes": [
+        "Market",
+        "Barracks",
+        "Workshop"
+      ],
+      "notes": "Supports trade, local labor"
+    },
+    "T4": {
+      "name": "Industrial Capital",
+      "sub_nodes": [
+        "Trade Hub",
+        "Factory",
+        "Orbital Elevator"
+      ],
+      "notes": "Central to system economy"
+    }
+  },
+  "SpaceStationNode": {
+    "T1": {
+      "name": "Orbital Dock",
+      "sub_nodes": [
+        "Docking Clamp",
+        "Repair Drone Bay"
+      ],
+      "notes": "Minimal trade, light traffic"
+    },
+    "T2": {
+      "name": "Freeport Station",
+      "sub_nodes": [
+        "Market",
+        "Customs",
+        "Hangar"
+      ],
+      "notes": "Independent trade and missions"
+    },
+    "T3": {
+      "name": "Faction Citadel",
+      "sub_nodes": [
+        "Embassy",
+        "Barracks",
+        "Command Center"
+      ],
+      "notes": "Political power base, heavily defended"
+    },
+    "T4": {
+      "name": "Mega-Habitat Ring",
+      "sub_nodes": [
+        "Residential Arcology",
+        "Space Mall"
+      ],
+      "notes": "Self-contained population node"
+    }
+  },
+  "AsteroidNode": {
+    "T1": {
+      "name": "Naked Rock",
+      "sub_nodes": [
+        "Ore Vein"
+      ],
+      "notes": "Manual mining only"
+    },
+    "T2": {
+      "name": "Surveyed Asteroid",
+      "sub_nodes": [
+        "Scanner Relay",
+        "Beacon"
+      ],
+      "notes": "Can be claimed, small ships only"
+    },
+    "T3": {
+      "name": "Mining Colony Core",
+      "sub_nodes": [
+        "Refinery",
+        "Dock",
+        "Storage"
+      ],
+      "notes": "Sustainable operation"
+    },
+    "T4": {
+      "name": "Corp Strip-Miner Site",
+      "sub_nodes": [
+        "Automated Extractors",
+        "Fleet Support Pad"
+      ],
+      "notes": "High-output industrial node"
+    }
+  },
+  "OrbitalFacility": {
+    "T1": {
+      "name": "Comms Relay Node",
+      "sub_nodes": [
+        "Power Node",
+        "Signal Uplink"
+      ],
+      "notes": "For network coverage or recon"
+    },
+    "T2": {
+      "name": "Micro-Refinery Station",
+      "sub_nodes": [
+        "Resource Intake",
+        "Output Tank"
+      ],
+      "notes": "Refining ore into processed goods"
+    },
+    "T3": {
+      "name": "Orbital Shipyard",
+      "sub_nodes": [
+        "Dock Cradle",
+        "Fabrication Ring"
+      ],
+      "notes": "Craft/repair large ships"
+    },
+    "T4": {
+      "name": "Strategic Relay Hub",
+      "sub_nodes": [
+        "Command Pod",
+        "Drone Hangar",
+        "Sensor Net"
+      ],
+      "notes": "Controls zone-wide infrastructure"
+    }
+  },
+  "ShipNode": {
+    "T1": {
+      "name": "Mobile Hauler",
+      "sub_nodes": [
+        "Storage",
+        "Crew Bunk"
+      ],
+      "notes": "Basic cargo hauler"
+    },
+    "T2": {
+      "name": "Converted Freighter",
+      "sub_nodes": [
+        "Workshop",
+        "Hangar"
+      ],
+      "notes": "Semi-autonomous support base"
+    },
+    "T3": {
+      "name": "Privateer Carrier",
+      "sub_nodes": [
+        "Fighter Bay",
+        "Black Market",
+        "Command Deck"
+      ],
+      "notes": "Pirate HQ"
+    },
+    "T4": {
+      "name": "Flagship Supercarrier",
+      "sub_nodes": [
+        "Tactical Center",
+        "Assembly Core"
+      ],
+      "notes": "Mobile faction HQ"
+    }
+  },
+  "AnomalyRuin": {
+    "T1": {
+      "name": "Debris Field",
+      "sub_nodes": [
+        "Wrecked Storage",
+        "Random Salvage"
+      ],
+      "notes": "Low danger, low value"
+    },
+    "T2": {
+      "name": "Derelict Probe Hub",
+      "sub_nodes": [
+        "Archive",
+        "Traps"
+      ],
+      "notes": "Puzzle or scan mission target"
+    },
+    "T3": {
+      "name": "Lost Research Vessel",
+      "sub_nodes": [
+        "Lab",
+        "Infected Quarters"
+      ],
+      "notes": "High risk / reward exploration"
+    },
+    "T4": {
+      "name": "Ancient Gateway",
+      "sub_nodes": [
+        "Vault Core",
+        "Key Room",
+        "Tech Console"
+      ],
+      "notes": "Triggers events or unlocks"
+    }
+  },
+  "DeepSpaceHub": {
+    "T1": {
+      "name": "Abandoned Outpost",
+      "sub_nodes": [
+        "Generator",
+        "Comm Unit"
+      ],
+      "notes": "Can be claimed or salvaged"
+    },
+    "T2": {
+      "name": "Smuggler's Hollow",
+      "sub_nodes": [
+        "Bribe Post",
+        "Trade Post",
+        "Sensor Jammer"
+      ],
+      "notes": "Secret access only"
+    },
+    "T3": {
+      "name": "Pirate Haven",
+      "sub_nodes": [
+        "Market",
+        "Barracks",
+        "Combat Pit"
+      ],
+      "notes": "Black market stronghold"
+    },
+    "T4": {
+      "name": "Unaligned Freeport",
+      "sub_nodes": [
+        "Everything, including embassies"
+      ],
+      "notes": "Neutral ground between factions"
+    }
+  }
+}

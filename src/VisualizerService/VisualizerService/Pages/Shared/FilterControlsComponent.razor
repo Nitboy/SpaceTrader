@@ -1,0 +1,25 @@
+@* Placeholder for filter controls UI *@
+<!-- Filter controls UI will go here -->
+
+<div class="filter-controls">
+    <label><input type='checkbox' checked='@IsChecked("Planet")' @onclick='() => ToggleType("Planet")' /> Planet</label>
+    <label><input type='checkbox' checked='@IsChecked("Ship")' @onclick='() => ToggleType("Ship")' /> Ship</label>
+    <label><input type='checkbox' checked='@IsChecked("Station")' @onclick='() => ToggleType("Station")' /> Station</label>
+    <label><input type='checkbox' checked='@IsChecked("Asteroid")' @onclick='() => ToggleType("Asteroid")' /> Asteroid</label>
+</div>
+
+@code {
+    private HashSet<string> selectedTypes = new() { "Planet", "Ship", "Station", "Asteroid" };
+    [Parameter] public EventCallback<HashSet<string>> OnFilterChanged { get; set; }
+
+    private bool IsChecked(string type) => selectedTypes.Contains(type);
+
+    private async Task ToggleType(string type)
+    {
+        if (selectedTypes.Contains(type))
+            selectedTypes.Remove(type);
+        else
+            selectedTypes.Add(type);
+        await OnFilterChanged.InvokeAsync(selectedTypes);
+    }
+} 

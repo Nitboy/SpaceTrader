@@ -1,0 +1,120 @@
+@startuml ModularEngine
+
+class World {
+  +List<Node> nodes
+  +List<Route> routes
+  +List<Faction> factions
+  +List<Agent> agents
+}
+
+class Node {
+  +String id
+  +String name
+  +NodeType type
+  +Faction owner
+  +List<Resource> resources
+  +List<Building> buildings
+}
+
+enum NodeType {
+  RESOURCE
+  PROCESSING
+  TRADE_HUB
+  SETTLEMENT
+}
+
+class Route {
+  +Node origin
+  +Node destination
+  +float distance
+  +boolean isSafe
+}
+
+class Faction {
+  +String name
+  +FactionType type
+  +List<Node> controlledNodes
+  +List<Agent> members
+}
+
+enum FactionType {
+  GOVERNMENT
+  CORPORATION
+  GUILD
+  BANDIT
+}
+
+class Agent {
+  +String name
+  +AgentType type
+  +Faction allegiance
+  +List<Contract> activeContracts
+  +Reputation reputation
+}
+
+enum AgentType {
+  PLAYER
+  NPC
+  MERCHANT
+  PIRATE
+  NOBLE
+}
+
+class Reputation {
+  +Map<Faction, float> standing
+  +Map<Guild, float> rank
+}
+
+class Contract {
+  +String id
+  +ContractType type
+  +Node origin
+  +Node destination
+  +Resource cargo
+  +float reward
+  +Agent issuer
+  +Agent recipient
+}
+
+enum ContractType {
+  DELIVERY
+  ESCORT
+  RAID
+  TRADE
+  CONSTRUCTION
+}
+
+class Resource {
+  +String name
+  +float quantity
+  +ResourceType type
+}
+
+enum ResourceType {
+  RAW
+  REFINED
+  FOOD
+  TECH
+  LUXURY
+}
+
+class Building {
+  +String type
+  +List<Resource> input
+  +List<Resource> output
+}
+
+World --> Node
+World --> Route
+World --> Faction
+World --> Agent
+Node --> Resource
+Node --> Building
+Route --> Node
+Faction --> Agent
+Agent --> Contract
+Contract --> Resource
+Contract --> Node
+Agent --> Reputation
+
+@enduml

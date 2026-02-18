@@ -1,0 +1,14 @@
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]
+      User profile is available. Using 'C:\Users\marti\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+🚀 Space Trader Blazor Visualizer Service
+==========================================
+🌐 Web Interface: http://localhost:5000
+📡 Kafka Servers: localhost:9092
+👥 Consumer Group: visualizer-service
+
+info: VisualizerService.Services.BatchUpdateService[0]
+      BatchUpdateService started with 250ms interval, max batch size 100
+info: VisualizerService.Services.DurenSystemDataService[0]
+      Initialized Duren System with default assets
+info: VisualizerService.Services.KafkaConsumerBackgroundService[0]
+      Kafka consumer started, subscribed to topics: space-trader-position-updates, space-trader-agent-updates, simulation-ticks, space-trader-market-updates

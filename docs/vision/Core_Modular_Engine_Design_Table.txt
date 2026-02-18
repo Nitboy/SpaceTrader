@@ -1,0 +1,14 @@
+Core Modular Engine Design — Conceptual Breakdown
+
+| Engine Concept     | Abstracted Element     | Space Theme                  | Medieval Theme               |
+|--------------------|------------------------|------------------------------|------------------------------|
+| Node               | Location/unit of activity| Planet, Station, Outpost    | Village, Castle, Mine        |
+| Route/Link         | Trade/Travel path      | Space lane, Warp route       | Road, River, Trade route     |
+| Resource Node      | Generates materials    | Asteroid, Gas Giant, Farm    | Quarry, Forest, Farmland     |
+| Processing Node    | Refines or crafts      | Refinery, Factory            | Mill, Forge, Smithy          |
+| Trade Hub          | Buys/sells resources   | Market station, Trade port   | Town market, Caravanserai    |
+| Faction            | Power structure        | Government, Megacorp, Pirate | Kingdom, Guild, Bandits      |
+| Agent (Player/NPC) | Actor in the system    | Trader, Pirate, Governor     | Merchant, Raider, Noble      |
+| Contract           | Mission/task           | Haul goods, protect convoy   | Deliver grain, escort caravan|
+| Territory Control  | Ownership/influence    | System control, zone disputes| Fiefdom, Border tension      |
+| Reputation         | Social standing        | Guild rank, corp rep, wanted | Noble favor, guild membership|

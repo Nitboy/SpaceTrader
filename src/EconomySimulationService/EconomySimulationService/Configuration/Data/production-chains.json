@@ -1,0 +1,436 @@
+{
+  "productionChains": [
+    {
+      "id": "BasicMetalRefinement",
+      "name": "Basic Metal Refinement",
+      "description": "The process of extracting and refining common metals from raw ore",
+      "steps": [
+        {
+          "processId": "OreCrushing",
+          "inputResources": {
+            "IronOre": 100
+          },
+          "outputResources": {
+            "CrushedIronOre": 95
+          },
+          "byproducts": {
+            "StoneDust": 5
+          },
+          "processingTimeMinutes": 30,
+          "facilityTypes": ["BasicRefinery", "AdvancedRefinery"]
+        },
+        {
+          "processId": "OreSmelting",
+          "inputResources": {
+            "CrushedIronOre": 95
+          },
+          "outputResources": {
+            "IronIngot": 80
+          },
+          "byproducts": {
+            "IronSlag": 15
+          },
+          "processingTimeMinutes": 60,
+          "facilityTypes": ["BasicRefinery", "AdvancedRefinery"]
+        }
+      ],
+      "productionLocations": ["OrbusMarket", "StationThetaMarket", "VaraeMarket"],
+      "controllingFactions": ["StratironHeavy", "HelixTerra"],
+      "economicValue": "medium",
+      "storageRequirements": {
+        "inputStorage": 200,
+        "outputStorage": 150
+      }
+    },
+    {
+      "id": "CopperRefinement",
+      "name": "Copper Refinement",
+      "description": "Processing of copper ore into ingots for electronics and components",
+      "steps": [
+        {
+          "processId": "CopperOreCrushing",
+          "inputResources": {
+            "CopperOre": 100
+          },
+          "outputResources": {
+            "CrushedCopperOre": 90
+          },
+          "byproducts": {
+            "StoneDust": 10
+          },
+          "processingTimeMinutes": 30,
+          "facilityTypes": ["BasicRefinery", "AdvancedRefinery"]
+        },
+        {
+          "processId": "CopperSmelting",
+          "inputResources": {
+            "CrushedCopperOre": 90
+          },
+          "outputResources": {
+            "CopperIngot": 75
+          },
+          "byproducts": {
+            "CopperSlag": 15
+          },
+          "processingTimeMinutes": 45,
+          "facilityTypes": ["BasicRefinery", "AdvancedRefinery"]
+        }
+      ],
+      "productionLocations": ["OrbusMarket", "StationThetaMarket", "VaraeMarket"],
+      "controllingFactions": ["StratironHeavy", "HelixTerra"],
+      "economicValue": "medium",
+      "storageRequirements": {
+        "inputStorage": 200,
+        "outputStorage": 150
+      }
+    },
+    {
+      "id": "TitaniumProcessing",
+      "name": "Titanium Alloy Production",
+      "description": "Advanced metallurgy process to create lightweight, high-strength titanium alloys",
+      "steps": [
+        {
+          "processId": "TitaniumPurification",
+          "inputResources": {
+            "TitaniumOre": 100
+          },
+          "outputResources": {
+            "RefinedTitanium": 70
+          },
+          "byproducts": {
+            "TitaniumSlag": 30
+          },
+          "processingTimeMinutes": 90,
+          "facilityTypes": ["AdvancedRefinery"]
+        },
+        {
+          "processId": "AlloyFormation",
+          "inputResources": {
+            "RefinedTitanium": 70,
+            "RareEarthMinerals": 15
+          },
+          "outputResources": {
+            "TitaniumAlloy": 65
+          },
+          "byproducts": {
+            "MetalDust": 20
+          },
+          "processingTimeMinutes": 120,
+          "facilityTypes": ["AlloyLab", "AdvancedRefinery"]
+        }
+      ],
+      "productionLocations": ["StationThetaMarket", "VaraeMarket"],
+      "controllingFactions": ["VoxacoreSystems", "StratironHeavy"],
+      "economicValue": "high",
+      "storageRequirements": {
+        "inputStorage": 250,
+        "outputStorage": 100
+      }
+    },
+    {
+      "id": "StructuralPanelManufacturing",
+      "name": "Structural Panel Manufacturing",
+      "description": "Production of reinforced panels for spacecraft and station construction",
+      "steps": [
+        {
+          "processId": "MetalSheetRolling",
+          "inputResources": {
+            "IronIngot": 50,
+            "TitaniumAlloy": 20
+          },
+          "outputResources": {
+            "MetalSheets": 65
+          },
+          "byproducts": {
+            "MetalScrap": 5
+          },
+          "processingTimeMinutes": 60,
+          "facilityTypes": ["ComponentFactory"]
+        },
+        {
+          "processId": "PanelAssembly",
+          "inputResources": {
+            "MetalSheets": 65,
+            "SyntheticTextiles": 10
+          },
+          "outputResources": {
+            "StructuralPanel": 60
+          },
+          "byproducts": {
+            "ManufacturingWaste": 15
+          },
+          "processingTimeMinutes": 90,
+          "facilityTypes": ["ComponentFactory", "ManufacturingCenter"]
+        }
+      ],
+      "productionLocations": ["VaraeMarket"],
+      "controllingFactions": ["VoxacoreSystems"],
+      "economicValue": "medium",
+      "storageRequirements": {
+        "inputStorage": 150,
+        "outputStorage": 100
+      }
+    },
+    {
+      "id": "FoodProcessing",
+      "name": "Food Concentrate Production",
+      "description": "Conversion of agricultural products into long-lasting, nutritionally complete food concentrates",
+      "steps": [
+        {
+          "processId": "CropHarvesting",
+          "inputResources": {
+            "OrganicCompounds": 100
+          },
+          "outputResources": {
+            "ProcessedCrops": 90
+          },
+          "byproducts": {
+            "OrganicWaste": 10
+          },
+          "processingTimeMinutes": 120,
+          "facilityTypes": ["HydroponicFarm"]
+        },
+        {
+          "processId": "FoodSynthesis",
+          "inputResources": {
+            "ProcessedCrops": 90
+          },
+          "outputResources": {
+            "FoodConcentrate": 85
+          },
+          "byproducts": {
+            "OrganicWaste": 5
+          },
+          "processingTimeMinutes": 60,
+          "facilityTypes": ["FoodProcessor"]
+        }
+      ],
+      "productionLocations": ["VaraeMarket"],
+      "controllingFactions": ["HelixTerra"],
+      "economicValue": "medium",
+      "storageRequirements": {
+        "inputStorage": 200,
+        "outputStorage": 150
+      }
+    },
+    {
+      "id": "MedicalSupplyProduction",
+      "name": "Medical Supply Manufacturing",
+      "description": "Production of essential medical supplies and pharmaceuticals",
+      "steps": [
+        {
+          "processId": "PharmaceuticalSynthesis",
+          "inputResources": {
+            "OrganicCompounds": 50,
+            "SyntheticTextiles": 20
+          },
+          "outputResources": {
+            "PharmaceuticalBase": 65
+          },
+          "byproducts": {
+            "ChemicalWaste": 5
+          },
+          "processingTimeMinutes": 90,
+          "facilityTypes": ["MedicalLab"]
+        },
+        {
+          "processId": "MedicalAssembly",
+          "inputResources": {
+            "PharmaceuticalBase": 65,
+            "SyntheticTextiles": 30
+          },
+          "outputResources": {
+            "MedicalSupplies": 90
+          },
+          "byproducts": {
+            "ManufacturingWaste": 5
+          },
+          "processingTimeMinutes": 60,
+          "facilityTypes": ["MedicalLab", "ManufacturingCenter"]
+        }
+      ],
+      "productionLocations": ["VaraeMarket"],
+      "controllingFactions": ["HelixTerra"],
+      "economicValue": "high",
+      "storageRequirements": {
+        "inputStorage": 120,
+        "outputStorage": 150
+      }
+    },
+    {
+      "id": "QuantumProcessorFabrication",
+      "name": "Quantum Processor Fabrication",
+      "description": "Cutting-edge manufacturing of quantum computing components",
+      "steps": [
+        {
+          "processId": "CrystalRefinement",
+          "inputResources": {
+            "QuantumCrystals": 20,
+            "RareEarthMinerals": 30
+          },
+          "outputResources": {
+            "QuantumSubstrate": 15
+          },
+          "byproducts": {
+            "CrystallineWaste": 35
+          },
+          "processingTimeMinutes": 180,
+          "facilityTypes": ["HighTechFacility"]
+        },
+        {
+          "processId": "ProcessorAssembly",
+          "inputResources": {
+            "QuantumSubstrate": 15,
+            "CopperIngot": 10
+          },
+          "outputResources": {
+            "QuantumProcessor": 10
+          },
+          "byproducts": {
+            "ElectronicWaste": 15
+          },
+          "processingTimeMinutes": 240,
+          "facilityTypes": ["ComputerAssembly", "HighTechFacility"]
+        }
+      ],
+      "productionLocations": ["StationThetaMarket"],
+      "controllingFactions": ["VoxacoreSystems"],
+      "economicValue": "very high",
+      "storageRequirements": {
+        "inputStorage": 100,
+        "outputStorage": 50
+      }
+    },
+    {
+      "id": "FusionCellManufacturing",
+      "name": "Fusion Cell Manufacturing",
+      "description": "Production of advanced power cells using fusion technology",
+      "steps": [
+        {
+          "processId": "IsotopeEnrichment",
+          "inputResources": {
+            "Helium3": 40
+          },
+          "outputResources": {
+            "EnrichedHelium": 35
+          },
+          "byproducts": {
+            "HeliumWaste": 5
+          },
+          "processingTimeMinutes": 120,
+          "facilityTypes": ["IsotopeRefinery"]
+        },
+        {
+          "processId": "CellAssembly",
+          "inputResources": {
+            "EnrichedHelium": 35,
+            "TitaniumAlloy": 15,
+            "CopperIngot": 10
+          },
+          "outputResources": {
+            "FusionCell": 25
+          },
+          "byproducts": {
+            "ManufacturingWaste": 35
+          },
+          "processingTimeMinutes": 150,
+          "facilityTypes": ["HighTechFacility"]
+        }
+      ],
+      "productionLocations": ["StationThetaMarket"],
+      "controllingFactions": ["VoxacoreSystems", "HelixTerra"],
+      "economicValue": "very high",
+      "storageRequirements": {
+        "inputStorage": 100,
+        "outputStorage": 50
+      }
+    },
+    {
+      "id": "NaniteGelSynthesis",
+      "name": "Nanite Gel Synthesis",
+      "description": "Creation of programmable nanomachine gel for advanced repairs and medical applications",
+      "steps": [
+        {
+          "processId": "NanomachineProduction",
+          "inputResources": {
+            "RareEarthMinerals": 30,
+            "QuantumCrystals": 10
+          },
+          "outputResources": {
+            "NanomachineCluster": 25
+          },
+          "byproducts": {
+            "ChemicalWaste": 15
+          },
+          "processingTimeMinutes": 240,
+          "facilityTypes": ["ResearchStation", "HighTechFacility"]
+        },
+        {
+          "processId": "GelSuspension",
+          "inputResources": {
+            "NanomachineCluster": 25,
+            "OrganicCompounds": 40
+          },
+          "outputResources": {
+            "NaniteGel": 20
+          },
+          "byproducts": {
+            "ChemicalWaste": 45
+          },
+          "processingTimeMinutes": 180,
+          "facilityTypes": ["HighTechFacility"]
+        }
+      ],
+      "productionLocations": ["StationThetaMarket"],
+      "controllingFactions": ["VoxacoreSystems", "RedspireVentures"],
+      "economicValue": "very high",
+      "storageRequirements": {
+        "inputStorage": 100,
+        "outputStorage": 50
+      }
+    },
+    {
+      "id": "TextileManufacturing",
+      "name": "Synthetic Textile Manufacturing",
+      "description": "Production of advanced fabrics and textiles for various applications",
+      "steps": [
+        {
+          "processId": "FiberSynthesis",
+          "inputResources": {
+            "OrganicCompounds": 50,
+            "Hydrogen": 20
+          },
+          "outputResources": {
+            "SyntheticFibers": 60
+          },
+          "byproducts": {
+            "ChemicalWaste": 10
+          },
+          "processingTimeMinutes": 60,
+          "facilityTypes": ["ManufacturingCenter"]
+        },
+        {
+          "processId": "TextileWeaving",
+          "inputResources": {
+            "SyntheticFibers": 60
+          },
+          "outputResources": {
+            "SyntheticTextiles": 55
+          },
+          "byproducts": {
+            "FiberWaste": 5
+          },
+          "processingTimeMinutes": 90,
+          "facilityTypes": ["ManufacturingCenter"]
+        }
+      ],
+      "productionLocations": ["VaraeMarket"],
+      "controllingFactions": ["HelixTerra"],
+      "economicValue": "low",
+      "storageRequirements": {
+        "inputStorage": 150,
+        "outputStorage": 100
+      }
+    }
+  ]
+} 

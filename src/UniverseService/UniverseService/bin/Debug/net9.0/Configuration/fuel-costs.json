@@ -1,0 +1,59 @@
+{
+  "shipTypes": {
+    "Fighter": {
+      "singleAxis": 1,
+      "dualAxis": 2,
+      "description": "Fast, agile combat ship with low fuel consumption"
+    },
+    "Freighter": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Standard cargo vessel with moderate fuel efficiency"
+    },
+    "Hauler": {
+      "singleAxis": 3,
+      "dualAxis": 4,
+      "description": "Heavy cargo ship with higher fuel consumption"
+    },
+    "Miner": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Mining vessel with moderate fuel efficiency"
+    },
+    "Heavy": {
+      "singleAxis": 4,
+      "dualAxis": 6,
+      "description": "Heavy-duty ship with high fuel consumption"
+    },
+    "Interceptor": {
+      "singleAxis": 1,
+      "dualAxis": 2,
+      "description": "Ultra-fast combat ship with excellent fuel efficiency"
+    },
+    "Gunship": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Armed vessel with moderate fuel consumption"
+    },
+    "Destroyer": {
+      "singleAxis": 4,
+      "dualAxis": 6,
+      "description": "Large warship with high fuel requirements"
+    },
+    "Explorer": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Long-range exploration vessel with balanced fuel efficiency"
+    },
+    "Transport": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Passenger transport with moderate fuel consumption"
+    },
+    "Default": {
+      "singleAxis": 2,
+      "dualAxis": 3,
+      "description": "Default fuel consumption for unknown ship types"
+    }
+  }
+} 

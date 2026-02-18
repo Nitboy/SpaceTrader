@@ -1,0 +1,93 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = VisualizerService
+build_property.RootNamespace = VisualizerService
+build_property.ProjectDir = E:\ws\SpaceTrader\src\VisualizerService\VisualizerService\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\ws\SpaceTrader\src\VisualizerService\VisualizerService
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/AssetDisplayComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXEFzc2V0RGlzcGxheUNvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/AssetInfoComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXEFzc2V0SW5mb0NvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/DurenSystemCanvasComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXER1cmVuU3lzdGVtQ2FudmFzQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/DurenSystemVisualizerComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXER1cmVuU3lzdGVtVmlzdWFsaXplckNvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/FilterControlsComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXEZpbHRlckNvbnRyb2xzQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/ShipDisplayComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFNoaXBEaXNwbGF5Q29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/ShipInfoComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFNoaXBJbmZvQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/SystemControlsComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFN5c3RlbUNvbnRyb2xzQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/SystemInfoPanelComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFN5c3RlbUluZm9QYW5lbENvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/TimeControlComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFRpbWVDb250cm9sQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/ZoomControlComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXFpvb21Db250cm9sQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Shared/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Shared/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ws/SpaceTrader/src/VisualizerService/VisualizerService/Pages/_Host.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX0hvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

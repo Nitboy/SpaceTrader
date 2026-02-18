@@ -1,0 +1,128 @@
+Next 5 Implementation Steps
+
+1. Create a Data Generator Service - DONE
+   - Implemented a C#/.NET service that generates universe data including celestial bodies, ships, and agents
+   - Created models for CelestialBody, Ship, Agent, and Universe
+   - Implemented KafkaProducer for publishing universe updates
+   - Added UniverseGenerator to create the Duren star system
+   - Added simulation service to update universe state
+   - Can be tested by running the service and verifying Kafka message production
+
+2. Implement Agent Behavior Models - DONE
+   - Created AgentBehaviorService with TraderBehavior and MinerBehavior implementations
+   - Implemented IBehavior interface with MakeDecisionAsync, UpdateAgentStateAsync methods
+   - Added DecisionResult class for representing agent decisions
+   - Created models for Vector2D, Cargo, AgentTask, and AgentStatus
+   - Implemented AgentBehaviorOrchestrator to coordinate agent decisions
+   - Can be tested by running the service and observing agent decision-making
+
+3. Implement Economy Simulation Service - DONE
+   - Created EconomySimulationService to model supply and demand for resources
+   - Implemented dynamic pricing algorithms based on resource scarcity and demand
+   - Added market system with MarketResource and TradeRoute models
+   - Created FuelSystem to handle fuel production and consumption
+   - Implemented ResourceManager, MarketManager, and TradeRouteManager
+   - Added Kafka integration for consuming universe updates and publishing economy updates
+   - Exposed RESTful API endpoints to query economy data
+   - Can be tested by running the service and observing market price fluctuations
+
+4. Develop Combat and Security System
+   - Create combat mechanics for ship-to-ship interactions
+   - Implement security ratings for different regions of space
+   - Add piracy, patrol, and defense behaviors for agents
+   - Create weapons and defense systems for ships
+   - Implement reputation consequences for aggressive actions
+
+5. Build User Interface and Visualization
+   - Develop a web dashboard to display universe state
+   - Create interactive system map with celestial bodies and agents
+   - Implement visual representations of markets and trade routes
+   - Add real-time updates of economy, agent activities, and combat
+   - Create agent behavior monitoring tools
+
+6. Add Advanced Mission System
+   - Design mission generation system with variable difficulty
+   - Implement story-driven mission chains with branching paths
+   - Create mission-specific rewards and consequences
+   - Add faction-based mission availability and reputation effects
+   - Implement procedural mission generation for endless gameplay
+
+7. Create Player Interaction Service
+   - Implement player account management
+   - Add player-controlled ships and agents
+   - Create trade and command interfaces for player interaction
+   - Implement player market transactions and mission acceptance
+   - Add multiplayer features for cooperative and competitive play
+
+# Next 3 Tasks for SpaceTrader Economy Implementation
+
+## 1. Implement Service Cost System for Economy
+
+### Description
+Create a comprehensive service cost system that models the expenses involved in the resource supply chain, including hauling, refining, processing, and storage. This will establish the economic foundation for player and NPC activities.
+
+### Subtasks
+- Create the `ServiceCostManager` class in the `SpaceTrader.Economy.Services` namespace
+- Implement distance-based hauling cost calculations
+- Add volume/weight factors for transport pricing
+- Create refining cost models based on resource type and quality
+- Implement processing cost calculations for manufacturing
+- Add regional price variations based on infrastructure
+- Create faction-specific pricing modifiers (discounts/premiums)
+- Implement bulk discount mechanics for large-scale operations
+- Add test cases to validate cost calculations
+
+### Estimated Time
+2-3 days
+
+### Dependencies
+- Existing `ResourceManager` and market price components
+- Faction and location data from the universe model
+
+## 2. Implement Resource Processing Chain
+
+### Description
+Create a resource processing chain system that models the transformation of raw materials into processed goods through various industrial processes. This will establish the production cycle that drives the economy.
+
+### Subtasks
+- Create the `ProcessingChainManager` class in the `SpaceTrader.Economy.Production` namespace
+- Implement resource refinement processes (ore to metal, etc.)
+- Add manufacturing processes (metals to components)
+- Create advanced manufacturing for high-value goods
+- Implement process efficiency and quality factors
+- Add facility types with different capabilities
+- Create byproduct and waste systems
+- Implement process time calculations
+- Create test cases for processing chains
+
+### Estimated Time
+3-4 days
+
+### Dependencies
+- Existing `ResourceManager` and new `ServiceCostManager`
+- Resource definitions and properties
+
+## 3. Create Kafka Message Infrastructure for Service Communication
+
+### Description
+Implement the messaging infrastructure needed for the economy system to communicate with other services. This will allow the service costs and processing chains to integrate with the simulation and visualization components.
+
+### Subtasks
+- Set up Kafka producer for `service-costs` topic
+- Set up Kafka producer for `processing-facilities` topic
+- Set up Kafka producer for `market-prices` topic
+- Set up Kafka producer for `resource-transfers` topic
+- Implement message serialization/deserialization
+- Create message handlers for each topic
+- Implement retry logic for failed message processing
+- Create integration tests for message flow
+
+### Estimated Time
+3-4 days
+
+### Dependencies
+- Kafka client libraries
+- Service models for economy components
+- Existing manager classes that will publish events
+
+These steps will build upon your existing Data Generator Service, Agent Behavior Service, and Economy Simulation Service to create a more complex, dynamic, and realistic space trading simulation with deeper gameplay elements and better visualization tools.

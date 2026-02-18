@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="eba125eb-27b1-4b8b-a5b9-492f2f8b9fae" name="marti@NIT10 2025-06-12 23:02:43" runUser="NIT10\marti" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-06-12T23:02:43.7598554+02:00" queuing="2025-06-12T23:02:43.7598558+02:00" start="2025-06-12T23:02:43.1881001+02:00" finish="2025-06-12T23:02:47.4235032+02:00" />
+  <TestSettings name="default" id="b8ac5c84-2fb6-4fc9-bcc9-254c38170c89">
+    <Deployment runDeploymentRoot="marti_NIT10_2025-06-12_23_02_43" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ab3fe51d-b749-4c11-9745-c4fbcd3bb390" testId="2852dce0-2431-0ad7-d616-45560deb0009" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemState_Should_Count_CelestialBodies_Correctly" computerName="NIT10" duration="00:00:00.0057685" startTime="2025-06-12T23:02:43.6898104+02:00" endTime="2025-06-12T23:02:43.6898287+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab3fe51d-b749-4c11-9745-c4fbcd3bb390" />
+    <UnitTestResult executionId="4e3aab27-4b77-466e-8be1-d12ae0d8c9fe" testId="176d0c85-d3f2-8031-3015-8aa042f4b1c0" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.Constructor_Should_Initialize_With_Duren_Star" computerName="NIT10" duration="00:00:00.0002798" startTime="2025-06-12T23:02:43.7324603+02:00" endTime="2025-06-12T23:02:43.7324604+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e3aab27-4b77-466e-8be1-d12ae0d8c9fe" />
+    <UnitTestResult executionId="1165d9e3-5a2b-482f-9c4a-6b5f6a4e9cb3" testId="05ec27dd-1530-6594-5304-38e657abc9d1" testName="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/kafka-stats&quot;)" computerName="NIT10" duration="00:00:00.0151812" startTime="2025-06-12T23:02:45.1074185+02:00" endTime="2025-06-12T23:02:45.1074188+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1165d9e3-5a2b-482f-9c4a-6b5f6a4e9cb3">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: OK&#xD;
+Actual:   InternalServerError</Message>
+          <StackTrace>   at VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(String url) in E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\Integration\Api\VisualizerServiceStartupTests.cs:line 33&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3171022b-d306-4432-9cd0-a379fb45d10e" testId="ab45babd-6769-33e0-9515-20cb6220cebc" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.RemoveShip_Should_Remove_Existing_Ship" computerName="NIT10" duration="00:00:00.0001960" startTime="2025-06-12T23:02:43.7324267+02:00" endTime="2025-06-12T23:02:43.7324267+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3171022b-d306-4432-9cd0-a379fb45d10e" />
+    <UnitTestResult executionId="54a1e7ac-c4d2-469a-ad34-97dfc0bd1d74" testId="2f292a87-acd3-22c0-3265-df27ade76956" testName="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/batch-stats&quot;)" computerName="NIT10" duration="00:00:01.3964426" startTime="2025-06-12T23:02:45.0805754+02:00" endTime="2025-06-12T23:02:45.0805760+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="54a1e7ac-c4d2-469a-ad34-97dfc0bd1d74" />
+    <UnitTestResult executionId="185894da-a025-43e7-afee-9b7e8eb12ec0" testId="9d05a110-99aa-c898-6355-bdb55c6bf776" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Should_Create_With_Required_Properties" computerName="NIT10" duration="00:00:00.0003479" startTime="2025-06-12T23:02:43.6931793+02:00" endTime="2025-06-12T23:02:43.6931793+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="185894da-a025-43e7-afee-9b7e8eb12ec0" />
+    <UnitTestResult executionId="08d62cd2-8134-4a54-8f5b-63e3279f2a18" testId="04ed1274-db09-7dc7-9d31-df50aa7f3e0d" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.GridPosition_Should_Create_With_Coordinates" computerName="NIT10" duration="00:00:00.0001081" startTime="2025-06-12T23:02:43.7174133+02:00" endTime="2025-06-12T23:02:43.7174133+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08d62cd2-8134-4a54-8f5b-63e3279f2a18" />
+    <UnitTestResult executionId="d17d1e97-a3e5-4c72-a88d-740c4fc36ce7" testId="1fe875bb-0898-6b95-ef40-a54bceaf6d70" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddStaticAsset_Should_Add_Asset" computerName="NIT10" duration="00:00:00.0002172" startTime="2025-06-12T23:02:43.7289140+02:00" endTime="2025-06-12T23:02:43.7289141+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d17d1e97-a3e5-4c72-a88d-740c4fc36ce7" />
+    <UnitTestResult executionId="827f4934-7346-436f-acbf-888c0bc29dbf" testId="cae76781-853b-2856-43e0-9016e1d835ed" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.ShipMoved_Event_Should_Fire_When_Ship_Updated" computerName="NIT10" duration="00:00:00.0002866" startTime="2025-06-12T23:02:43.7323898+02:00" endTime="2025-06-12T23:02:43.7323899+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="827f4934-7346-436f-acbf-888c0bc29dbf" />
+    <UnitTestResult executionId="945c81c3-9c8b-40d0-9f63-9fdd1b68bbf4" testId="94f76245-9ab0-bb9f-7472-3daa9be1bec7" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetCelestialBodyCount_Should_Return_Correct_Count" computerName="NIT10" duration="00:00:00.0473586" startTime="2025-06-12T23:02:43.7268639+02:00" endTime="2025-06-12T23:02:43.7268643+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="945c81c3-9c8b-40d0-9f63-9fdd1b68bbf4" />
+    <UnitTestResult executionId="e7a95db5-f4fd-4e37-9783-472e7a949f28" testId="1ae7f2d5-21da-310a-243d-ce66941bfba3" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddOrUpdateShip_Should_Update_Existing_Ship" computerName="NIT10" duration="00:00:00.0002805" startTime="2025-06-12T23:02:43.7286029+02:00" endTime="2025-06-12T23:02:43.7286030+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7a95db5-f4fd-4e37-9783-472e7a949f28" />
+    <UnitTestResult executionId="a05c4c78-f16b-4cd8-8bd6-d5adea548133" testId="ea8b5f7f-f7e5-4eb8-17df-2fddd24800e4" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemState_Should_Calculate_TotalAssets_Correctly" computerName="NIT10" duration="00:00:00.0003180" startTime="2025-06-12T23:02:43.6943449+02:00" endTime="2025-06-12T23:02:43.6943450+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a05c4c78-f16b-4cd8-8bd6-d5adea548133" />
+    <UnitTestResult executionId="468f50f9-eaa6-4231-9a1b-d3089c36a6c1" testId="fb8a199a-0d91-af83-ecf3-2fb82370f06b" testName="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/hub-stats&quot;)" computerName="NIT10" duration="00:00:00.0063458" startTime="2025-06-12T23:02:45.1235094+02:00" endTime="2025-06-12T23:02:45.1235099+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="468f50f9-eaa6-4231-9a1b-d3089c36a6c1" />
+    <UnitTestResult executionId="4ff8173a-d01f-4702-87aa-87fe11e66e30" testId="d4ae8ccb-4d78-7003-30f0-2b6a9400cc46" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AssetAdded_Event_Should_Fire_When_Asset_Added" computerName="NIT10" duration="00:00:00.0003310" startTime="2025-06-12T23:02:43.7282744+02:00" endTime="2025-06-12T23:02:43.7282745+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ff8173a-d01f-4702-87aa-87fe11e66e30" />
+    <UnitTestResult executionId="83b4fb29-505d-4b4a-86f4-b026acf9b043" testId="427e203c-71af-7b44-8328-75111686aec5" testName="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/status&quot;)" computerName="NIT10" duration="00:00:00.0051893" startTime="2025-06-12T23:02:45.1291650+02:00" endTime="2025-06-12T23:02:45.1291655+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="83b4fb29-505d-4b4a-86f4-b026acf9b043" />
+    <UnitTestResult executionId="375c3872-addb-44e5-80ee-6431dd119212" testId="ece82815-c55f-d964-d99f-4a9ffee01bac" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Should_Allow_Null_OwnerId" computerName="NIT10" duration="00:00:00.0001622" startTime="2025-06-12T23:02:43.6939822+02:00" endTime="2025-06-12T23:02:43.6939823+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="375c3872-addb-44e5-80ee-6431dd119212" />
+    <UnitTestResult executionId="4c628f70-3d36-4e31-963c-d5ddbf1dafe0" testId="ed656aad-8741-3418-243c-533f268fe821" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.UpdateShipPosition_Should_Not_Update_Unknown_Ship" computerName="NIT10" duration="00:00:00.0001109" startTime="2025-06-12T23:02:43.7343682+02:00" endTime="2025-06-12T23:02:43.7343682+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c628f70-3d36-4e31-963c-d5ddbf1dafe0" />
+    <UnitTestResult executionId="ae79b441-ad1e-4985-8a07-edb9461535f9" testId="8397d233-a891-4f14-758e-85f36b65b5f7" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetCurrentState_Should_Return_Updated_State" computerName="NIT10" duration="00:00:00.0018559" startTime="2025-06-12T23:02:43.7309293+02:00" endTime="2025-06-12T23:02:43.7309293+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ae79b441-ad1e-4985-8a07-edb9461535f9" />
+    <UnitTestResult executionId="ed7d0672-b80b-4587-9c4f-de4877c76d72" testId="ce81ecc0-6d27-792e-a47a-0dcb72e363da" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddOrUpdateShip_Should_Add_New_Ship" computerName="NIT10" duration="00:00:00.0001358" startTime="2025-06-12T23:02:43.7290583+02:00" endTime="2025-06-12T23:02:43.7290584+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ed7d0672-b80b-4587-9c4f-de4877c76d72" />
+    <UnitTestResult executionId="96d9af31-10f2-4222-99c7-241d090d4855" testId="62f7726c-1176-45ec-5ad0-013568655995" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemAsset_Should_Create_With_Required_Properties" computerName="NIT10" duration="00:00:00.0002771" startTime="2025-06-12T23:02:43.6935041+02:00" endTime="2025-06-12T23:02:43.6935041+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="96d9af31-10f2-4222-99c7-241d090d4855" />
+    <UnitTestResult executionId="b62f311f-6ad6-49b1-a542-722bb97b1ca0" testId="b32df351-2829-334e-20c3-1c8befc84391" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Records_Should_Support_With_Expressions" computerName="NIT10" duration="00:00:00.0032947" startTime="2025-06-12T23:02:43.6927819+02:00" endTime="2025-06-12T23:02:43.6927819+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b62f311f-6ad6-49b1-a542-722bb97b1ca0" />
+    <UnitTestResult executionId="c5ce0ff7-fef4-4959-9f7c-a78cded27202" testId="29b18625-bd0c-c4ba-66c4-01ede29e08d2" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.UpdateShipPosition_Should_Update_Existing_Ship_Position" computerName="NIT10" duration="00:00:00.0021241" startTime="2025-06-12T23:02:43.7342144+02:00" endTime="2025-06-12T23:02:43.7342146+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c5ce0ff7-fef4-4959-9f7c-a78cded27202" />
+    <UnitTestResult executionId="d0fa770a-5af8-4bf3-a66f-bbc428d35892" testId="94b54c9d-2a1c-9018-3354-f36e3aa0eed1" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetShipCount_Should_Return_Correct_Count" computerName="NIT10" duration="00:00:00.0009784" startTime="2025-06-12T23:02:43.7278933+02:00" endTime="2025-06-12T23:02:43.7278934+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0fa770a-5af8-4bf3-a66f-bbc428d35892" />
+    <UnitTestResult executionId="667a5796-2b50-4c6a-9f57-9ff9122123da" testId="85f2a0c9-ab5a-43c4-bbb1-fd849d3eb5b2" testName="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemAsset_Records_Should_Support_With_Expressions" computerName="NIT10" duration="00:00:00.0002625" startTime="2025-06-12T23:02:43.6938224+02:00" endTime="2025-06-12T23:02:43.6938225+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="667a5796-2b50-4c6a-9f57-9ff9122123da" />
+    <UnitTestResult executionId="062e8c11-5496-411e-975c-837807b776de" testId="b70c89ac-b184-dfd2-d207-54d694aee640" testName="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetTotalAssetCount_Should_Return_Correct_Count" computerName="NIT10" duration="00:00:00.0002044" startTime="2025-06-12T23:02:43.7311717+02:00" endTime="2025-06-12T23:02:43.7311718+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="062e8c11-5496-411e-975c-837807b776de" />
+    <UnitTestResult executionId="845d8ca0-d192-4aa6-a80b-86bc863f8e2d" testId="163031d0-08f6-481f-40cb-71747a18d507" testName="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/data&quot;)" computerName="NIT10" duration="00:00:00.0133707" startTime="2025-06-12T23:02:45.1167716+02:00" endTime="2025-06-12T23:02:45.1167721+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="845d8ca0-d192-4aa6-a80b-86bc863f8e2d" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/status&quot;)" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="427e203c-71af-7b44-8328-75111686aec5">
+      <Execution id="83b4fb29-505d-4b4a-86f4-b026acf9b043" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests" name="Endpoints_ReturnSuccess" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.UpdateShipPosition_Should_Update_Existing_Ship_Position" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="29b18625-bd0c-c4ba-66c4-01ede29e08d2">
+      <Execution id="c5ce0ff7-fef4-4959-9f7c-a78cded27202" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="UpdateShipPosition_Should_Update_Existing_Ship_Position" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemState_Should_Count_CelestialBodies_Correctly" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="2852dce0-2431-0ad7-d616-45560deb0009">
+      <Execution id="ab3fe51d-b749-4c11-9745-c4fbcd3bb390" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="DurenSystemState_Should_Count_CelestialBodies_Correctly" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemAsset_Should_Create_With_Required_Properties" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="62f7726c-1176-45ec-5ad0-013568655995">
+      <Execution id="96d9af31-10f2-4222-99c7-241d090d4855" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="DurenSystemAsset_Should_Create_With_Required_Properties" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetShipCount_Should_Return_Correct_Count" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="94b54c9d-2a1c-9018-3354-f36e3aa0eed1">
+      <Execution id="d0fa770a-5af8-4bf3-a66f-bbc428d35892" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="GetShipCount_Should_Return_Correct_Count" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.UpdateShipPosition_Should_Not_Update_Unknown_Ship" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="ed656aad-8741-3418-243c-533f268fe821">
+      <Execution id="4c628f70-3d36-4e31-963c-d5ddbf1dafe0" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="UpdateShipPosition_Should_Not_Update_Unknown_Ship" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddOrUpdateShip_Should_Update_Existing_Ship" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="1ae7f2d5-21da-310a-243d-ce66941bfba3">
+      <Execution id="e7a95db5-f4fd-4e37-9783-472e7a949f28" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="AddOrUpdateShip_Should_Update_Existing_Ship" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/kafka-stats&quot;)" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="05ec27dd-1530-6594-5304-38e657abc9d1">
+      <Execution id="1165d9e3-5a2b-482f-9c4a-6b5f6a4e9cb3" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests" name="Endpoints_ReturnSuccess" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/data&quot;)" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="163031d0-08f6-481f-40cb-71747a18d507">
+      <Execution id="845d8ca0-d192-4aa6-a80b-86bc863f8e2d" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests" name="Endpoints_ReturnSuccess" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemState_Should_Calculate_TotalAssets_Correctly" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="ea8b5f7f-f7e5-4eb8-17df-2fddd24800e4">
+      <Execution id="a05c4c78-f16b-4cd8-8bd6-d5adea548133" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="DurenSystemState_Should_Calculate_TotalAssets_Correctly" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.RemoveShip_Should_Remove_Existing_Ship" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="ab45babd-6769-33e0-9515-20cb6220cebc">
+      <Execution id="3171022b-d306-4432-9cd0-a379fb45d10e" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="RemoveShip_Should_Remove_Existing_Ship" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddOrUpdateShip_Should_Add_New_Ship" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="ce81ecc0-6d27-792e-a47a-0dcb72e363da">
+      <Execution id="ed7d0672-b80b-4587-9c4f-de4877c76d72" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="AddOrUpdateShip_Should_Add_New_Ship" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/batch-stats&quot;)" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="2f292a87-acd3-22c0-3265-df27ade76956">
+      <Execution id="54a1e7ac-c4d2-469a-ad34-97dfc0bd1d74" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests" name="Endpoints_ReturnSuccess" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.Constructor_Should_Initialize_With_Duren_Star" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="176d0c85-d3f2-8031-3015-8aa042f4b1c0">
+      <Execution id="4e3aab27-4b77-466e-8be1-d12ae0d8c9fe" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="Constructor_Should_Initialize_With_Duren_Star" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetCelestialBodyCount_Should_Return_Correct_Count" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="94f76245-9ab0-bb9f-7472-3daa9be1bec7">
+      <Execution id="945c81c3-9c8b-40d0-9f63-9fdd1b68bbf4" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="GetCelestialBodyCount_Should_Return_Correct_Count" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetCurrentState_Should_Return_Updated_State" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="8397d233-a891-4f14-758e-85f36b65b5f7">
+      <Execution id="ae79b441-ad1e-4985-8a07-edb9461535f9" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="GetCurrentState_Should_Return_Updated_State" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: &quot;/api/duren-system/hub-stats&quot;)" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="fb8a199a-0d91-af83-ecf3-2fb82370f06b">
+      <Execution id="468f50f9-eaa6-4231-9a1b-d3089c36a6c1" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests" name="Endpoints_ReturnSuccess" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.GetTotalAssetCount_Should_Return_Correct_Count" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="b70c89ac-b184-dfd2-d207-54d694aee640">
+      <Execution id="062e8c11-5496-411e-975c-837807b776de" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="GetTotalAssetCount_Should_Return_Correct_Count" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AddStaticAsset_Should_Add_Asset" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="1fe875bb-0898-6b95-ef40-a54bceaf6d70">
+      <Execution id="d17d1e97-a3e5-4c72-a88d-740c4fc36ce7" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="AddStaticAsset_Should_Add_Asset" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.ShipMoved_Event_Should_Fire_When_Ship_Updated" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="cae76781-853b-2856-43e0-9016e1d835ed">
+      <Execution id="827f4934-7346-436f-acbf-888c0bc29dbf" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="ShipMoved_Event_Should_Fire_When_Ship_Updated" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.GridPosition_Should_Create_With_Coordinates" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="04ed1274-db09-7dc7-9d31-df50aa7f3e0d">
+      <Execution id="08d62cd2-8134-4a54-8f5b-63e3279f2a18" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="GridPosition_Should_Create_With_Coordinates" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Should_Create_With_Required_Properties" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="9d05a110-99aa-c898-6355-bdb55c6bf776">
+      <Execution id="185894da-a025-43e7-afee-9b7e8eb12ec0" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="Ship_Should_Create_With_Required_Properties" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.DurenSystemAsset_Records_Should_Support_With_Expressions" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="85f2a0c9-ab5a-43c4-bbb1-fd849d3eb5b2">
+      <Execution id="667a5796-2b50-4c6a-9f57-9ff9122123da" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="DurenSystemAsset_Records_Should_Support_With_Expressions" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Records_Should_Support_With_Expressions" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="b32df351-2829-334e-20c3-1c8befc84391">
+      <Execution id="b62f311f-6ad6-49b1-a542-722bb97b1ca0" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="Ship_Records_Should_Support_With_Expressions" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests.Ship_Should_Allow_Null_OwnerId" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="ece82815-c55f-d964-d99f-4a9ffee01bac">
+      <Execution id="375c3872-addb-44e5-80ee-6431dd119212" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Models.DurenSystemModelsTests" name="Ship_Should_Allow_Null_OwnerId" />
+    </UnitTest>
+    <UnitTest name="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests.AssetAdded_Event_Should_Fire_When_Asset_Added" storage="e:\ws\spacetrader\src\visualizerservice\visualizerservice.tests\bin\debug\net9.0\visualizerservice.tests.dll" id="d4ae8ccb-4d78-7003-30f0-2b6a9400cc46">
+      <Execution id="4ff8173a-d01f-4702-87aa-87fe11e66e30" />
+      <TestMethod codeBase="E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\bin\Debug\net9.0\VisualizerService.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="VisualizerService.Tests.Unit.Services.DurenSystemDataServiceTests" name="AssetAdded_Event_Should_Fire_When_Asset_Added" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="2852dce0-2431-0ad7-d616-45560deb0009" executionId="ab3fe51d-b749-4c11-9745-c4fbcd3bb390" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="176d0c85-d3f2-8031-3015-8aa042f4b1c0" executionId="4e3aab27-4b77-466e-8be1-d12ae0d8c9fe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="05ec27dd-1530-6594-5304-38e657abc9d1" executionId="1165d9e3-5a2b-482f-9c4a-6b5f6a4e9cb3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ab45babd-6769-33e0-9515-20cb6220cebc" executionId="3171022b-d306-4432-9cd0-a379fb45d10e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2f292a87-acd3-22c0-3265-df27ade76956" executionId="54a1e7ac-c4d2-469a-ad34-97dfc0bd1d74" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d05a110-99aa-c898-6355-bdb55c6bf776" executionId="185894da-a025-43e7-afee-9b7e8eb12ec0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="04ed1274-db09-7dc7-9d31-df50aa7f3e0d" executionId="08d62cd2-8134-4a54-8f5b-63e3279f2a18" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1fe875bb-0898-6b95-ef40-a54bceaf6d70" executionId="d17d1e97-a3e5-4c72-a88d-740c4fc36ce7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cae76781-853b-2856-43e0-9016e1d835ed" executionId="827f4934-7346-436f-acbf-888c0bc29dbf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="94f76245-9ab0-bb9f-7472-3daa9be1bec7" executionId="945c81c3-9c8b-40d0-9f63-9fdd1b68bbf4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ae7f2d5-21da-310a-243d-ce66941bfba3" executionId="e7a95db5-f4fd-4e37-9783-472e7a949f28" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ea8b5f7f-f7e5-4eb8-17df-2fddd24800e4" executionId="a05c4c78-f16b-4cd8-8bd6-d5adea548133" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb8a199a-0d91-af83-ecf3-2fb82370f06b" executionId="468f50f9-eaa6-4231-9a1b-d3089c36a6c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4ae8ccb-4d78-7003-30f0-2b6a9400cc46" executionId="4ff8173a-d01f-4702-87aa-87fe11e66e30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="427e203c-71af-7b44-8328-75111686aec5" executionId="83b4fb29-505d-4b4a-86f4-b026acf9b043" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ece82815-c55f-d964-d99f-4a9ffee01bac" executionId="375c3872-addb-44e5-80ee-6431dd119212" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed656aad-8741-3418-243c-533f268fe821" executionId="4c628f70-3d36-4e31-963c-d5ddbf1dafe0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8397d233-a891-4f14-758e-85f36b65b5f7" executionId="ae79b441-ad1e-4985-8a07-edb9461535f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce81ecc0-6d27-792e-a47a-0dcb72e363da" executionId="ed7d0672-b80b-4587-9c4f-de4877c76d72" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62f7726c-1176-45ec-5ad0-013568655995" executionId="96d9af31-10f2-4222-99c7-241d090d4855" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b32df351-2829-334e-20c3-1c8befc84391" executionId="b62f311f-6ad6-49b1-a542-722bb97b1ca0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29b18625-bd0c-c4ba-66c4-01ede29e08d2" executionId="c5ce0ff7-fef4-4959-9f7c-a78cded27202" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="94b54c9d-2a1c-9018-3354-f36e3aa0eed1" executionId="d0fa770a-5af8-4bf3-a66f-bbc428d35892" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="85f2a0c9-ab5a-43c4-bbb1-fd849d3eb5b2" executionId="667a5796-2b50-4c6a-9f57-9ff9122123da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b70c89ac-b184-dfd2-d207-54d694aee640" executionId="062e8c11-5496-411e-975c-837807b776de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="163031d0-08f6-481f-40cb-71747a18d507" executionId="845d8ca0-d192-4aa6-a80b-86bc863f8e2d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="26" executed="26" passed="25" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.6)&#xD;
+[xUnit.net 00:00:00.06]   Discovering: VisualizerService.Tests&#xD;
+[xUnit.net 00:00:00.11]   Discovered:  VisualizerService.Tests&#xD;
+[xUnit.net 00:00:00.11]   Starting:    VisualizerService.Tests&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\marti\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+?? Space Trader Blazor Visualizer Service&#xD;
+==========================================&#xD;
+?? Web Interface: http://localhost:5000&#xD;
+?? Kafka Servers: localhost:9092&#xD;
+?? Consumer Group: visualizer-service&#xD;
+info: VisualizerService.Services.BatchUpdateService[0]&#xD;
+      BatchUpdateService started with 250ms interval, max batch size 100&#xD;
+info: VisualizerService.Services.DurenSystemDataService[0]&#xD;
+      Initialized Duren System with default assets&#xD;
+info: VisualizerService.Services.KafkaConsumerBackgroundService[0]&#xD;
+      Kafka consumer started, subscribed to topics: space-trader-position-updates, space-trader-agent-updates, simulation-ticks, space-trader-market-updates, time-control-events&#xD;
+fail: VisualizerService.Services.KafkaConsumerBackgroundService[0]&#xD;
+      Kafka consume error: Subscribed topic not available: time-control-events: Broker: Unknown topic or partition&#xD;
+      Confluent.Kafka.ConsumeException: Subscribed topic not available: time-control-events: Broker: Unknown topic or partition&#xD;
+         at Confluent.Kafka.Consumer`2.Consume(Int32 millisecondsTimeout)&#xD;
+         at Confluent.Kafka.Consumer`2.Consume(CancellationToken cancellationToken)&#xD;
+         at VisualizerService.Services.KafkaConsumerBackgroundService.ExecuteAsync(CancellationToken stoppingToken) in E:\ws\SpaceTrader\src\VisualizerService\VisualizerService\Services\KafkaConsumerBackgroundService.cs:line 83&#xD;
+info: Microsoft.Hosting.Lifetime[14]&#xD;
+      Now listening on: http://localhost:5000&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/duren-system/batch-stats - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/duren-system/batch-stats'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'BatchUpdateStatistics' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/duren-system/batch-stats'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/duren-system/batch-stats - 200 - application/json;+charset=utf-8 44.8229ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/duren-system/kafka-stats - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/duren-system/kafka-stats'&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/duren-system/kafka-stats'&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: No service for type 'VisualizerService.Services.KafkaConsumerBackgroundService' has been registered.&#xD;
+         at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)&#xD;
+         at lambda_method210(Closure, Object, HttpContext)&#xD;
+         at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)&#xD;
+         at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/duren-system/kafka-stats - 500 - text/plain;+charset=utf-8 10.2376ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/duren-system/data - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/duren-system/data'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+[xUnit.net 00:00:01.57]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:01.57]       Expected: OK&#xD;
+[xUnit.net 00:00:01.57]       Actual:   InternalServerError&#xD;
+[xUnit.net 00:00:01.57]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.57]         E:\ws\SpaceTrader\src\VisualizerService\VisualizerService.Tests\Integration\Api\VisualizerServiceStartupTests.cs(33,0): at VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(String url)&#xD;
+[xUnit.net 00:00:01.57]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'DurenSystemState' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/duren-system/data'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/duren-system/data - 200 - application/json;+charset=utf-8 12.1633ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/duren-system/hub-stats - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/duren-system/hub-stats'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type '&lt;&gt;f__AnonymousType3`3' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/duren-system/hub-stats'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/duren-system/hub-stats - 200 - application/json;+charset=utf-8 5.0265ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/duren-system/status - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/duren-system/status'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type '&lt;&gt;f__AnonymousType2`4' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/duren-system/status'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/duren-system/status - 200 - application/json;+charset=utf-8 3.9783ms&#xD;
+fail: VisualizerService.Services.KafkaConsumerBackgroundService[0]&#xD;
+      Fatal error in Kafka consumer&#xD;
+      System.Threading.Tasks.TaskCanceledException: A task was canceled.&#xD;
+         at VisualizerService.Services.KafkaConsumerBackgroundService.ExecuteAsync(CancellationToken stoppingToken) in E:\ws\SpaceTrader\src\VisualizerService\VisualizerService\Services\KafkaConsumerBackgroundService.cs:line 99&#xD;
+info: VisualizerService.Services.KafkaConsumerBackgroundService[0]&#xD;
+      Kafka consumer closed&#xD;
+info: VisualizerService.Services.BatchUpdateService[0]&#xD;
+      BatchUpdateService disposed. Final stats: 0 batches, 0 updates, 0 retries, 0 compressed batches&#xD;
+[xUnit.net 00:00:03.83]   Finished:    VisualizerService.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="NIT10" outcome="Error" timestamp="2025-06-12T23:02:45.1054283+02:00">
+        <Text>[xUnit.net 00:00:01.56]     VisualizerService.Tests.Integration.Api.VisualizerServiceStartupTests.Endpoints_ReturnSuccess(url: "/api/duren-system/kafka-stats") [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

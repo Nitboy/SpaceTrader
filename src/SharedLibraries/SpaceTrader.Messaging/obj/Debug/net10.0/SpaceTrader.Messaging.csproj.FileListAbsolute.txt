@@ -1,0 +1,17 @@
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Messaging.deps.json
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Messaging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Messaging.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Messaging.xml
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Common.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\bin\Debug\net10.0\SpaceTrader.Common.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.csproj.AssemblyReference.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.AssemblyInfoInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.AssemblyInfo.cs
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.csproj.CoreCompileInputs.cache
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTra.5290A1FF.Up2Date
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\refint\SpaceTrader.Messaging.dll
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.xml
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\SpaceTrader.Messaging.pdb
+E:\ws\SpaceTrader\src\SharedLibraries\SpaceTrader.Messaging\obj\Debug\net10.0\ref\SpaceTrader.Messaging.dll

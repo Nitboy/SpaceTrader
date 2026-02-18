@@ -1,0 +1,887 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SpaceTrader.Messaging</name>
+    </assembly>
+    <members>
+        <member name="T:SpaceTrader.Messaging.Consumers.MessageConsumer">
+            <summary>
+            Standardized Kafka message consumer for SpaceTrader services.
+            Handles grid coordinate deserialization and provides type-safe message handling.
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.StartAsync(System.Collections.Generic.IEnumerable{System.String})">
+            <summary>
+            Subscribes to topics and starts consuming messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnPositionUpdate(System.Func{SpaceTrader.Messaging.Messages.PositionUpdateMessage,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a handler for position update messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnAgentUpdate(System.Func{SpaceTrader.Messaging.Messages.AgentUpdateMessage,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a handler for agent update messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnSimulationTick(System.Func{SpaceTrader.Messaging.Messages.SimulationTickMessage,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a handler for simulation tick messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnTimeControl(System.Func{SpaceTrader.Messaging.Messages.TimeControlMessage,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a handler for time control messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnMessage``1(System.String,System.Func{``0,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a generic message handler for a specific topic
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.OnRawMessage(System.String,System.Func{System.String,System.String,System.String,System.Threading.Tasks.Task})">
+            <summary>
+            Registers a raw message handler that receives topic, key, and value
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.StopAsync">
+            <summary>
+            Stops consuming messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Consumers.MessageConsumer.GetStatistics">
+            <summary>
+            Gets statistics about message consumption
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Consumers.IMessageConsumer">
+            <summary>
+            Interface for SpaceTrader message consumer
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Consumers.ConsumerStatistics">
+            <summary>
+            Statistics about message consumer state
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.AgentUpdateMessage">
+            <summary>
+            Agent update message published by AgentBehaviorService when agent state or decisions change.
+            Includes grid-based position data for the new movement system.
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.AgentId">
+            <summary>
+            Unique identifier for the agent
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.AgentName">
+            <summary>
+            Agent display name
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Timestamp">
+            <summary>
+            Timestamp when this update was generated (Unix milliseconds)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.UpdateType">
+            <summary>
+            Type of update (Decision, StateChange, LocationUpdate, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.GridPosition">
+            <summary>
+            Agent's current grid position
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Location">
+            <summary>
+            Agent's current location name (Duren Star, Orbus Vicinity, Duren's Belt, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.ShipInfo">
+            <summary>
+            Agent's current ship information
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.MissionInfo">
+            <summary>
+            Agent's current mission information
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Decision">
+            <summary>
+            Agent decision details (if this is a decision update)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Faction">
+            <summary>
+            Agent's faction affiliation
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Credits">
+            <summary>
+            Agent's current credits/funds
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentUpdateMessage.Context">
+            <summary>
+            Additional context data
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.AgentShipInfo">
+            <summary>
+            Agent ship information for updates
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.ShipId">
+            <summary>
+            Ship unique identifier
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.ShipName">
+            <summary>
+            Ship name
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.ShipType">
+            <summary>
+            Ship type (Fighter, Freighter, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.Fuel">
+            <summary>
+            Current fuel level
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.GridPosition">
+            <summary>
+            Current grid position of the ship
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.GridVelocity">
+            <summary>
+            Current grid velocity of the ship
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.Target">
+            <summary>
+            Movement target (if any)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentShipInfo.Status">
+            <summary>
+            Ship status (Active, Docked, OutOfFuel, etc.)
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.AgentMissionInfo">
+            <summary>
+            Agent mission information
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.MissionId">
+            <summary>
+            Mission unique identifier
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.MissionType">
+            <summary>
+            Mission type (Trade, Exploration, Combat, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.Status">
+            <summary>
+            Mission status (Active, Completed, Failed, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.TargetLocation">
+            <summary>
+            Mission target location (grid coordinates)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.TargetLocationName">
+            <summary>
+            Mission target location name
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.Progress">
+            <summary>
+            Mission progress (0.0 to 1.0)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentMissionInfo.EstimatedCompletion">
+            <summary>
+            Estimated mission completion time
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.AgentDecision">
+            <summary>
+            Agent decision information
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.DecisionType">
+            <summary>
+            Decision type (Move, Trade, Explore, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.Description">
+            <summary>
+            Decision description
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.Confidence">
+            <summary>
+            AI confidence in this decision (0.0 to 1.0)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.Reasoning">
+            <summary>
+            Reasoning behind the decision
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.Target">
+            <summary>
+            Target of the decision (grid coordinates for movement decisions)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.ExpectedOutcome">
+            <summary>
+            Expected outcome or result
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.AgentDecision.Parameters">
+            <summary>
+            Decision parameters and context
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.PositionUpdateMessage">
+            <summary>
+            Position update message published by UniverseService when ship or asset positions change.
+            Supports both legacy Vector2D coordinates and new grid-based coordinates for smooth transition.
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Id">
+            <summary>
+            Unique identifier for the asset
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Name">
+            <summary>
+            Display name of the asset
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Type">
+            <summary>
+            Type of asset (Ship, Planet, Station, Asteroid, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Timestamp">
+            <summary>
+            Timestamp when this update was generated (Unix milliseconds)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.SimulationTick">
+            <summary>
+            Simulation tick number when this update occurred
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.SimulationTime">
+            <summary>
+            Simulation time when this update occurred
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.GridPosition">
+            <summary>
+            Grid-based position (new movement system)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.GridVelocity">
+            <summary>
+            Grid-based velocity (new movement system)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Position">
+            <summary>
+            Legacy Vector2D position for backwards compatibility
+            Will be deprecated in future versions
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Velocity">
+            <summary>
+            Legacy Vector2D velocity for backwards compatibility
+            Will be deprecated in future versions
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.ShipInfo">
+            <summary>
+            Ship-specific information (only present for ship assets)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.PositionUpdateMessage.Metadata">
+            <summary>
+            Additional metadata about the asset
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.ShipInfo">
+            <summary>
+            Ship-specific information included in position updates
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.ShipType">
+            <summary>
+            Type of ship (Fighter, Freighter, Hauler, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Fuel">
+            <summary>
+            Current fuel level
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.MaxFuel">
+            <summary>
+            Maximum fuel capacity
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.MovementMode">
+            <summary>
+            Current movement mode (Autopilot, Manual, Drifting, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Destination">
+            <summary>
+            Target destination (if on autopilot)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Owner">
+            <summary>
+            Ship owner/captain name
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Faction">
+            <summary>
+            Faction affiliation
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Status">
+            <summary>
+            Current ship status (Active, Docked, OutOfFuel, etc.)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.FuelEfficiency">
+            <summary>
+            Fuel efficiency rating for this ship
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ShipInfo.Cargo">
+            <summary>
+            Current cargo manifest (if applicable)
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.CargoItem">
+            <summary>
+            Cargo item information
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.CargoItem.Type">
+            <summary>
+            Type of cargo
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.CargoItem.Quantity">
+            <summary>
+            Quantity of cargo
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.CargoItem.Source">
+            <summary>
+            Source location where cargo was loaded
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.CargoItem.Destination">
+            <summary>
+            Destination for this cargo
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.LegacyPosition">
+            <summary>
+            Legacy position format for backwards compatibility
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.LegacyVelocity">
+            <summary>
+            Legacy velocity format for backwards compatibility
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.SimulationTickMessage">
+            <summary>
+            Simulation tick message published by UniverseService TimeCoordinationService.
+            Provides master clock synchronization across all SpaceTrader services.
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.TickId">
+            <summary>
+            Unique identifier for this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.TickNumber">
+            <summary>
+            Sequential tick number since simulation start
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.SimulationTime">
+            <summary>
+            Simulation time (adjusted for time scale)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.RealTime">
+            <summary>
+            Real-world time when this tick was generated
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.TimeScale">
+            <summary>
+            Current simulation time scale (1.0 = real-time, >1.0 = accelerated)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.DeltaTime">
+            <summary>
+            Delta time for this tick (typically 1.0 second simulation time)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.Performance">
+            <summary>
+            Performance metrics for this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.ScheduledEvents">
+            <summary>
+            Events scheduled to trigger on this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.SimulationTickMessage.Timestamp">
+            <summary>
+            Timestamp when this message was published (Unix milliseconds)
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.TickPerformanceInfo">
+            <summary>
+            Performance information for tick processing
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TickPerformanceInfo.ProcessingLatency">
+            <summary>
+            Time taken to process this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TickPerformanceInfo.DistributionLatency">
+            <summary>
+            Time taken to distribute tick messages
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TickPerformanceInfo.ServiceSyncCount">
+            <summary>
+            Number of services synchronized on this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TickPerformanceInfo.MemoryUsage">
+            <summary>
+            Memory usage during tick processing (bytes)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TickPerformanceInfo.CpuUsage">
+            <summary>
+            CPU usage percentage during tick processing
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.ScheduledEventInfo">
+            <summary>
+            Information about events scheduled for this tick
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.EventId">
+            <summary>
+            Unique identifier for the event
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.TriggerTime">
+            <summary>
+            Time when this event should trigger
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.TargetServices">
+            <summary>
+            Services that should receive this event
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.EventData">
+            <summary>
+            Event data payload
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.EventType">
+            <summary>
+            Event type or category
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.ScheduledEventInfo.Priority">
+            <summary>
+            Priority level for event processing
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.TimeControlMessage">
+            <summary>
+            Time control message published by UniverseService when simulation time controls are used.
+            Notifies all services of time scale changes, pause/resume events, etc.
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.ControlId">
+            <summary>
+            Unique identifier for this control event
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.Action">
+            <summary>
+            Type of control action (start, stop, pause, resume, scale_change)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.RequestedBy">
+            <summary>
+            Service or user that requested this control action
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.Reason">
+            <summary>
+            Reason or description for this control action
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.PreviousTimeScale">
+            <summary>
+            Previous time scale before this change
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.NewTimeScale">
+            <summary>
+            New time scale after this change
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.IsPaused">
+            <summary>
+            Whether simulation is currently paused
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.SimulationTick">
+            <summary>
+            Current simulation tick when this control was applied
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.SimulationTime">
+            <summary>
+            Simulation time when this control was applied
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.RealTime">
+            <summary>
+            Real-world time when this control was applied
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.Timestamp">
+            <summary>
+            Timestamp when this message was published (Unix milliseconds)
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.Parameters">
+            <summary>
+            Additional parameters for the control action
+            </summary>
+        </member>
+        <member name="P:SpaceTrader.Messaging.Messages.TimeControlMessage.Effects">
+            <summary>
+            Expected effects or warnings about this control action
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Messages.TimeControlActions">
+            <summary>
+            Time control action types
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.Start">
+            <summary>
+            Simulation is starting
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.Stop">
+            <summary>
+            Simulation is stopping
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.Pause">
+            <summary>
+            Simulation is being paused
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.Resume">
+            <summary>
+            Simulation is being resumed
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.ScaleChange">
+            <summary>
+            Time scale is being changed
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.EmergencyStop">
+            <summary>
+            Emergency stop requested
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Messages.TimeControlActions.Checkpoint">
+            <summary>
+            Time synchronization checkpoint
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Producers.MessageProducer">
+            <summary>
+            Standardized Kafka message producer for SpaceTrader services.
+            Handles grid coordinate serialization and ensures consistent message formatting.
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishPositionUpdateAsync(SpaceTrader.Messaging.Messages.PositionUpdateMessage,System.String)">
+            <summary>
+            Publishes a position update message with grid coordinate support
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishAgentUpdateAsync(SpaceTrader.Messaging.Messages.AgentUpdateMessage,System.String)">
+            <summary>
+            Publishes an agent update message with grid coordinate support
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishSimulationTickAsync(SpaceTrader.Messaging.Messages.SimulationTickMessage,System.String)">
+            <summary>
+            Publishes a simulation tick message
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishTimeControlAsync(SpaceTrader.Messaging.Messages.TimeControlMessage,System.String)">
+            <summary>
+            Publishes a time control message
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishMessageAsync``1(System.String,``0,System.String)">
+            <summary>
+            Publishes a generic message to the specified topic
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.PublishBatchAsync``1(System.String,System.Collections.Generic.IEnumerable{System.ValueTuple{``0,System.String}})">
+            <summary>
+            Publishes multiple messages in a batch for better performance
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.Flush(System.TimeSpan)">
+            <summary>
+            Flushes any pending messages
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.GetServiceName">
+            <summary>
+            Gets the current service name for message headers
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.IsValidTopic(System.String)">
+            <summary>
+            Validates that a topic name is recognized
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Producers.MessageProducer.GetRelevantTopics">
+            <summary>
+            Gets all topics relevant to the current service
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Producers.IMessageProducer">
+            <summary>
+            Interface for SpaceTrader message producer
+            </summary>
+        </member>
+        <member name="T:SpaceTrader.Messaging.Topics.SpaceTraderTopics">
+            <summary>
+            Centralized definition of all Kafka topics used in the SpaceTrader system.
+            Ensures consistency across all services and prevents topic name conflicts.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.PositionUpdates">
+            <summary>
+            Position updates from UniverseService for ships, planets, and other assets.
+            Contains grid coordinates, velocities, and ship status information.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ShipCommands">
+            <summary>
+            Ship movement commands sent to UniverseService.
+            Includes manual thrust commands and autopilot destination changes.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.NavigationRequests">
+            <summary>
+            Navigation requests and route planning queries.
+            Used for fuel-efficient pathfinding and intercept course calculations.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.UniverseUpdates">
+            <summary>
+            Universe state changes and major events.
+            Includes new ship spawns, asset destruction, region changes.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.CelestialEvents">
+            <summary>
+            Celestial body events and changes.
+            Updates for planets, asteroids, space stations, etc.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.NavigationAlerts">
+            <summary>
+            Navigation alerts and warnings.
+            Collision warnings, fuel shortage alerts, etc.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.SimulationTicks">
+            <summary>
+            Simulation tick messages from UniverseService TimeCoordinationService.
+            Master clock for synchronizing all services.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.TimeControlEvents">
+            <summary>
+            Time control events (pause, resume, time scale changes).
+            Allows debugging and administrative control of simulation time.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.AgentUpdates">
+            <summary>
+            Agent behavior updates and state changes.
+            Published by AgentBehaviorService when agent decisions or status change.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.AgentDecisions">
+            <summary>
+            AI decision events with reasoning and confidence metrics.
+            Detailed information about agent decision-making processes.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.AgentCommands">
+            <summary>
+            Agent commands to ships and other assets.
+            Movement orders, trade instructions, combat commands.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.MissionUpdates">
+            <summary>
+            Mission assignments and updates.
+            Mission creation, progress updates, completion notifications.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.MarketUpdates">
+            <summary>
+            Market price updates and changes.
+            Published by EconomySimulationService when commodity prices change.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.TradeTransactions">
+            <summary>
+            Trade transaction events.
+            Buy/sell orders, transaction completions, trade route updates.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ConvoyOperations">
+            <summary>
+            Convoy and fleet operations.
+            Convoy schedules, cargo manifests, delivery confirmations.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.StorageUpdates">
+            <summary>
+            Storage facility updates.
+            Inventory changes, capacity updates, storage costs.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ProductionUpdates">
+            <summary>
+            Production facility events.
+            Resource production, facility status, output changes.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.EconomicAnalysis">
+            <summary>
+            Economic analysis and forecasting.
+            Market trends, price predictions, trade opportunities.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.VisualizationUpdates">
+            <summary>
+            Visualization update events.
+            Chart updates, dashboard refreshes, visualization state changes.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.MonitoringEvents">
+            <summary>
+            Real-time monitoring events.
+            Performance metrics, health checks, system status.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.Alerts">
+            <summary>
+            Alert and notification messages.
+            System alerts, user notifications, emergency messages.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.DataGeneration">
+            <summary>
+            Data generation requests and completion events.
+            Test data creation, universe seeding, scenario generation.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.TestOrchestration">
+            <summary>
+            Test orchestration and coordination.
+            Cross-service test coordination, scenario execution.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ConfigurationUpdates">
+            <summary>
+            Configuration changes and updates.
+            Dynamic configuration updates across services.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ServiceHealth">
+            <summary>
+            Service health and status updates.
+            Health checks, service registration, status reports.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.AuditTrail">
+            <summary>
+            Audit trail events.
+            Security events, administrative actions, compliance logging.
+            </summary>
+        </member>
+        <member name="F:SpaceTrader.Messaging.Topics.SpaceTraderTopics.ErrorEvents">
+            <summary>
+            Error and exception events.
+            Service errors, exception notifications, failure reports.
+            </summary>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Topics.SpaceTraderTopics.GetAllTopics">
+            <summary>
+            Gets all defined topic names for validation and configuration purposes.
+            </summary>
+            <returns>Array of all topic names</returns>
+        </member>
+        <member name="M:SpaceTrader.Messaging.Topics.SpaceTraderTopics.GetTopicsForService(System.String)">
+            <summary>
+            Gets topics relevant to a specific service.
+            </summary>
+            <param name="serviceName">Name of the service</param>
+            <returns>Array of relevant topic names</returns>
+        </member>
+    </members>
+</doc>

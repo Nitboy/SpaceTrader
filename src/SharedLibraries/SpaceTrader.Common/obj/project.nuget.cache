@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "vjXfvTrQSmo=",
+  "success": true,
+  "projectFilePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Common\\SpaceTrader.Common.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marti\\.nuget\\packages\\system.text.json\\10.0.0\\system.text.json.10.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Text.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Common\\SpaceTrader.Common.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\ws\\SpaceTrader\\src\\SharedLibraries\\SpaceTrader.Common\\SpaceTrader.Common.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

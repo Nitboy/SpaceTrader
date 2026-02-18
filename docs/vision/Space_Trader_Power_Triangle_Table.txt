@@ -1,0 +1,12 @@
+Why They Coexist (and Add Gameplay Depth)
+
+| Element             | Megacorp                                           | Guild                                                  | Government / Faction                                    |
+|---------------------|----------------------------------------------------|--------------------------------------------------------|----------------------------------------------------------|
+| Market Role         | Dominates sectors via infrastructure and ownership | Organizes and protects workers and independents        | Sets laws, enforces rights, grants contracts & charters  |
+| Primary Focus       | Profit and control of supply chains                | Ethical standards, labor rights, tradition             | Stability, security, system-wide development             |
+| Player Relationship | Employer, sponsor, rival                           | Member, certified agent, union ally                    | Citizen, military, contractor, political agent           |
+| Conflict Source     | Monopolies, exploitation, black ops                | Strikes, resistance to exploitation, guild law         | Territorial expansion, tax enforcement, faction rivalries|
+| Mission Types       | High-stakes trade, sabotage, monopoly control      | Certified deliveries, rescue ops, skill-based tasks    | Official supply lines, diplomacy, border conflicts       |
+| World Impact        | Owns stations, factories, fleets                   | Regulates profession access, supports small players    | Controls system rules, issues mining rights & enforcement|
+| Power Base          | Capital, private fleets, black budgets             | Reputation, influence, unity                           | Legitimacy, taxes, fleets, judiciary                     |
+| Flexibility         | Operates in both legal and illegal space           | Mostly legal, semi-political                           | Legally bound, slow to act, but system-spanning reach    |

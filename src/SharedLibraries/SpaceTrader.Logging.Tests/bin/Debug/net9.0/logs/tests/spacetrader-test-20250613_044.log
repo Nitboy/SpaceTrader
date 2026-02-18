@@ -1,0 +1,4 @@
+2025-06-13 11:52:29.399 +02:00 [INF] [CONVOY] convoy-001 | Operation: delivery | Route: Duren -> Belt Station | Duration: "02:30:00" | Success: true | Metrics: {
+  "cargo_delivered": 500,
+  "fuel_efficiency": 0.85
+}

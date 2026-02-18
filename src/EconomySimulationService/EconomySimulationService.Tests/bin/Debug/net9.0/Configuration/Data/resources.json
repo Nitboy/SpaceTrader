@@ -1,0 +1,498 @@
+{
+  "categories": [
+    {
+      "id": "CommonMinerals",
+      "name": "Common Minerals",
+      "description": "Widely available minerals found throughout the Duren system",
+      "storageFactor": 1.0,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Basic"
+    },
+    {
+      "id": "UncommonMinerals",
+      "name": "Uncommon Minerals",
+      "description": "Less common minerals with specialized industrial uses",
+      "storageFactor": 1.0,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "RareMinerals",
+      "name": "Rare Minerals",
+      "description": "Hard-to-find minerals with high value and specific applications",
+      "storageFactor": 0.8,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Advanced"
+    },
+    {
+      "id": "ExoticMaterials",
+      "name": "Exotic Materials",
+      "description": "Extremely rare materials with unique properties",
+      "storageFactor": 0.5,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Specialized"
+    },
+    {
+      "id": "Gases",
+      "name": "Gases",
+      "description": "Various atmospheric and industrial gases",
+      "storageFactor": 2.0,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "Organics",
+      "name": "Organic Materials",
+      "description": "Biological and organic compounds",
+      "storageFactor": 1.2,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "RefinedMetals",
+      "name": "Refined Metals",
+      "description": "Processed metal materials ready for manufacturing",
+      "storageFactor": 0.9,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "ProcessedMaterials",
+      "name": "Processed Materials",
+      "description": "Materials that have undergone initial processing",
+      "storageFactor": 1.1,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "Components",
+      "name": "Components",
+      "description": "Manufactured parts for use in larger assemblies",
+      "storageFactor": 0.8,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Advanced"
+    },
+    {
+      "id": "FuelMaterials",
+      "name": "Fuel Materials",
+      "description": "Resources used for fuel production",
+      "storageFactor": 1.5,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Standard"
+    },
+    {
+      "id": "AdvancedComponents",
+      "name": "Advanced Components",
+      "description": "High-tech manufactured components for specialized systems",
+      "storageFactor": 0.6,
+      "hasSpecialHandling": true,
+      "defaultTierLevel": "Specialized"
+    },
+    {
+      "id": "ConsumerGoods",
+      "name": "Consumer Goods",
+      "description": "Finished products for civilian consumption",
+      "storageFactor": 1.0,
+      "hasSpecialHandling": false,
+      "defaultTierLevel": "Standard"
+    }
+  ],
+  "resources": {
+    "IronOre": {
+      "name": "Iron Ore",
+      "category": "CommonMinerals",
+      "description": "Common iron-bearing rock extracted from asteroids and planetary surfaces",
+      "basePrice": 50.0,
+      "baseVolume": 1.0,
+      "baseMass": 1.0,
+      "primarySources": ["DurensBelt", "Orbus", "Keltren"],
+      "processingLocations": ["BasicRefinery", "AdvancedRefinery"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.1,
+      "usedInProcesses": ["OreCrushing"],
+      "tierLevel": "Basic",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.05,
+        "MinersGuild": -0.07
+      }
+    },
+    "CopperOre": {
+      "name": "Copper Ore",
+      "category": "CommonMinerals",
+      "description": "Common copper-bearing minerals used in electrical components",
+      "basePrice": 65.0,
+      "baseVolume": 1.0,
+      "baseMass": 1.1,
+      "primarySources": ["DurensBelt", "Orbus"],
+      "processingLocations": ["BasicRefinery", "AdvancedRefinery"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.15,
+      "usedInProcesses": ["OreCrushing"],
+      "tierLevel": "Basic",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.05,
+        "MinersGuild": -0.07
+      }
+    },
+    "TitaniumOre": {
+      "name": "Titanium Ore",
+      "category": "UncommonMinerals",
+      "description": "Durable titanium-bearing minerals used in structural components",
+      "basePrice": 120.0,
+      "baseVolume": 0.9,
+      "baseMass": 0.8,
+      "primarySources": ["DurensBelt", "Keltren"],
+      "processingLocations": ["AdvancedRefinery"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Uncommon",
+      "priceVolatility": 0.2,
+      "usedInProcesses": ["OreCrushing"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.1,
+        "MinersGuild": -0.08,
+        "RedspireVentures": 0.05
+      }
+    },
+    "PlatinumOre": {
+      "name": "Platinum Ore",
+      "category": "RareMinerals",
+      "description": "Rare platinum-bearing minerals used in specialized electronics",
+      "basePrice": 350.0,
+      "baseVolume": 0.7,
+      "baseMass": 1.2,
+      "primarySources": ["DurensBelt", "DeepAsteroidField"],
+      "processingLocations": ["AdvancedRefinery"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Rare",
+      "priceVolatility": 0.3,
+      "usedInProcesses": ["OreCrushing"],
+      "tierLevel": "Advanced",
+      "factionPriceModifiers": {
+        "RedspireVentures": -0.15,
+        "VoxacoreSystems": 0.1
+      }
+    },
+    "QuantumCrystals": {
+      "name": "Quantum Crystals",
+      "category": "ExoticMaterials",
+      "description": "Rare crystals with quantum properties used in advanced computing",
+      "basePrice": 750.0,
+      "baseVolume": 0.5,
+      "baseMass": 0.6,
+      "primarySources": ["DeepAsteroidField", "AnomalyZone"],
+      "processingLocations": ["HighTechFacility"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Exotic",
+      "priceVolatility": 0.5,
+      "usedInProcesses": ["CircuitFabrication"],
+      "tierLevel": "Specialized",
+      "factionPriceModifiers": {
+        "RedspireVentures": -0.2,
+        "VoxacoreSystems": -0.1
+      }
+    },
+    "Hydrogen": {
+      "name": "Hydrogen",
+      "category": "Gases",
+      "description": "Common gas used for fuel and chemical processes",
+      "basePrice": 30.0,
+      "baseVolume": 2.0,
+      "baseMass": 0.2,
+      "primarySources": ["GasNebula", "OrbitalRelay3"],
+      "processingLocations": ["FuelProcessor"],
+      "isHazardous": true,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.2,
+      "usedInProcesses": ["FuelRefinement"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "HelixTerra": -0.15,
+        "VoxacoreSystems": -0.05
+      }
+    },
+    "OrganicCompounds": {
+      "name": "Organic Compounds",
+      "category": "Organics",
+      "description": "Carbon-based compounds for various industrial applications",
+      "basePrice": 85.0,
+      "baseVolume": 1.1,
+      "baseMass": 0.9,
+      "primarySources": ["Varae", "BiospherePockets"],
+      "processingLocations": ["OrganicRefinery"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": false,
+      "rarity": "Uncommon",
+      "priceVolatility": 0.25,
+      "usedInProcesses": ["ChemicalSynthesis"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "HelixTerra": -0.2
+      }
+    },
+    "IronIngot": {
+      "name": "Iron Ingot",
+      "category": "RefinedMetals",
+      "description": "Processed iron ready for manufacturing use",
+      "basePrice": 100.0,
+      "baseVolume": 0.8,
+      "baseMass": 1.1,
+      "primarySources": ["BasicRefinery", "AdvancedRefinery"],
+      "processingLocations": ["ComponentFactory"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.1,
+      "usedInProcesses": ["Alloying", "ComponentForging"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.1
+      }
+    },
+    "CopperIngot": {
+      "name": "Copper Ingot",
+      "category": "RefinedMetals",
+      "description": "Processed copper ready for manufacturing use",
+      "basePrice": 130.0,
+      "baseVolume": 0.8,
+      "baseMass": 1.0,
+      "primarySources": ["BasicRefinery", "AdvancedRefinery"],
+      "processingLocations": ["ComponentFactory", "CircuitFactory"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.15,
+      "usedInProcesses": ["Alloying", "WireDrawing"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.08
+      }
+    },
+    "TitaniumAlloy": {
+      "name": "Titanium Alloy",
+      "category": "RefinedMetals",
+      "description": "Lightweight, high-strength alloy for aerospace applications",
+      "basePrice": 260.0,
+      "baseVolume": 0.7,
+      "baseMass": 0.6,
+      "primarySources": ["AdvancedRefinery", "AlloyLab"],
+      "processingLocations": ["ComponentFactory", "ShipyardFacility"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Uncommon",
+      "priceVolatility": 0.2,
+      "usedInProcesses": ["StructuralForming", "ShipConstruction"],
+      "tierLevel": "Advanced",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.12,
+        "RedspireVentures": -0.05
+      }
+    },
+    "Helium3": {
+      "name": "Helium-3",
+      "category": "FuelMaterials",
+      "description": "Rare isotope used in fusion reactors and advanced propulsion",
+      "basePrice": 420.0,
+      "baseVolume": 1.8,
+      "baseMass": 0.3,
+      "primarySources": ["GasNebula", "GasGiantHarvester"],
+      "processingLocations": ["FuelProcessor", "IsotopeRefinery"],
+      "isHazardous": true,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Rare",
+      "priceVolatility": 0.4,
+      "usedInProcesses": ["FusionFuelProduction", "AdvancedPropellant"],
+      "tierLevel": "Advanced",
+      "factionPriceModifiers": {
+        "VoxacoreSystems": -0.15,
+        "NexusEnergy": -0.2
+      }
+    },
+    "QuantumProcessor": {
+      "name": "Quantum Processor",
+      "category": "AdvancedComponents",
+      "description": "Cutting-edge computing component using quantum principles",
+      "basePrice": 1200.0,
+      "baseVolume": 0.3,
+      "baseMass": 0.2,
+      "primarySources": ["HighTechFacility", "ResearchStation"],
+      "processingLocations": ["ComputerAssembly", "AILab"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Exotic",
+      "priceVolatility": 0.35,
+      "usedInProcesses": ["AIConstruction", "NavigationSystems"],
+      "tierLevel": "Specialized",
+      "factionPriceModifiers": {
+        "VoxacoreSystems": -0.25,
+        "CerebralSolutions": -0.3
+      }
+    },
+    "StructuralPanel": {
+      "name": "Structural Panel",
+      "category": "Components",
+      "description": "Standardized construction component for stations and ships",
+      "basePrice": 180.0,
+      "baseVolume": 1.5,
+      "baseMass": 1.2,
+      "primarySources": ["ComponentFactory", "ManufacturingCenter"],
+      "processingLocations": ["ShipyardFacility", "StationAssembly"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.1,
+      "usedInProcesses": ["ShipConstruction", "StationConstruction"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "StratironHeavy": -0.15,
+        "RedspireVentures": -0.05
+      }
+    },
+    "MedicalSupplies": {
+      "name": "Medical Supplies",
+      "category": "ConsumerGoods",
+      "description": "Basic medical equipment and pharmaceuticals",
+      "basePrice": 200.0,
+      "baseVolume": 0.9,
+      "baseMass": 0.7,
+      "primarySources": ["MedicalFacility", "OrganicLab"],
+      "processingLocations": ["HabitationZone", "MedicalStation"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Common",
+      "priceVolatility": 0.3,
+      "usedInProcesses": ["HealthServices"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "HelixTerra": -0.2,
+        "PublicHealthInitiative": -0.25
+      }
+    },
+    "NaniteGel": {
+      "name": "Nanite Gel",
+      "category": "ExoticMaterials",
+      "description": "Advanced repair medium containing programmable nanomachines",
+      "basePrice": 850.0,
+      "baseVolume": 0.6,
+      "baseMass": 0.8,
+      "primarySources": ["NanoLab", "ResearchStation"],
+      "processingLocations": ["RepairFacility", "MedicalFacility"],
+      "isHazardous": true,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Exotic",
+      "priceVolatility": 0.45,
+      "usedInProcesses": ["AdvancedRepair", "MedicalProcedures"],
+      "tierLevel": "Specialized",
+      "factionPriceModifiers": {
+        "VoxacoreSystems": -0.2,
+        "CerebralSolutions": -0.15
+      }
+    },
+    "FusionCell": {
+      "name": "Fusion Cell",
+      "category": "AdvancedComponents",
+      "description": "Compact power storage device using fusion technology",
+      "basePrice": 480.0,
+      "baseVolume": 0.5,
+      "baseMass": 0.9,
+      "primarySources": ["EnergyLab", "HighTechFacility"],
+      "processingLocations": ["PowerSystems", "ShipyardFacility"],
+      "isHazardous": true,
+      "requiresClimateControl": false,
+      "isRegulated": true,
+      "rarity": "Rare",
+      "priceVolatility": 0.25,
+      "usedInProcesses": ["PowerGeneration", "ShipConstruction"],
+      "tierLevel": "Advanced",
+      "factionPriceModifiers": {
+        "NexusEnergy": -0.25,
+        "VoxacoreSystems": -0.1
+      }
+    },
+    "SyntheticTextiles": {
+      "name": "Synthetic Textiles",
+      "category": "ProcessedMaterials",
+      "description": "Advanced fabrics for space-rated clothing and equipment",
+      "basePrice": 150.0,
+      "baseVolume": 0.8,
+      "baseMass": 0.4,
+      "primarySources": ["TextileMill", "ChemicalPlant"],
+      "processingLocations": ["EquipmentFactory", "ApparelFactory"],
+      "isHazardous": false,
+      "requiresClimateControl": false,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.15,
+      "usedInProcesses": ["ClothingProduction", "SpacesuitManufacturing"],
+      "tierLevel": "Standard",
+      "factionPriceModifiers": {
+        "GeneralManufacturing": -0.15
+      }
+    },
+    "FoodConcentrate": {
+      "name": "Food Concentrate",
+      "category": "ConsumerGoods",
+      "description": "Processed, shelf-stable food products for space habitation",
+      "basePrice": 90.0,
+      "baseVolume": 0.7,
+      "baseMass": 0.6,
+      "primarySources": ["HydroponicFarm", "FoodProcessor"],
+      "processingLocations": ["HabitationZone", "StationCanteen"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": false,
+      "rarity": "Common",
+      "priceVolatility": 0.2,
+      "usedInProcesses": ["FoodService"],
+      "tierLevel": "Basic",
+      "factionPriceModifiers": {
+        "HelixTerra": -0.2,
+        "PublicHealthInitiative": -0.1
+      }
+    },
+    "RareEarthMinerals": {
+      "name": "Rare Earth Minerals",
+      "category": "RareMinerals",
+      "description": "Specialized minerals essential for high-tech applications",
+      "basePrice": 380.0,
+      "baseVolume": 0.6,
+      "baseMass": 1.1,
+      "primarySources": ["DeepAsteroidField", "Keltren"],
+      "processingLocations": ["SpecialtyRefinery", "ResearchStation"],
+      "isHazardous": false,
+      "requiresClimateControl": true,
+      "isRegulated": true,
+      "rarity": "Rare",
+      "priceVolatility": 0.35,
+      "usedInProcesses": ["ElementExtraction", "CircuitFabrication"],
+      "tierLevel": "Advanced",
+      "factionPriceModifiers": {
+        "RedspireVentures": -0.2,
+        "MinersGuild": -0.1
+      }
+    }
+  }
+} 
